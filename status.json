@@ -1,0 +1,666 @@
+{
+ "updated": "2026-12-10T19:00:39.021979+00:00",
+ "matches": [
+  {
+   "id": "1031845",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "home_ar": "مانشستر يونايتد",
+   "away_ar": null,
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "3-2",
+    "scorers": [
+     "Matheus Cunha",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "A. Nusa",
+     "Romulo"
+    ],
+    "assists": [
+     "Matheus Cunha",
+     "Bruno Fernandes",
+     "B. Mbeumo",
+     "A. Nusa",
+     "B. Gruda"
+    ],
+    "motm": "Bruno Fernandes"
+   },
+   "result": "1-1",
+   "real_motm": "B. Gruda",
+   "points": null
+  },
+  {
+   "id": "1031859",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "home_ar": "برشلونة",
+   "away_ar": "مانشستر سيتي",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "4-2",
+    "scorers": [
+     "Raphinha",
+     "K. Adeyemi",
+     "Fermín",
+     "A. Gordon",
+     "E. Haaland",
+     "J. Doku"
+    ],
+    "assists": [
+     "Raphinha",
+     "K. Adeyemi",
+     "Dani Olmo",
+     "Fermín",
+     "J. Doku",
+     "E. Fernández"
+    ],
+    "motm": "Raphinha"
+   },
+   "result": "2-1",
+   "real_motm": "Dani Olmo",
+   "points": null
+  },
+  {
+   "id": "1031860",
+   "home": "Aston Villa",
+   "away": "Paris Saint Germain",
+   "home_ar": "أستون فيلا",
+   "away_ar": "باريس سان جيرمان",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "1-3",
+    "scorers": [
+     "O. Dembélé",
+     "O. Dembélé",
+     "Vitinha",
+     "N. Jackson"
+    ],
+    "assists": [
+     "I. Mbaye",
+     "Vitinha",
+     "João Neves",
+     "O. Dembélé"
+    ],
+    "motm": "O. Dembélé"
+   },
+   "result": "1-1",
+   "real_motm": "J.  McGinn",
+   "points": null
+  },
+  {
+   "id": "1031903",
+   "home": "Napoli",
+   "away": "Club Brugge KV",
+   "home_ar": "نابولي",
+   "away_ar": null,
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "1-2",
+    "scorers": [
+     "N. Tresoldi",
+     "N. Tresoldi",
+     "R. Højlund"
+    ],
+    "assists": [
+     "F. Lemarechal",
+     "C. Tsawa",
+     "N. Lang"
+    ],
+    "motm": "N. Tresoldi"
+   },
+   "result": "2-1",
+   "real_motm": "B. Badiashile",
+   "points": null
+  },
+  {
+   "id": "1031909",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "home_ar": "روما",
+   "away_ar": null,
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "2-1",
+    "scorers": [
+     "D. Malen",
+     "M. Soulé",
+     "L. Suarez"
+    ],
+    "assists": [
+     "Luis Guilherme",
+     "Rodrigo Mora",
+     "M. Soulé"
+    ],
+    "motm": "D. Malen"
+   },
+   "result": "0-0",
+   "real_motm": "Hermoso",
+   "points": null
+  },
+  {
+   "id": "1031930",
+   "home": "Bayern München",
+   "away": "Slavia Praha",
+   "home_ar": "بايرن ميونخ",
+   "away_ar": null,
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "4-0",
+    "scorers": [
+     "M. Olise",
+     "L. Díaz",
+     "T. Bischof",
+     "L. Karl"
+    ],
+    "assists": [
+     "M. Olise",
+     "M. Olise",
+     "L. Díaz",
+     "L. Karl"
+    ],
+    "motm": "L. Díaz"
+   },
+   "result": "3-5",
+   "real_motm": "D. Jurasek",
+   "points": null
+  },
+  {
+   "id": "1031934",
+   "home": "AEK Athens FC",
+   "away": "Galatasaray",
+   "home_ar": null,
+   "away_ar": "غلطة سراي",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "1-2",
+    "scorers": [
+     "A. Batrakov",
+     "B. Yılmaz",
+     "Luka Jovic"
+    ],
+    "assists": [
+     "B. Yılmaz",
+     "Y. Akgün",
+     "Dereck Kutesa"
+    ],
+    "motm": "B. Yılmaz"
+   },
+   "result": "3-3",
+   "real_motm": "Zini",
+   "points": null
+  },
+  {
+   "id": "458",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "home_ar": null,
+   "away_ar": "أتلتيك بلباو",
+   "comp": "الدوري الإسباني",
+   "kickoff": "2026-12-09T19:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "1-2",
+    "scorers": [
+     "I. Williams",
+     "Peio Canales",
+     "Sergio Camello"
+    ],
+    "assists": [
+     "Unai López",
+     "Álex Berenguer",
+     "Robert Navarro"
+    ],
+    "motm": "I. Williams"
+   },
+   "result": "0-5",
+   "real_motm": "Oihan Sancet",
+   "points": null
+  },
+  {
+   "id": "1031838",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "home_ar": "أرسنال",
+   "away_ar": "ريال مدريد",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "2-2",
+    "scorers": [
+     "V. Gyökeres",
+     "D. Rice",
+     "Kylian Mbappé",
+     "A. Güler"
+    ],
+    "assists": [
+     "D. Rice",
+     "A. Güler",
+     "J. Bellingham",
+     "C. Tzolis"
+    ],
+    "motm": "D. Rice"
+   },
+   "result": "2-4",
+   "real_motm": "Kylian Mbappé",
+   "points": null
+  },
+  {
+   "id": "1031869",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "home_ar": "ليفربول",
+   "away_ar": "بورتو",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "3-1",
+    "scorers": [
+     "A. Mac Allister",
+     "Samu",
+     "L. Koumas",
+     "F. Wirtz"
+    ],
+    "assists": [
+     "L. Koumas",
+     "R. Ngumoha",
+     "B. Barcola",
+     "P. Rosario"
+    ],
+    "motm": "F. Wirtz"
+   },
+   "result": "1-2",
+   "real_motm": "Diogo Costa",
+   "points": null
+  },
+  {
+   "id": "1031877",
+   "home": "PSV Eindhoven",
+   "away": "Atletico Madrid",
+   "home_ar": null,
+   "away_ar": "أتلتيكو مدريد",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "1-3",
+    "scorers": [
+     "Julián Álvarez",
+     "Giuliano Simeone Baldini",
+     "Ivan Perišić",
+     "Alejandro Baena Rodríguez"
+    ],
+    "assists": [
+     "Julián Álvarez",
+     "Alejandro Baena Rodríguez",
+     "G. Til",
+     "Giuliano Simeone Baldini"
+    ],
+    "motm": "Pablo Barrios Rivas"
+   },
+   "result": "1-1",
+   "real_motm": "R. Pepi",
+   "points": null
+  },
+  {
+   "id": "1031895",
+   "home": "Borussia Dortmund",
+   "away": "Inter",
+   "home_ar": "بوروسيا دورتموند",
+   "away_ar": "إنتر ميلان",
+   "comp": "دوري أبطال أوروبا",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "state": "finished",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": "2-2",
+    "scorers": [
+     "Lautaro Martínez",
+     "S. Guirassy",
+     "C. Chukwuemeka",
+     "M. Thuram"
+    ],
+    "assists": [
+     "J. Bellingham",
+     "A. Diouf",
+     "F. Dimarco",
+     "F. Nmecha"
+    ],
+    "motm": "F. Esposito"
+   },
+   "result": "2-1",
+   "real_motm": "M. Beier",
+   "points": null
+  },
+  {
+   "id": "142",
+   "home": "Liverpool",
+   "away": "Leeds",
+   "home_ar": "ليفربول",
+   "away_ar": null,
+   "comp": "الدوري الإنجليزي",
+   "kickoff": "2026-12-12T15:00:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "532",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "home_ar": "فياريال",
+   "away_ar": null,
+   "comp": "الدوري الإسباني",
+   "kickoff": "2026-12-12T15:15:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "144",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "home_ar": "مانشستر سيتي",
+   "away_ar": "تشيلسي",
+   "comp": "الدوري الإنجليزي",
+   "kickoff": "2026-12-12T17:30:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "533",
+   "home": "Malaga",
+   "away": "Barcelona",
+   "home_ar": null,
+   "away_ar": "برشلونة",
+   "comp": "الدوري الإسباني",
+   "kickoff": "2026-12-12T17:30:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "901",
+   "home": "Lazio",
+   "away": "AS Roma",
+   "home_ar": null,
+   "away_ar": "روما",
+   "comp": "الدوري الإيطالي",
+   "kickoff": "2026-12-13T11:30:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "531",
+   "home": "Atletico Madrid",
+   "away": "Valencia",
+   "home_ar": "أتلتيكو مدريد",
+   "away_ar": null,
+   "comp": "الدوري الإسباني",
+   "kickoff": "2026-12-13T13:00:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "143",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "home_ar": "أرسنال",
+   "away_ar": null,
+   "comp": "الدوري الإنجليزي",
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "907",
+   "home": "Inter",
+   "away": "Torino",
+   "home_ar": "إنتر ميلان",
+   "away_ar": null,
+   "comp": "الدوري الإيطالي",
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "538",
+   "home": "Deportivo La Coruna",
+   "away": "Athletic Club",
+   "home_ar": null,
+   "away_ar": "أتلتيك بلباو",
+   "comp": "الدوري الإسباني",
+   "kickoff": "2026-12-13T15:15:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "146",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "home_ar": null,
+   "away_ar": "مانشستر يونايتد",
+   "comp": "الدوري الإنجليزي",
+   "kickoff": "2026-12-13T19:00:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  }
+ ],
+ "problems": [],
+ "leaderboard": [
+  {
+   "rank": 1,
+   "name": "عبيدة",
+   "points": 1122,
+   "me": false
+  },
+  {
+   "rank": 2,
+   "name": "نضال",
+   "points": 1034,
+   "me": false
+  },
+  {
+   "rank": 3,
+   "name": "طارق",
+   "points": 1015,
+   "me": false
+  },
+  {
+   "rank": 4,
+   "name": "مصطفى",
+   "points": 1011,
+   "me": false
+  },
+  {
+   "rank": 5,
+   "name": "أدهم جاسم",
+   "points": 1005,
+   "me": false
+  },
+  {
+   "rank": 6,
+   "name": "محمد أبو روميه",
+   "points": 984,
+   "me": false
+  },
+  {
+   "rank": 7,
+   "name": "مفيد",
+   "points": 982,
+   "me": false
+  },
+  {
+   "rank": 8,
+   "name": "محمد ملا",
+   "points": 978,
+   "me": false
+  },
+  {
+   "rank": 9,
+   "name": "بشير",
+   "points": 956,
+   "me": false
+  },
+  {
+   "rank": 10,
+   "name": "أحمد جاسم",
+   "points": 920,
+   "me": true
+  },
+  {
+   "rank": 11,
+   "name": "أبو نضال",
+   "points": 904,
+   "me": false
+  },
+  {
+   "rank": 12,
+   "name": "محمد جاسم",
+   "points": 767,
+   "me": false
+  },
+  {
+   "rank": 13,
+   "name": "أكرم البارودي",
+   "points": 754,
+   "me": false
+  }
+ ]
+}
