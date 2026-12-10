@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>توقعاتي</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --line:#334155; --txt:#e2e8f0; --mut:#94a3b8;
+          --green:#22c55e; --yellow:#eab308; --grey:#64748b; --red:#ef4444; --blue:#38bdf8; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--txt);
+         font-family:-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",sans-serif; font-size:15px }
+  header { position:sticky; top:0; background:var(--bg); padding:14px 16px 8px; border-bottom:1px solid var(--line); z-index:2 }
+  h1 { margin:0; font-size:20px }
+  .sub { color:var(--mut); font-size:12px; margin-top:4px }
+  main { padding:10px 12px 40px; max-width:640px; margin:auto }
+  .day { color:var(--mut); font-size:13px; margin:18px 4px 6px; font-weight:600 }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:8px 0;
+          border-right:5px solid var(--grey) }
+  .card.s-sent_xi { border-right-color:var(--green) } .card.s-sent_early { border-right-color:var(--blue) }
+  .card.s-waiting { border-right-color:var(--yellow) } .card.s-manual { border-right-color:#a78bfa }
+  .card.s-no_pick { border-right-color:var(--red) }
+  .top { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--mut) }
+  .badge { font-weight:700 }
+  .teams { display:flex; align-items:center; justify-content:space-between; margin:8px 0 6px; font-size:16px; font-weight:700 }
+  .teams .t { flex:1 } .teams .t.a { text-align:left }
+  .score { font-size:22px; padding:2px 12px; background:#0b1220; border-radius:10px; direction:ltr; white-space:nowrap }
+  .row { font-size:13px; margin:3px 0; line-height:1.5 } .row b { color:var(--mut); font-weight:600 }
+  .res { margin-top:6px; font-size:13px; color:var(--mut) } .res strong { color:var(--txt) }
+  .prob { background:#3f1d1d; border:1px solid var(--red); border-radius:12px; padding:10px 12px; margin:10px 0; font-size:13px }
+  table { width:100%; border-collapse:collapse; font-size:13px } td { padding:6px 4px; border-bottom:1px solid var(--line) }
+  tr.me td { color:var(--green); font-weight:700 }
+  .empty { color:var(--mut); text-align:center; padding:30px 0 }
+  button { background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:6px 12px; font:inherit }
+</style>
+</head>
+<body>
+<header>
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <h1>⚽ توقعاتي</h1><button onclick="load()">تحديث</button>
+  </div>
+  <div class="sub" id="upd">جاري التحميل…</div>
+</header>
+<main id="app"></main>
+<script>
+const STATES = {
+  sent_xi:   ["🟢", "انرسل على التشكيلة الرسمية"],
+  sent_early:["🔵", "انرسل مبدئي — بيتحدّث لما تطلع التشكيلة"],
+  waiting:   ["🟡", "جاهز — بينرسل في التشغيل الجاي"],
+  manual:    ["🟣", "توقعته أنت بنفسك"],
+  no_pick:   ["🔴", "ما في توقع لحد الحين"],
+  locked:    ["🔒", "المباراة بدأت"],
+  finished:  ["🏁", "انتهت"],
+};
+const DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtList = a => {
+  if (!a || !a.length) return "—";
+  const c = {}; a.forEach(n => c[n] = (c[n] || 0) + 1);
+  return Object.entries(c).map(([n, k]) => esc(n) + (k > 1 ? " ×" + k : "")).join("، ");
+};
+const t = d => d.toLocaleTimeString("ar", {hour:"numeric", minute:"2-digit"});
+
+function src() {
+  // read the newest status.json straight from the repository (GitHub Pages can be ~10 min behind)
+  const owner = location.hostname.split(".")[0];
+  const repo = location.pathname.split("/").filter(Boolean)[0];
+  const urls = [];
+  if (location.hostname.endsWith("github.io") && repo)
+    urls.push(`https://api.github.com/repos/${owner}/${repo}/contents/status.json?ref=main`);
+  urls.push("status.json?t=" + Date.now());
+  return urls;
+}
+
+async function fetchStatus() {
+  for (const u of src()) {
+    try {
+      const r = await fetch(u, u.includes("api.github.com") ? {headers:{Accept:"application/vnd.github.raw+json"}, cache:"no-store"} : {cache:"no-store"});
+      if (r.ok) return await r.json();
+    } catch (e) {}
+  }
+  throw new Error("ما قدرت أحمّل البيانات");
+}
+
+async function load() {
+  const app = document.getElementById("app"), upd = document.getElementById("upd");
+  try {
+    const s = await fetchStatus();
+    const u = new Date(s.updated);
+    const mins = Math.round((Date.now() - u) / 60000);
+    upd.textContent = `آخر تحديث: ${t(u)} (قبل ${mins} دقيقة)` + (mins > 40 ? " ⚠️ البرنامج متأخر" : "");
+    let h = "";
+    (s.problems || []).forEach(p => h += `<div class="prob">⚠️ ${esc(p)}</div>`);
+    let lastDay = "";
+    const ms = s.matches || [];
+    if (!ms.length) h += `<div class="empty">ما في مباريات في الأيام الجاية</div>`;
+    ms.forEach(m => {
+      const d = new Date(m.kickoff);
+      const day = `${DAYS[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1}`;
+      if (day !== lastDay) { h += `<div class="day">${day}</div>`; lastDay = day; }
+      const [ic, lab] = STATES[m.state] || ["⚪", m.state];
+      const p = m.pick, site = m.site || {};
+      const showSite = ["locked", "finished", "manual"].includes(m.state) || !p;
+      const sc = showSite ? (site.score || (p && p.score)) : (p && p.score);
+      const scorers = showSite && site.score ? site.scorers : p && p.scorers;
+      const assists = showSite && site.score ? site.assists : p && p.assists;
+      const motm = showSite && site.score ? site.motm : p && p.motm;
+      const sent = m.sent_at ? ` · ${t(new Date(m.sent_at))}` : "";
+      h += `<div class="card s-${m.state}">
+        <div class="top"><span class="badge">${ic} ${lab}${sent}</span><span>${esc(m.comp)} · ${t(d)}</span></div>
+        <div class="teams"><span class="t">${esc(m.home_ar || m.home)}</span>
+          <span class="score">${esc(sc ? sc.split("-").join(" - ") : "؟")}</span>
+          <span class="t a">${esc(m.away_ar || m.away)}</span></div>
+        <div class="row"><b>الهدافين:</b> ${fmtList(scorers)}</div>
+        <div class="row"><b>الصنّاع:</b> ${fmtList(assists)}</div>
+        <div class="row"><b>رجل المباراة:</b> ${esc(motm || "—")}</div>
+        ${m.result ? `<div class="res">النتيجة: <strong>${esc(m.result)}</strong> · رجل المباراة: ${esc(m.real_motm || "—")}${m.points != null ? ` · نقاطك: <strong>${esc(m.points)}</strong>` : ""}</div>` : ""}
+      </div>`;
+    });
+    if ((s.leaderboard || []).length) {
+      h += `<div class="day">الترتيب</div><div class="card"><table>`;
+      s.leaderboard.forEach(r => h += `<tr class="${r.me ? "me" : ""}"><td>${r.rank}</td><td>${esc(r.name)}</td><td style="text-align:left">${esc(r.points)}</td></tr>`);
+      h += `</table></div>`;
+    }
+    app.innerHTML = h;
+  } catch (e) {
+    upd.textContent = e.message;
+  }
+}
+load();
+setInterval(load, 120000);
+</script>
+</body>
+</html>

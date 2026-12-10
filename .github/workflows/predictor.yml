@@ -1,0 +1,45 @@
+name: predictor
+
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"   # every 10 minutes (GitHub may start a few minutes late)
+  push:
+    branches: [main]
+    paths: [picks.json]                  # Claude pushed new picks -> send them right away
+  workflow_dispatch:                     # "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: predictor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Muscat
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PIN: ${{ secrets.SG_PIN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send picks and update files
+        run: python cloud.py
+      - name: Save updated files
+        if: always()
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "predictor-bot@users.noreply.github.com"
+          git add status.json squads.txt performance.txt review.txt cache/ 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -m "update $(date +'%d/%m %H:%M')" -q
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
