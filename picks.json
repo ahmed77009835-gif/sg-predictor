@@ -1,1 +1,222 @@
-[]
+[
+ {
+  "match": "Liverpool v Leeds",
+  "score": "4-3",
+  "scorers": [
+   "A. Isak",
+   "A. Isak",
+   "F. Wirtz",
+   "D. Szoboszlai",
+   "D. Calvert-Lewin",
+   "D. Calvert-Lewin",
+   "L. Nmecha"
+  ],
+  "assists": [
+   "F. Wirtz",
+   "D. Szoboszlai",
+   "F. Wirtz",
+   "M. Kerkez",
+   "G. Gudmundsson",
+   "B. Aaronson",
+   "J. Bogle"
+  ],
+  "motm": "F. Wirtz",
+  "xi": false
+ },
+ {
+  "match": "Villarreal v Rayo Vallecano",
+  "score": "5-1",
+  "scorers": [
+   "G. Mikautadze",
+   "G. Mikautadze",
+   "Gerard Moreno",
+   "Ayoze Pérez",
+   "Alberto Moleiro",
+   "Sergio Camello"
+  ],
+  "assists": [
+   "Alberto Moleiro",
+   "Alberto Moleiro",
+   "N. Pépé",
+   "Sergi Cardona",
+   "Santi Comesaña",
+   "Isi Palazón"
+  ],
+  "motm": "Alberto Moleiro",
+  "xi": false
+ },
+ {
+  "match": "Manchester City v Chelsea",
+  "score": "5-1",
+  "scorers": [
+   "E. Haaland",
+   "E. Haaland",
+   "A. Semenyo",
+   "I. Ndiaye",
+   "E. Fernández",
+   "C. Palmer"
+  ],
+  "assists": [
+   "E. Fernández",
+   "E. Fernández",
+   "I. Ndiaye",
+   "A. Semenyo",
+   "Matheus Nunes",
+   "Pedro Neto"
+  ],
+  "motm": "E. Haaland",
+  "xi": false
+ },
+ {
+  "match": "Malaga v Barcelona",
+  "score": "1-5",
+  "scorers": [
+   "Adrián Niño Heredia",
+   "Raphinha",
+   "Raphinha",
+   "Fermín",
+   "Dani Olmo",
+   "Gabriel Jesus"
+  ],
+  "assists": [
+   "Joaquín Muñoz",
+   "Dani Olmo",
+   "Raphinha",
+   "Alejandro Balde",
+   "J. Koundé",
+   "Fermín"
+  ],
+  "motm": "Raphinha",
+  "xi": false
+ },
+ {
+  "match": "Lazio v AS Roma",
+  "score": "3-4",
+  "scorers": [
+   "M. Zaccagni",
+   "T. Noslin",
+   "G. Isaksen",
+   "D. Malen",
+   "D. Malen",
+   "M. Soulé",
+   "Rodrigo Mora"
+  ],
+  "assists": [
+   "G. Isaksen",
+   "D. Frattesi",
+   "Pedraza",
+   "M. Soulé",
+   "Rodrigo Mora",
+   "N. Molina",
+   "B. Cristante"
+  ],
+  "motm": "D. Malen",
+  "xi": false
+ },
+ {
+  "match": "Atletico Madrid v Valencia",
+  "score": "5-1",
+  "scorers": [
+   "Julián Álvarez",
+   "Julián Álvarez",
+   "Jonathan David",
+   "Alejandro Grimaldo",
+   "Giuliano Simeone Baldini",
+   "Hugo Duro"
+  ],
+  "assists": [
+   "Alejandro Grimaldo",
+   "Alejandro Grimaldo",
+   "Koke",
+   "Lee Kang-In",
+   "Marcos Llorente",
+   "Luis Rioja"
+  ],
+  "motm": "Julián Álvarez",
+  "xi": false
+ },
+ {
+  "match": "Arsenal v Bournemouth",
+  "score": "5-1",
+  "scorers": [
+   "K. Havertz",
+   "K. Havertz",
+   "V. Gyökeres",
+   "E. Eze",
+   "N. Madueke",
+   "Evanilson"
+  ],
+  "assists": [
+   "M. Ødegaard",
+   "D. Rice",
+   "E. Eze",
+   "R. Calafiori",
+   "N. Madueke",
+   "M. Tavernier"
+  ],
+  "motm": "K. Havertz",
+  "xi": false
+ },
+ {
+  "match": "Inter v Torino",
+  "score": "5-1",
+  "scorers": [
+   "Lautaro Martínez",
+   "Lautaro Martínez",
+   "M. Thuram",
+   "H. Çalhanoğlu",
+   "F. Dimarco",
+   "C. Adams"
+  ],
+  "assists": [
+   "F. Dimarco",
+   "F. Dimarco",
+   "N. Barella",
+   "H. Çalhanoğlu",
+   "M. Thuram",
+   "N. Vlašić"
+  ],
+  "motm": "Lautaro Martínez",
+  "xi": false
+ },
+ {
+  "match": "Deportivo La Coruna v Athletic Club",
+  "score": "2-3",
+  "scorers": [
+   "P. Aubameyang",
+   "Mario Soriano",
+   "Álex Berenguer",
+   "Oihan Sancet",
+   "I. Williams"
+  ],
+  "assists": [
+   "Mario Soriano",
+   "Luismi Cruz",
+   "Nico Williams",
+   "Jesús Areso",
+   "Robert Navarro"
+  ],
+  "motm": "Oihan Sancet",
+  "xi": false
+ },
+ {
+  "match": "Crystal Palace v Manchester United",
+  "score": "2-3",
+  "scorers": [
+   "J. Mateta",
+   "Yeremy Pino",
+   "Bruno Fernandes",
+   "Matheus Cunha",
+   "B. Mbeumo"
+  ],
+  "assists": [
+   "Yeremy Pino",
+   "A. Wharton",
+   "Bruno Fernandes",
+   "B. Mbeumo",
+   "Diogo Dalot"
+  ],
+  "motm": "Bruno Fernandes",
+  "xi": false
+ }
+]
