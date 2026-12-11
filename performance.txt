@@ -1,4 +1,4 @@
-# leaderboard tracker - 2026-12-10 23:00
+# leaderboard tracker - 2026-12-11 12:40
 
 #  name                pts preds pts/pred  outcome    exact  scorers  assists     motm
 1  عبيدة              1122   266     4.22      431      138      326      170       57
@@ -14,3 +14,7 @@
 11 أبو نضال            904   262     3.45      382      118      227      120       57
 12 محمد جاسم           767   237     3.24      301      134      190      102       40
 13 أكرم البارودي       754   186     4.05      301      118      190      100       45
+
+# points gained per day (by category): me vs leader
+2026-12-11 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
+2026-12-11 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
