@@ -163,8 +163,8 @@
   "scorers": [
    "Lautaro Martínez",
    "Lautaro Martínez",
-   "M. Thuram",
-   "H. Çalhanoğlu",
+   "F. Esposito",
+   "N. Barella",
    "F. Dimarco",
    "C. Adams"
   ],
@@ -172,8 +172,8 @@
    "F. Dimarco",
    "F. Dimarco",
    "N. Barella",
-   "H. Çalhanoğlu",
-   "M. Thuram",
+   "Luis Henrique",
+   "F. Esposito",
    "N. Vlašić"
   ],
   "motm": "Lautaro Martínez",
@@ -217,6 +217,52 @@
    "Diogo Dalot"
   ],
   "motm": "Bruno Fernandes",
+  "xi": false
+ },
+ {
+  "match": "Napoli v AC Milan",
+  "score": "4-3",
+  "scorers": [
+   "R. Højlund",
+   "R. Højlund",
+   "S. McTominay",
+   "K. De Bruyne",
+   "C. Pulišić",
+   "Gonçalo Ramos",
+   "Diego Moreira"
+  ],
+  "assists": [
+   "K. De Bruyne",
+   "K. De Bruyne",
+   "M. Politano",
+   "G. Di Lorenzo",
+   "L. Modrić",
+   "P. Estupiñán",
+   "C. Pulišić"
+  ],
+  "motm": "S. McTominay",
+  "xi": false
+ },
+ {
+  "match": "Real Madrid v Osasuna",
+  "score": "5-1",
+  "scorers": [
+   "Kylian Mbappé",
+   "Kylian Mbappé",
+   "Vinícius Júnior",
+   "J. Bellingham",
+   "A. Güler",
+   "A. Budimir"
+  ],
+  "assists": [
+   "T. Alexander-Arnold",
+   "A. Güler",
+   "Vinícius Júnior",
+   "J. Bellingham",
+   "Kylian Mbappé",
+   "Aimar Oroz"
+  ],
+  "motm": "Kylian Mbappé",
   "xi": false
  }
 ]
