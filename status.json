@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:40:14.511536+00:00",
+ "updated": "2026-12-11T08:41:37.605961+00:00",
  "matches": [
   {
    "id": "458",
@@ -498,8 +498,8 @@
     "scorers": [
      "Lautaro Martínez",
      "Lautaro Martínez",
-     "M. Thuram",
-     "H. Çalhanoğlu",
+     "F. Esposito",
+     "N. Barella",
      "F. Dimarco",
      "C. Adams"
     ],
@@ -507,8 +507,8 @@
      "F. Dimarco",
      "F. Dimarco",
      "N. Barella",
-     "H. Çalhanoğlu",
-     "M. Thuram",
+     "Luis Henrique",
+     "F. Esposito",
      "N. Vlašić"
     ],
     "motm": "Lautaro Martínez",
@@ -610,9 +610,31 @@
    "away_ar": "ميلان",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T19:45:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "4-3",
+    "scorers": [
+     "R. Højlund",
+     "R. Højlund",
+     "S. McTominay",
+     "K. De Bruyne",
+     "C. Pulišić",
+     "Gonçalo Ramos",
+     "Diego Moreira"
+    ],
+    "assists": [
+     "K. De Bruyne",
+     "K. De Bruyne",
+     "M. Politano",
+     "G. Di Lorenzo",
+     "L. Modrić",
+     "P. Estupiñán",
+     "C. Pulišić"
+    ],
+    "motm": "S. McTominay",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -631,9 +653,29 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T20:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "5-1",
+    "scorers": [
+     "Kylian Mbappé",
+     "Kylian Mbappé",
+     "Vinícius Júnior",
+     "J. Bellingham",
+     "A. Güler",
+     "A. Budimir"
+    ],
+    "assists": [
+     "T. Alexander-Arnold",
+     "A. Güler",
+     "Vinícius Júnior",
+     "J. Bellingham",
+     "Kylian Mbappé",
+     "Aimar Oroz"
+    ],
+    "motm": "Kylian Mbappé",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
