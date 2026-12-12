@@ -1,16 +1,4 @@
-# updated 2026-12-12 18:59 (local time)
-
-### Liverpool v Leeds  [Premier League]  Sat 12/12 19:00  (you predicted)
-Liverpool  (OFFICIAL LINEUP OUT)
-  Attacker: A. Isak *XI, F. Chiesa, L. Koumas, R. Ngumoha
-  Midfielder: C. Gakpo *XI, D. Szoboszlai *XI, F. Wirtz *XI, J. McConnell, T. Nyoni *XI, Víctor Muñoz *XI
-  Defender: J. Frimpong, J. Gomez *XI, J. Jacquet *XI, K. Tsimikas, L. Chambers, M. Kerkez *XI, R. Araújo *XI, T. Ndiaye
-  OUT: F. Woodman (Not in official match squad), H. Davies (Not in official match squad), V. van Dijk (Knee Injury), W. Omoruyi (Not in official match squad), A. Mac Allister (Yellow Cards), B. Barcola (Red Card), M. Laffey (Not in official match squad), R. Gravenberch (Heel Injury), W. Endo (Not in official match squad), J. Danns (Not in official match squad), J. Lambie (Not in official match squad), Joshua Abe (Not in official match squad), A. Nallo (Leg Injury), I. Mabaya (Not in official match squad), L. Kiaba Mounganga (Not in official match squad), V. Jaroš (Not in official match squad)
-Leeds  (OFFICIAL LINEUP OUT)
-  Attacker: D. Calvert-Lewin *XI, D. James, J. Bahoya, L. Nmecha
-  Midfielder: A. Stach, A. Tanaka *XI, E. Ampadu *XI, G. Gudmundsson *XI, H. Wilson *XI, I. Gruev, J. Bogle *XI, S. Longstaff *XI
-  Defender: J. Bijol, J. Justin *XI, J. Rodon, M. Bard, N. Elvedi *XI, T. Muharemović *XI
-  OUT: A. Cairns (Not in official match squad), Darryl Merveil Ombang (Not in official match squad), R. Mahady (Not in official match squad), F. Lane (Not in official match squad), J. Lienou (Not in official match squad), Alfie Cresswell (Not in official match squad), B. Aaronson (Foot Injury), C. Mills (Not in official match squad), O. Pickles (Not in official match squad), R. Chadwick-Chaplin (Not in official match squad), N. Okafor (Groin Injury)
+# updated 2026-12-12 19:02 (local time)
 
 ### Villarreal v Rayo Vallecano  [La Liga]  Sat 12/12 19:15  (you predicted)
 Villarreal  (OFFICIAL LINEUP OUT)
