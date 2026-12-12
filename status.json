@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:34:00.748483+00:00",
+ "updated": "2026-12-12T14:34:22.649456+00:00",
  "matches": [
   {
    "id": "142",
@@ -551,9 +551,7 @@
    "points": null
   }
  ],
- "problems": [
-  "Manchester City v Chelsea: sending failed, will retry"
- ],
+ "problems": [],
  "leaderboard": [
   {
    "rank": 1,
