@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:24:02.371863+00:00",
+ "updated": "2026-12-12T11:39:10.171924+00:00",
  "matches": [
   {
    "id": "142",
@@ -201,8 +201,8 @@
    "away_ar": "روما",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T11:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-12T11:39:08.909613+00:00",
    "pick": {
     "score": "1-2",
     "scorers": [
@@ -219,10 +219,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-2",
+    "scorers": [
+     "T. Noslin",
+     "D. Malen",
+     "Rodrigo Mora"
+    ],
+    "assists": [
+     "M. Zaccagni",
+     "M. Soulé",
+     "Rodrigo Mora"
+    ],
+    "motm": "D. Malen"
    },
    "result": null,
    "real_motm": null,
