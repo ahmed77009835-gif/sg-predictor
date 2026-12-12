@@ -1,21 +1,23 @@
-# prediction review - 2026-12-12 23:02 (last 45 days, 111 of your predictions)
+# prediction review - 2026-12-13 00:02 (last 45 days, 112 of your predictions)
 
-outcome correct: 59/111 = 53%   exact: 8/111 = 7%   man of match: 10/111 = 9%
-draws: predicted 4/111 (4%), real 25/111 (23%)
+outcome correct: 59/112 = 53%   exact: 8/112 = 7%   man of match: 10/112 = 9%
+draws: predicted 4/112 (4%), real 26/112 (23%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 1.97-1.88 (total 3.86), real 1.85-1.65 (total 3.50)
-picked winner but it went the other way / draw: 48 (of these ended in a draw: 25)
-when we predicted a 1-goal win, the match was a draw 13/35 (37%)
+avg goals: predicted 1.96-1.92 (total 3.88), real 1.82-1.70 (total 3.52)
+picked winner but it went the other way / draw: 49 (of these ended in a draw: 26)
+when we predicted a 1-goal win, the match was a draw 14/36 (39%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Serie A 16/27, La Liga 17/23, Premier League 9/26, UEFA Champions League 17/35
-teams we read worst (outcome right / games): Brentford 0/3, Arsenal 2/9, Napoli 2/9, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3, Leeds 1/3, Paris Saint Germain 1/3
+outcome by competition: Serie A 15/26, La Liga 18/24, Premier League 9/27, UEFA Champions League 17/35
+teams we read worst (outcome right / games): Brentford 0/3, Arsenal 2/9, Napoli 2/9, Chelsea 2/7, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
 
 # who wins man of the match (all finished games)
-position: Midfielder 52%, Attacker 27%, Defender 14%, Goalkeeper 7%
-team: winner 76%, draw 22%, loser 2%
+position: Midfielder 53%, Attacker 27%, Defender 13%, Goalkeeper 7%
+team: winner 76%, draw 23%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
-2026-12-12 Villarreal v Rayo Vallecano: 3-1 -> 2-0 ok | Georges Mikautadze / A. Freeman
+2026-12-12 Malaga v Barcelona: 1-4 -> 0-6 ok | Raphinha / Fermín
+2026-12-12 Manchester City v Chelsea: 3-2 -> 3-3 WRONG | E. Haaland / I. Ndiaye
+2026-12-12 Villarreal v Rayo Vallecano: 3-1 -> 2-0 ok | G. Mikautadze / N. Pépé
 2026-12-12 Liverpool v Leeds: 2-1 -> 0-0 WRONG | F. Wirtz / J. Trafford
 2026-12-09 Borussia Dortmund v Inter: 2-2 -> 2-1 WRONG | F. Esposito / M. Beier
 2026-12-09 PSV Eindhoven v Atletico Madrid: 1-3 -> 1-1 WRONG | Pablo Barrios Rivas / R. Pepi
@@ -27,16 +29,14 @@ team: winner 76%, draw 22%, loser 2%
 2026-12-08 AS Roma v Sporting CP: 2-1 -> 0-0 WRONG | D. Malen / Hermoso
 2026-12-08 Napoli v Club Brugge KV: 1-2 -> 2-1 WRONG | N. Tresoldi / B. Badiashile
 2026-12-08 Aston Villa v Paris Saint Germain: 1-3 -> 1-1 WRONG | O. Dembélé / J.  McGinn
-2026-12-08 Barcelona v Manchester City: 4-2 -> 2-1 ok | Raphael Dias Belloli / Dani Olmo
+2026-12-08 Barcelona v Manchester City: 4-2 -> 2-1 ok | Raphinha / Dani Olmo
 2026-12-08 Manchester United v RB Leipzig: 3-2 -> 1-1 WRONG | Bruno Fernandes / B. Gruda
 2026-12-06 Atletico Madrid v Real Betis: 3-2 -> 5-6 WRONG | Lee Kang-In / Isco
 2026-12-06 Juventus v Udinese: 3-1 -> 4-0 ok | Francisco Conceição / N. Woltemade
 2026-12-06 Tottenham v Arsenal: 0-2 -> 1-1 WRONG | K. Havertz / Gabriel Magalhães
 2026-12-06 Athletic Club v Real Madrid: 2-5 -> 1-1 WRONG | Kylian Mbappé / A. Güler
-2026-12-05 Barcelona v Celta Vigo: 6-1 -> 4-1 ok | Raphael Dias Belloli / Anthony Gordon
-2026-12-05 Brentford v Manchester City: 2-3 -> 1-1 WRONG | Erling Haaland / Erling Haaland
+2026-12-05 Barcelona v Celta Vigo: 6-1 -> 4-1 ok | Raphinha / A. Gordon
+2026-12-05 Brentford v Manchester City: 2-3 -> 1-1 WRONG | E. Haaland / E. Haaland
 2026-12-05 Napoli v Lecce: 3-0 -> 0-1 WRONG | B. Gilmour / W. Falcone
 2026-12-05 Villarreal v Real Sociedad: 3-1 -> 3-1 EXACT | Alberto Moleiro / Carlos Romero
 2026-12-05 Frosinone v Inter: 1-4 -> 4-4 WRONG | Lautaro Martínez / F. Esposito
-2026-12-05 Manchester United v Coventry: 3-0 -> 3-1 ok | Matheus Cunha / Bruno Fernandes
-2026-12-05 Chelsea v Liverpool: 1-2 -> 3-0 WRONG | F. Wirtz / Moises Caicedo
