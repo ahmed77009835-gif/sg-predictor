@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:53:12.786019+00:00",
+ "updated": "2026-12-12T16:56:23.145161+00:00",
  "matches": [
   {
    "id": "142",
@@ -9,7 +9,7 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T15:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-12T14:24:10.248621+00:00",
    "pick": {
     "score": "2-1",
@@ -40,8 +40,8 @@
     ],
     "motm": "F. Wirtz"
    },
-   "result": null,
-   "real_motm": null,
+   "result": "0-0",
+   "real_motm": "J. Trafford",
    "points": null
   },
   {
@@ -594,14 +594,14 @@
   },
   {
    "rank": 6,
-   "name": "محمد أبو روميه",
-   "points": 984,
+   "name": "مفيد",
+   "points": 985,
    "me": false
   },
   {
    "rank": 7,
-   "name": "مفيد",
-   "points": 982,
+   "name": "محمد أبو روميه",
+   "points": 984,
    "me": false
   },
   {
