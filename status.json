@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:54:37.746724+00:00",
+ "updated": "2026-12-12T13:58:23.239622+00:00",
  "matches": [
   {
    "id": "142",
@@ -534,86 +534,8 @@
   }
  ],
  "problems": [
-  "Manchester City v Chelsea: sending failed, will retry"
+  "Manchester City v Chelsea: sending failed, will retry",
+  "squads.txt not updated: GET /fixtures/538/players -> HTTP 503: "
  ],
- "leaderboard": [
-  {
-   "rank": 1,
-   "name": "عبيدة",
-   "points": 1122,
-   "me": false
-  },
-  {
-   "rank": 2,
-   "name": "نضال",
-   "points": 1034,
-   "me": false
-  },
-  {
-   "rank": 3,
-   "name": "طارق",
-   "points": 1015,
-   "me": false
-  },
-  {
-   "rank": 4,
-   "name": "مصطفى",
-   "points": 1011,
-   "me": false
-  },
-  {
-   "rank": 5,
-   "name": "أدهم جاسم",
-   "points": 1005,
-   "me": false
-  },
-  {
-   "rank": 6,
-   "name": "محمد أبو روميه",
-   "points": 984,
-   "me": false
-  },
-  {
-   "rank": 7,
-   "name": "مفيد",
-   "points": 982,
-   "me": false
-  },
-  {
-   "rank": 8,
-   "name": "محمد ملا",
-   "points": 978,
-   "me": false
-  },
-  {
-   "rank": 9,
-   "name": "بشير",
-   "points": 956,
-   "me": false
-  },
-  {
-   "rank": 10,
-   "name": "أحمد جاسم",
-   "points": 920,
-   "me": true
-  },
-  {
-   "rank": 11,
-   "name": "أبو نضال",
-   "points": 904,
-   "me": false
-  },
-  {
-   "rank": 12,
-   "name": "محمد جاسم",
-   "points": 767,
-   "me": false
-  },
-  {
-   "rank": 13,
-   "name": "أكرم البارودي",
-   "points": 754,
-   "me": false
-  }
- ]
+ "leaderboard": []
 }
