@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:05:57.285394+00:00",
+ "updated": "2026-12-12T17:09:07.224205+00:00",
  "matches": [
   {
    "id": "142",
@@ -52,7 +52,7 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T15:15:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-12T14:24:10.248646+00:00",
    "pick": {
     "score": "3-1",
@@ -87,19 +87,9 @@
     ],
     "motm": "Georges Mikautadze"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [],
-    "assists": [
-     {
-      "player_id": "822",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "2-0",
+   "real_motm": "A. Freeman",
+   "points": null
   },
   {
    "id": "144",
@@ -566,49 +556,49 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1122,
+   "points": 1126,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1034,
+   "points": 1038,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1015,
+   "points": 1019,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1011,
+   "points": 1016,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1005,
+   "points": 1010,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 985,
+   "points": 989,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 984,
+   "points": 988,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 978,
+   "points": 981,
    "me": false
   },
   {
@@ -620,19 +610,19 @@
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 920,
+   "points": 924,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 904,
+   "points": 908,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 767,
+   "points": 771,
    "me": false
   },
   {
