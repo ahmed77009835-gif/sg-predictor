@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:32:29.876996+00:00",
+ "updated": "2026-12-12T19:47:33.682808+00:00",
  "matches": [
   {
    "id": "142",
@@ -29,7 +29,7 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Alexander Isak",
+     "A. Isak",
      "C. Gakpo",
      "D. Calvert-Lewin"
     ],
@@ -74,18 +74,18 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Georges Mikautadze",
-     "Georges Mikautadze",
+     "G. Mikautadze",
+     "G. Mikautadze",
      "Alberto Moleiro",
      "Sergio Camello"
     ],
     "assists": [
      "Alberto Moleiro",
      "N. Pépé",
-     "Sergi Cardona Bermúdez",
+     "Sergi Cardona",
      "Isi Palazón"
     ],
-    "motm": "Georges Mikautadze"
+    "motm": "G. Mikautadze"
    },
    "result": "2-0",
    "real_motm": "N. Pépé",
@@ -99,7 +99,7 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-12T16:59:29.366625+00:00",
    "pick": {
     "score": "3-2",
@@ -123,55 +123,24 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "Erling Haaland",
-     "Erling Haaland",
-     "Antoine Semenyo",
-     "Cole Palmer",
-     "Emanuel Emegha"
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo",
+     "C. Palmer",
+     "E. Emegha"
     ],
     "assists": [
-     "Jeremy Doku",
-     "Elliot Anderson",
-     "Antoine Semenyo",
+     "J. Doku",
+     "E. Anderson",
+     "A. Semenyo",
      "Pedro Neto",
-     "Cole Palmer"
+     "C. Palmer"
     ],
-    "motm": "Erling Haaland"
+    "motm": "E. Haaland"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 5,
-    "scorers": [
-     {
-      "player_id": "424",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "647",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "423",
-      "assists": 1,
-      "points": 1
-     },
-     {
-      "player_id": "411",
-      "assists": 1,
-      "points": 1
-     },
-     {
-      "player_id": "658",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "3-3",
+   "real_motm": "I. Ndiaye",
+   "points": null
   },
   {
    "id": "533",
@@ -206,19 +175,19 @@
     "score": "1-4",
     "scorers": [
      "Chupe",
-     "Raphael Dias Belloli",
-     "Raphael Dias Belloli",
-     "Anthony Gordon",
+     "Raphinha",
+     "Raphinha",
+     "A. Gordon",
      "Fermín"
     ],
     "assists": [
      "Dani Lorenzo",
      "Dani Olmo",
      "Fermín",
-     "Raphael Dias Belloli",
+     "Raphinha",
      "J. Koundé"
     ],
-    "motm": "Raphael Dias Belloli"
+    "motm": "Raphinha"
    },
    "result": "0-6",
    "real_motm": "Fermín",
@@ -587,73 +556,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1135,
+   "points": 1140,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1044,
+   "points": 1047,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1026,
+   "points": 1032,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1024,
+   "points": 1029,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1017,
+   "points": 1021,
    "me": false
   },
   {
    "rank": 6,
-   "name": "محمد أبو روميه",
-   "points": 996,
+   "name": "مفيد",
+   "points": 1001,
    "me": false
   },
   {
    "rank": 7,
-   "name": "مفيد",
-   "points": 994,
+   "name": "محمد أبو روميه",
+   "points": 1000,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 988,
+   "points": 993,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 963,
+   "points": 966,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 930,
+   "points": 935,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 913,
+   "points": 917,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 778,
+   "points": 854,
    "me": false
   },
   {
