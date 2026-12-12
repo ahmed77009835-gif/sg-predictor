@@ -1,197 +1,6 @@
 {
- "updated": "2026-12-11T09:36:34.366231+00:00",
+ "updated": "2026-12-12T02:50:29.271268+00:00",
  "matches": [
-  {
-   "id": "458",
-   "home": "Rayo Vallecano",
-   "away": "Athletic Club",
-   "home_ar": null,
-   "away_ar": "أتلتيك بلباو",
-   "comp": "الدوري الإسباني",
-   "kickoff": "2026-12-09T19:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": {
-    "score": "2-3",
-    "scorers": [
-     "P. Aubameyang",
-     "Mario Soriano",
-     "Álex Berenguer",
-     "Oihan Sancet",
-     "I. Williams"
-    ],
-    "assists": [
-     "Mario Soriano",
-     "Luismi Cruz",
-     "Nico Williams",
-     "Jesús Areso",
-     "Robert Navarro"
-    ],
-    "motm": "Oihan Sancet",
-    "xi": false
-   },
-   "site": {
-    "score": "1-2",
-    "scorers": [
-     "I. Williams",
-     "Peio Canales",
-     "Sergio Camello"
-    ],
-    "assists": [
-     "Unai López",
-     "Álex Berenguer",
-     "Robert Navarro"
-    ],
-    "motm": "I. Williams"
-   },
-   "result": "0-5",
-   "real_motm": "Oihan Sancet",
-   "points": null
-  },
-  {
-   "id": "1031838",
-   "home": "Arsenal",
-   "away": "Real Madrid",
-   "home_ar": "أرسنال",
-   "away_ar": "ريال مدريد",
-   "comp": "دوري أبطال أوروبا",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": {
-    "score": "5-1",
-    "scorers": [
-     "K. Havertz",
-     "K. Havertz",
-     "V. Gyökeres",
-     "E. Eze",
-     "N. Madueke",
-     "Evanilson"
-    ],
-    "assists": [
-     "M. Ødegaard",
-     "D. Rice",
-     "E. Eze",
-     "R. Calafiori",
-     "N. Madueke",
-     "M. Tavernier"
-    ],
-    "motm": "K. Havertz",
-    "xi": false
-   },
-   "site": {
-    "score": "2-2",
-    "scorers": [
-     "V. Gyökeres",
-     "D. Rice",
-     "Kylian Mbappé",
-     "A. Güler"
-    ],
-    "assists": [
-     "D. Rice",
-     "A. Güler",
-     "J. Bellingham",
-     "C. Tzolis"
-    ],
-    "motm": "D. Rice"
-   },
-   "result": "2-4",
-   "real_motm": "Kylian Mbappé",
-   "points": null
-  },
-  {
-   "id": "1031869",
-   "home": "Liverpool",
-   "away": "FC Porto",
-   "home_ar": "ليفربول",
-   "away_ar": "بورتو",
-   "comp": "دوري أبطال أوروبا",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": null,
-   "site": {
-    "score": "3-1",
-    "scorers": [
-     "A. Mac Allister",
-     "Samu",
-     "L. Koumas",
-     "F. Wirtz"
-    ],
-    "assists": [
-     "L. Koumas",
-     "R. Ngumoha",
-     "B. Barcola",
-     "P. Rosario"
-    ],
-    "motm": "F. Wirtz"
-   },
-   "result": "1-2",
-   "real_motm": "Diogo Costa",
-   "points": null
-  },
-  {
-   "id": "1031877",
-   "home": "PSV Eindhoven",
-   "away": "Atletico Madrid",
-   "home_ar": null,
-   "away_ar": "أتلتيكو مدريد",
-   "comp": "دوري أبطال أوروبا",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": null,
-   "site": {
-    "score": "1-3",
-    "scorers": [
-     "Julián Álvarez",
-     "Giuliano Simeone Baldini",
-     "Ivan Perišić",
-     "Alejandro Baena Rodríguez"
-    ],
-    "assists": [
-     "Julián Álvarez",
-     "Alejandro Baena Rodríguez",
-     "G. Til",
-     "Giuliano Simeone Baldini"
-    ],
-    "motm": "Pablo Barrios Rivas"
-   },
-   "result": "1-1",
-   "real_motm": "R. Pepi",
-   "points": null
-  },
-  {
-   "id": "1031895",
-   "home": "Borussia Dortmund",
-   "away": "Inter",
-   "home_ar": "بوروسيا دورتموند",
-   "away_ar": "إنتر ميلان",
-   "comp": "دوري أبطال أوروبا",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": null,
-   "site": {
-    "score": "2-2",
-    "scorers": [
-     "Lautaro Martínez",
-     "S. Guirassy",
-     "C. Chukwuemeka",
-     "M. Thuram"
-    ],
-    "assists": [
-     "J. Bellingham",
-     "A. Diouf",
-     "F. Dimarco",
-     "F. Nmecha"
-    ],
-    "motm": "F. Esposito"
-   },
-   "result": "2-1",
-   "real_motm": "M. Beier",
-   "points": null
-  },
   {
    "id": "142",
    "home": "Liverpool",
@@ -200,8 +9,8 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T15:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-12T02:50:10.768252+00:00",
    "pick": {
     "score": "4-3",
     "scorers": [
@@ -226,10 +35,26 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "4-3",
+    "scorers": [
+     "A. Isak",
+     "A. Isak",
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "D. Calvert-Lewin",
+     "D. Calvert-Lewin",
+     "L. Nmecha"
+    ],
+    "assists": [
+     "F. Wirtz",
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "M. Kerkez",
+     "G. Gudmundsson",
+     "B. Aaronson",
+     "J. Bogle"
+    ],
+    "motm": "F. Wirtz"
    },
    "result": null,
    "real_motm": null,
@@ -243,8 +68,8 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T15:15:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-12T02:50:10.768284+00:00",
    "pick": {
     "score": "5-1",
     "scorers": [
@@ -267,10 +92,24 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "5-1",
+    "scorers": [
+     "G. Mikautadze",
+     "G. Mikautadze",
+     "Gerard Moreno",
+     "Ayoze Pérez",
+     "Alberto Moleiro",
+     "Sergio Camello"
+    ],
+    "assists": [
+     "Alberto Moleiro",
+     "Alberto Moleiro",
+     "N. Pépé",
+     "Sergi Cardona",
+     "Santi Comesaña",
+     "Isi Palazón"
+    ],
+    "motm": "Alberto Moleiro"
    },
    "result": null,
    "real_motm": null,
@@ -284,8 +123,8 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-12T02:50:10.768288+00:00",
    "pick": {
     "score": "5-1",
     "scorers": [
@@ -308,10 +147,24 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "5-1",
+    "scorers": [
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo",
+     "I. Ndiaye",
+     "E. Fernández",
+     "C. Palmer"
+    ],
+    "assists": [
+     "E. Fernández",
+     "E. Fernández",
+     "I. Ndiaye",
+     "A. Semenyo",
+     "Matheus Nunes",
+     "Pedro Neto"
+    ],
+    "motm": "E. Haaland"
    },
    "result": null,
    "real_motm": null,
@@ -325,8 +178,8 @@
    "away_ar": "برشلونة",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-12T02:50:10.768289+00:00",
    "pick": {
     "score": "1-5",
     "scorers": [
@@ -349,10 +202,24 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-5",
+    "scorers": [
+     "Adrián Niño Heredia",
+     "Raphinha",
+     "Raphinha",
+     "Fermín",
+     "Dani Olmo",
+     "Gabriel Jesus"
+    ],
+    "assists": [
+     "Joaquín Muñoz",
+     "Dani Olmo",
+     "Raphinha",
+     "Alejandro Balde",
+     "J. Koundé",
+     "Fermín"
+    ],
+    "motm": "Raphinha"
    },
    "result": null,
    "real_motm": null,
@@ -676,6 +543,27 @@
     "motm": "Kylian Mbappé",
     "xi": false
    },
+   "site": {
+    "score": null,
+    "scorers": [],
+    "assists": [],
+    "motm": null
+   },
+   "result": null,
+   "real_motm": null,
+   "points": null
+  },
+  {
+   "id": "905",
+   "home": "Juventus",
+   "away": "Monza",
+   "home_ar": "يوفنتوس",
+   "away_ar": null,
+   "comp": "الدوري الإيطالي",
+   "kickoff": "2026-12-14T19:45:00.000Z",
+   "state": "no_pick",
+   "sent_at": null,
+   "pick": null,
    "site": {
     "score": null,
     "scorers": [],
