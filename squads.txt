@@ -1,4 +1,4 @@
-# updated 2026-12-12 18:46 (local time)
+# updated 2026-12-12 18:50 (local time)
 
 ### Liverpool v Leeds  [Premier League]  Sat 12/12 19:00  (you predicted)
 Liverpool  (OFFICIAL LINEUP OUT)
@@ -13,16 +13,16 @@ Leeds  (OFFICIAL LINEUP OUT)
   OUT: A. Cairns (Not in official match squad), Darryl Merveil Ombang (Not in official match squad), R. Mahady (Not in official match squad), F. Lane (Not in official match squad), J. Lienou (Not in official match squad), Alfie Cresswell (Not in official match squad), B. Aaronson (Foot Injury), C. Mills (Not in official match squad), O. Pickles (Not in official match squad), R. Chadwick-Chaplin (Not in official match squad), N. Okafor (Groin Injury)
 
 ### Villarreal v Rayo Vallecano  [La Liga]  Sat 12/12 19:15  (you predicted)
-Villarreal
-  Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, N. El Jmili, T. Oluwaseyi
-  Midfielder: Alberto Moleiro, C. Macia, C. Tidiane Thiam, M. Martinez, N. Pépé, P. Gueye, S. Barrera, Santi Comesaña
-  Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, S. Mouriño, Sergi Cardona
-  OUT: Renato Veiga (Knee Injury), A. Diatta (Muscle Injury), N. Saliba (Ankle Injury), T. Buchanan (Hamstring Injury)
-Rayo Vallecano
-  Attacker: Alemão, E. Eto'o, Fran Pérez, G. Tsitaishvili, Jorge de Frutos, Rayane Belid, Sergio Camello, Álvaro García
-  Midfielder: G. Bouare, I. Alonso Martin, Isi Palazón, M. Roman, P. Ciss, Pedro Díaz, R. Nteka, Samu Becerra, Óscar Valentín
-  Defender: A. Rațiu, Adrià Pedrosa, F. Lejeune, I. Balliu, J. Vertrouwd, M. Kumbulla, Marco de las Sías, Mujaid Sadick, Pelayo Fernández, Sergio Lozano
-  OUT: A. Batalla (Broken Fibula), Luiz Felipe (Knee Injury), Unai López (Yellow Cards)
+Villarreal  (OFFICIAL LINEUP OUT)
+  Attacker: Alberto Moleiro *XI, Ayoze Pérez, G. Mikautadze *XI, Gerard Moreno, Ilias Akhomach, N. El Jmili
+  Midfielder: C. Macia *XI, C. Tidiane Thiam, Carlos Romero *XI, N. Pépé *XI, P. Gueye, Santi Comesaña *XI
+  Defender: A. Freeman *XI, J. Foyth, Logan Costa *XI, Pau Navarro, S. Mouriño *XI, Sergi Cardona *XI
+  OUT: Y. Kinareykin (Not in official match squad), C. Bonafe (Not in official match squad), E. Chukwuma (Not in official match squad), E. Pujol (Not in official match squad), Renato Veiga (Knee Injury), A. Diatta (Muscle Injury), M. Martinez (Not in official match squad), N. Saliba (Ankle Injury), S. Barrera (Not in official match squad), T. Buchanan (Hamstring Injury), A. Garcia (Not in official match squad), A. Kaares (Not in official match squad), J. A. Gaitan Diaz (Not in official match squad), T. Oluwaseyi (Not in official match squad), R. Rocafort (Not in official match squad)
+Rayo Vallecano  (OFFICIAL LINEUP OUT)
+  Attacker: Alemão, Fran Pérez, Jorge de Frutos, Rayane Belid, Sergio Camello *XI
+  Midfielder: G. Bouare, G. Tsitaishvili *XI, Isi Palazón *XI, Pedro Díaz *XI, R. Nteka, Álvaro García *XI, Óscar Valentín *XI
+  Defender: A. Rațiu *XI, Adrià Pedrosa, F. Lejeune *XI, I. Balliu, J. Vertrouwd *XI, M. Kumbulla, Mujaid Sadick, P. Ciss *XI, Pelayo Fernández
+  OUT: A. Batalla (Broken Fibula), Adrián Molina (Not in official match squad), Luiz Felipe (Knee Injury), Marco de las Sías (Not in official match squad), Sergio Lozano (Not in official match squad), I. Alonso Martin (Not in official match squad), M. Roman (Not in official match squad), Samu Becerra (Not in official match squad), Unai López (Yellow Cards), E. Eto'o (Not in official match squad), E. Eto'o (Not in official match squad)
 
 ### Manchester City v Chelsea  [Premier League]  Sat 12/12 21:30  (you predicted)
 Manchester City
