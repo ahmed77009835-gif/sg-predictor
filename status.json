@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:46:59.061609+00:00",
+ "updated": "2026-12-12T19:02:03.407633+00:00",
  "matches": [
   {
    "id": "142",
@@ -131,7 +131,7 @@
     ],
     "assists": [
      "Jeremy Doku",
-     "E. Anderson",
+     "Elliot Anderson",
      "Antoine Semenyo",
      "Pedro Neto",
      "C. Palmer"
@@ -141,7 +141,7 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 3,
+    "total": 4,
     "scorers": [
      {
       "player_id": "424",
@@ -152,6 +152,11 @@
     "assists": [
      {
       "player_id": "423",
+      "assists": 1,
+      "points": 1
+     },
+     {
+      "player_id": "411",
       "assists": 1,
       "points": 1
      },
@@ -198,7 +203,7 @@
      "Chupe",
      "Raphael Dias Belloli",
      "Raphael Dias Belloli",
-     "A. Gordon",
+     "Anthony Gordon",
      "Fermín López"
     ],
     "assists": [
