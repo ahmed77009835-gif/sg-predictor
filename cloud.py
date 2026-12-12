@@ -4,8 +4,9 @@
 Every run (every ~10 min, and right after Claude pushes picks.json):
   1. logs in with the SG_USER / SG_PIN secrets (set by Ahmed in GitHub -> Settings -> Secrets)
   2. sends Claude's picks from picks.json:
-       - an early version as soon as the match is within 24 h (so a match is never missed)
-       - again every time the pick changes (e.g. the line-up check), until the match locks
+       - the pick Claude made from the OFFICIAL line-up ("xi": true), as soon as it is pushed
+       - only if that never came: Claude's earlier pick, 15 minutes before kickoff (safety net)
+       - again whenever the pick changes, until the match locks
        - never touches a match Ahmed predicted himself on the site
   3. writes squads.txt (players for Claude), status.json (for the phone page),
      and every hour performance.txt + review.txt
@@ -23,7 +24,7 @@ import predictor as P
 HERE = P.HERE
 SENT = os.path.join(P.CACHE, "sent.json")
 STATE = os.path.join(P.CACHE, "cloud_state.json")
-EARLY = timedelta(hours=24)
+FALLBACK = timedelta(minutes=15)
 
 
 def jload(fn, default):
@@ -111,7 +112,11 @@ def main(api=None, me_id=None):
     plans = []
     for f in upcoming:
         pk = find_pick(picks, f)
-        if not pk or f.get("lock", {}).get("locked") or ko(f) - now > EARLY:
+        if not pk or f.get("lock", {}).get("locked"):
+            continue
+        # Ahmed (12/12): send only the line-up-checked pick (xi). The early pick is sent only as a
+        # safety net in the last FALLBACK minutes if the line-up check did not come.
+        if not pk.get("xi") and ko(f) - now > FALLBACK:
             continue
         fid = str(f["id"])
         mine = (f.get("prediction_status") or {}).get("predicted")
