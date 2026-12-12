@@ -64,6 +64,28 @@ def creds():
     return user, pin
 
 
+def repair(api, f, pk, players):
+    """The site refused the pick (e.g. PREDICTION_PLAYER_INVALID). Find the name it refuses by
+    leaving out one name at a time; send the first version it accepts. Returns that name or None."""
+    names = []
+    for nm in list(pk.get("scorers", [])) + list(pk.get("assists", [])) + [pk.get("motm")]:
+        if nm and nm not in names:
+            names.append(nm)
+    for nm in names:
+        alt = dict(pk)
+        alt["scorers"] = [x for x in pk.get("scorers", []) if x != nm]
+        alt["assists"] = [x for x in pk.get("assists", []) if x != nm]
+        if pk.get("motm") == nm:
+            alt["motm"] = next((x for x in alt["scorers"] if x), None)
+        try:
+            api.call("PUT", f"/fixtures/{f['id']}/prediction", P.plan_exact(f, alt, players))
+            print(f"  repaired {f['home_name']} v {f['away_name']}: left out {nm}")
+            return nm
+        except Exception as e:
+            print(f"  without {nm}: still refused ({str(e)[:80]})")
+    return None
+
+
 def main(api=None, me_id=None):
     """One pass. Returns minutes until the next kickoff that still needs watching."""
     user, pin = creds()
@@ -110,7 +132,12 @@ def main(api=None, me_id=None):
         plans.append((f, P.plan_exact(f, pk, players), tag, players, h, bool(pk.get("xi"))))
     if plans:
         ok = P.show_and_submit(api, [p[:4] for p in plans], ask=False, relogin=relogin)
-        for f, _, _, _, h, xi in plans:
+        for f, _, _, players, h, xi in plans:
+            if f["id"] not in ok:
+                bad = repair(api, f, find_pick(picks, f), players)
+                if bad is not None:
+                    ok.add(f["id"])
+                    problems.append(f"{f['home_name']} v {f['away_name']}: the site refused {bad} - sent without that name")
             if f["id"] in ok:
                 sent[str(f["id"])] = {"hash": h, "xi": xi, "at": datetime.now(timezone.utc).isoformat()}
             else:
