@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:56:23.145161+00:00",
+ "updated": "2026-12-12T16:59:37.539902+00:00",
  "matches": [
   {
    "id": "142",
@@ -74,18 +74,18 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Georges Mikautadze",
-     "Georges Mikautadze",
+     "G. Mikautadze",
+     "G. Mikautadze",
      "Alberto Moleiro",
      "Sergio Camello"
     ],
     "assists": [
      "Alberto Moleiro",
-     "Nicolas Pépé",
-     "Sergi Cardona Bermúdez",
+     "N. Pépé",
+     "Sergi Cardona",
      "Isi Palazón"
     ],
-    "motm": "Georges Mikautadze"
+    "motm": "G. Mikautadze"
    },
    "result": null,
    "real_motm": null,
@@ -110,7 +110,7 @@
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T17:30:00.000Z",
    "state": "sent_xi",
-   "sent_at": "2026-12-12T16:52:45.890245+00:00",
+   "sent_at": "2026-12-12T16:59:29.366625+00:00",
    "pick": {
     "score": "3-2",
     "scorers": [
@@ -122,7 +122,7 @@
     ],
     "assists": [
      "J. Doku",
-     "E. Fernández",
+     "E. Anderson",
      "A. Semenyo",
      "Pedro Neto",
      "C. Palmer"
@@ -141,6 +141,7 @@
     ],
     "assists": [
      "J. Doku",
+     "E. Anderson",
      "A. Semenyo",
      "Pedro Neto",
      "C. Palmer"
