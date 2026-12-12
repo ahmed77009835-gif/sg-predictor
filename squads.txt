@@ -1,6 +1,6 @@
-# updated 2026-12-12 06:50 (local time)
+# updated 2026-12-12 10:49 (local time)
 
-### Liverpool v Leeds  [Premier League]  Sat 12/12 19:00
+### Liverpool v Leeds  [Premier League]  Sat 12/12 19:00  (you predicted)
 Liverpool
   Attacker: A. Isak, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, Víctor Muñoz
   Midfielder: D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Ngumoha, T. Nyoni, W. Endo
@@ -12,7 +12,7 @@ Leeds
   Defender: F. Lane, J. Bijol, J. Justin, J. Lienou, J. Rodon, M. Bard, N. Elvedi, T. Muharemović
   OUT: B. Aaronson (Foot Injury), D. James (Muscle Injury), N. Okafor (Groin Injury)
 
-### Villarreal v Rayo Vallecano  [La Liga]  Sat 12/12 19:15
+### Villarreal v Rayo Vallecano  [La Liga]  Sat 12/12 19:15  (you predicted)
 Villarreal
   Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, N. El Jmili, T. Oluwaseyi
   Midfielder: Alberto Moleiro, C. Macia, C. Tidiane Thiam, M. Martinez, N. Pépé, P. Gueye, S. Barrera, Santi Comesaña
@@ -24,7 +24,7 @@ Rayo Vallecano
   Defender: A. Rațiu, Adrià Pedrosa, F. Lejeune, I. Balliu, J. Vertrouwd, M. Kumbulla, Marco de las Sías, Mujaid Sadick, Pelayo Fernández, Sergio Lozano
   OUT: A. Batalla (Broken Fibula), Luiz Felipe (Knee Injury), Unai López (Yellow Cards)
 
-### Manchester City v Chelsea  [Premier League]  Sat 12/12 21:30
+### Manchester City v Chelsea  [Premier League]  Sat 12/12 21:30  (you predicted)
 Manchester City
   Attacker: A. Semenyo, Allan, E. Haaland
   Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, P. Foden, R. Cherki, R. McAidoo
@@ -36,7 +36,7 @@ Chelsea
   Defender: Denner, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
   OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), R. James (Knee Injury), João Pedro (Thigh Injury)
 
-### Malaga v Barcelona  [La Liga]  Sat 12/12 21:30
+### Malaga v Barcelona  [La Liga]  Sat 12/12 21:30  (you predicted)
 Malaga
   Attacker: Adrián Niño Heredia, Chupe, Eneko Jauregi, H. Abaida, J. Fernandez
   Midfielder: Dani Lorenzo, David Larrubia, Izan Merino, J. Cajuste, Joaquín Muñoz, Joseph Otunenche, Juan Cruz, Pablo Martínez, Rafa Rodríguez, Ramón Enríquez
@@ -55,17 +55,17 @@ Lazio
   Defender: D. Doekhi, Diogo Leite, Filipe Bordon, L. Pellegrini, M. Morelli, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
   OUT: A. Marušić (Muscle Injury), J. Šutalo (Muscle Injury), Nuno Tavares (Muscle Injury), F. Dele-Bashiru (Red Card)
 AS Roma
-  Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, P. Dybala, Rodrigo Mora, S. Castro
-  Midfielder: B. Cristante, E. Lulli, G. Giammattei, M. Bah, M. Koné, M. Soulé, M. de Roon, N. Molina, N. Pisilli
+  Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, M. Soulé, P. Dybala, Rodrigo Mora, S. Castro
+  Midfielder: B. Cristante, E. Lulli, G. Giammattei, M. Bah, M. Koné, M. de Roon, N. Molina, N. Pisilli
   Defender: D. Ghilardi, E. Ndicka, Hermoso, K. Koulierakis, L. Balerdi, M. Seck
   OUT: Devis Vasquez (Inactive), G. Mancini (Ankle Injury), D. Rensch (Muscle Injury), L. Pellegrini (Thigh Injury), Wesley (Groin Injury)
 
 ### Atletico Madrid v Valencia  [La Liga]  Sun 13/12 17:00
 Atletico Madrid
-  Attacker: Arnau Ortiz, Jonathan David, Julián Álvarez, Lee Kang-In, Sergio Esteban
-  Midfielder: Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, Morten Hjulmand, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
+  Attacker: Arnau Ortiz, Johnny Cardoso, Jonathan David, Julián Álvarez, Sergio Esteban
+  Midfielder: Giuliano Simeone Baldini, J. Castillo, Koke, Lee Kang-In, Morten Hjulmand, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
   Defender: A. Yaakobishvili, Alejandro Grimaldo, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
-  OUT: Cristian Romero (Personal Reasons), Alejandro Baena Rodríguez (Groin Injury), Ademola Lookman (Knee Injury), Alexander Sørloth (Calf Injury)
+  OUT: Cristian Romero (Personal Reasons), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury)
 Valencia
   Attacker: A. Danjuma, Aimar Blázquez, Dani Raba, Hugo Duro, Luis Rioja, U. Sadiq
   Midfielder: Aaron Mayol, David Otorbi, F. Ugrinic, G. Rodríguez, Harvey Elliott, J. Dura, Javi Guerra, M. Martinez, Pablo Carmine Maffeo Becerra, Pepelu, R. Sato
@@ -74,21 +74,21 @@ Valencia
 
 ### Arsenal v Bournemouth  [Premier League]  Sun 13/12 18:00
 Arsenal
-  Attacker: A. Annous, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
+  Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
   Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
   OUT: B. Saka (Thigh Injury)
 Bournemouth
   Attacker: B. Doak, D. Jebbison, E. Kroupi, Evanilson, J. Kluivert, Rayan, Á. Rodríguez
   Midfielder: A. Adli, A. Scott, C. Stevens, D. Brooks, L. Cook, M. Tavernier, Malcom Dacosta, R. Christie, T. Adams, Z. Christie
-  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, J. Aibangbee, J. Hill, J. Soler, M. Aarons
+  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, J. Aibangbee, J. Hill, J. Soler, M. Aarons, Álex Jiménez
   OUT: J. Araujo (Thigh Injury), Juanlu Sánchez (Ankle Injury), A. Tóth (Muscle Injury)
 
 ### Inter v Torino  [Serie A]  Sun 13/12 18:00
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi
-  Midfielder: A. Diouf, A. Stanković, C. Jones, D. Spence, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
-  Defender: B. Pavard, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji, Y. Bisseck
+  Midfielder: A. Diouf, A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
+  Defender: B. Pavard, D. Spence, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji, Y. Bisseck
   OUT: A. Bastoni (Muscle Injury), Carlos Augusto (Calf Injury), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury), M. Thuram (Muscle Injury)
 Torino
   Attacker: C. Adams, D. Zapata, G. Simeone, P. Pellegri, S. Kulenović, Z. Aboukhlal
@@ -115,8 +115,8 @@ Crystal Palace
   Defender: A. Disasi, C. Richards, C. Smith, D. Benamar, G. King, H. Ahanor, J. Canvot, T. Tomiyasu, Óscar Mingueza
   OUT: C. Riad (Knee Injury - ACL), B. Chilwell (Illness), T. Mitchell (Knee Injury), I. Sarr (Groin Injury), J. Strand Larsen (Ankle Injury)
 Manchester United
-  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, M. Mount, Matheus Cunha, T. Fletcher, Y. Tielemans
+  Attacker: A. Diallo, J. Gabriel, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, J. Zirkzee, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), C. Baleba (Thigh Injury), K. Mainoo (Illness), B. Šeško (Leg Injury), M. Rashford (Hip Injury)
 
