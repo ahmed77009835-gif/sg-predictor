@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:36:01.205402+00:00",
+ "updated": "2026-12-12T08:51:23.416163+00:00",
  "matches": [
   {
    "id": "142",
@@ -10,49 +10,33 @@
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T15:00:00.000Z",
    "state": "sent_early",
-   "sent_at": "2026-12-12T02:50:10.768252+00:00",
+   "sent_at": "2026-12-12T08:51:13.388565+00:00",
    "pick": {
-    "score": "4-3",
+    "score": "2-1",
     "scorers": [
      "A. Isak",
-     "A. Isak",
      "F. Wirtz",
-     "D. Szoboszlai",
-     "D. Calvert-Lewin",
-     "D. Calvert-Lewin",
-     "L. Nmecha"
+     "D. Calvert-Lewin"
     ],
     "assists": [
-     "F. Wirtz",
      "D. Szoboszlai",
      "F. Wirtz",
-     "M. Kerkez",
-     "G. Gudmundsson",
-     "B. Aaronson",
-     "J. Bogle"
+     "G. Gudmundsson"
     ],
     "motm": "F. Wirtz",
     "xi": false
    },
    "site": {
-    "score": "4-3",
+    "score": "2-1",
     "scorers": [
      "A. Isak",
-     "A. Isak",
      "F. Wirtz",
-     "D. Szoboszlai",
-     "D. Calvert-Lewin",
-     "D. Calvert-Lewin",
-     "L. Nmecha"
+     "D. Calvert-Lewin"
     ],
     "assists": [
-     "F. Wirtz",
-     "F. Wirtz",
      "D. Szoboszlai",
-     "M. Kerkez",
-     "G. Gudmundsson",
-     "B. Aaronson",
-     "J. Bogle"
+     "F. Wirtz",
+     "G. Gudmundsson"
     ],
     "motm": "F. Wirtz"
    },
@@ -69,44 +53,36 @@
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T15:15:00.000Z",
    "state": "sent_early",
-   "sent_at": "2026-12-12T02:50:10.768284+00:00",
+   "sent_at": "2026-12-12T08:51:13.388598+00:00",
    "pick": {
-    "score": "5-1",
+    "score": "3-1",
     "scorers": [
      "G. Mikautadze",
-     "G. Mikautadze",
-     "Gerard Moreno",
      "Ayoze Pérez",
      "Alberto Moleiro",
-     "Sergio Camello"
+     "Jorge de Frutos"
     ],
     "assists": [
      "Alberto Moleiro",
-     "Alberto Moleiro",
      "N. Pépé",
      "Sergi Cardona",
-     "Santi Comesaña",
      "Isi Palazón"
     ],
     "motm": "Alberto Moleiro",
     "xi": false
    },
    "site": {
-    "score": "5-1",
+    "score": "3-1",
     "scorers": [
      "G. Mikautadze",
-     "G. Mikautadze",
-     "Gerard Moreno",
      "Ayoze Pérez",
      "Alberto Moleiro",
-     "Sergio Camello"
+     "Jorge de Frutos"
     ],
     "assists": [
      "Alberto Moleiro",
-     "Alberto Moleiro",
      "N. Pépé",
      "Sergi Cardona",
-     "Santi Comesaña",
      "Isi Palazón"
     ],
     "motm": "Alberto Moleiro"
@@ -123,23 +99,19 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "sent_early",
+   "state": "waiting",
    "sent_at": "2026-12-12T02:50:10.768288+00:00",
    "pick": {
-    "score": "5-1",
+    "score": "3-1",
     "scorers": [
      "E. Haaland",
      "E. Haaland",
-     "A. Semenyo",
      "I. Ndiaye",
-     "E. Fernández",
      "C. Palmer"
     ],
     "assists": [
      "E. Fernández",
-     "E. Fernández",
      "I. Ndiaye",
-     "A. Semenyo",
      "Matheus Nunes",
      "Pedro Neto"
     ],
@@ -179,45 +151,41 @@
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T17:30:00.000Z",
    "state": "sent_early",
-   "sent_at": "2026-12-12T02:50:10.768289+00:00",
+   "sent_at": "2026-12-12T08:51:13.388606+00:00",
    "pick": {
-    "score": "1-5",
+    "score": "1-4",
     "scorers": [
-     "Adrián Niño Heredia",
+     "Chupe",
      "Raphinha",
-     "Raphinha",
-     "Fermín",
-     "Dani Olmo",
-     "Gabriel Jesus"
+     "Gabriel Jesus",
+     "A. Gordon",
+     "Fermín"
     ],
     "assists": [
      "Joaquín Muñoz",
-     "Dani Olmo",
+     "Fermín",
      "Raphinha",
      "Alejandro Balde",
-     "J. Koundé",
-     "Fermín"
+     "K. Adeyemi"
     ],
     "motm": "Raphinha",
     "xi": false
    },
    "site": {
-    "score": "1-5",
+    "score": "1-4",
     "scorers": [
-     "Adrián Niño Heredia",
+     "Chupe",
      "Raphinha",
-     "Raphinha",
-     "Fermín",
-     "Dani Olmo",
-     "Gabriel Jesus"
+     "Gabriel Jesus",
+     "A. Gordon",
+     "Fermín"
     ],
     "assists": [
      "Joaquín Muñoz",
-     "Dani Olmo",
+     "Fermín",
      "Raphinha",
      "Alejandro Balde",
-     "J. Koundé",
-     "Fermín"
+     "K. Adeyemi"
     ],
     "motm": "Raphinha"
    },
@@ -236,24 +204,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "3-4",
+    "score": "1-2",
     "scorers": [
-     "M. Zaccagni",
      "T. Noslin",
-     "G. Isaksen",
      "D. Malen",
-     "D. Malen",
-     "M. Soulé",
      "Rodrigo Mora"
     ],
     "assists": [
-     "G. Isaksen",
-     "D. Frattesi",
-     "Pedraza",
+     "M. Zaccagni",
      "M. Soulé",
-     "Rodrigo Mora",
-     "N. Molina",
-     "B. Cristante"
+     "Rodrigo Mora"
     ],
     "motm": "D. Malen",
     "xi": false
@@ -279,21 +239,17 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "5-1",
+    "score": "3-1",
     "scorers": [
      "Julián Álvarez",
-     "Julián Álvarez",
      "Jonathan David",
-     "Alejandro Grimaldo",
      "Giuliano Simeone Baldini",
      "Hugo Duro"
     ],
     "assists": [
      "Alejandro Grimaldo",
-     "Alejandro Grimaldo",
-     "Koke",
      "Lee Kang-In",
-     "Marcos Llorente",
+     "Koke",
      "Luis Rioja"
     ],
     "motm": "Julián Álvarez",
@@ -320,21 +276,15 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "5-1",
+    "score": "2-1",
     "scorers": [
      "K. Havertz",
-     "K. Havertz",
      "V. Gyökeres",
-     "E. Eze",
-     "N. Madueke",
      "Evanilson"
     ],
     "assists": [
      "M. Ødegaard",
      "D. Rice",
-     "E. Eze",
-     "R. Calafiori",
-     "N. Madueke",
      "M. Tavernier"
     ],
     "motm": "K. Havertz",
@@ -361,24 +311,20 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "5-1",
+    "score": "3-1",
     "scorers": [
-     "Lautaro Martínez",
-     "Lautaro Martínez",
      "F. Esposito",
-     "N. Barella",
-     "F. Dimarco",
+     "Lautaro Martínez",
+     "P. Sučić",
      "C. Adams"
     ],
     "assists": [
-     "F. Dimarco",
+     "A. Diouf",
      "F. Dimarco",
      "N. Barella",
-     "Luis Henrique",
-     "F. Esposito",
-     "N. Vlašić"
+     "G. Gineitis"
     ],
-    "motm": "Lautaro Martínez",
+    "motm": "F. Esposito",
     "xi": false
    },
    "site": {
@@ -402,20 +348,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "2-3",
+    "score": "1-2",
     "scorers": [
      "P. Aubameyang",
-     "Mario Soriano",
-     "Álex Berenguer",
      "Oihan Sancet",
      "I. Williams"
     ],
     "assists": [
      "Mario Soriano",
-     "Luismi Cruz",
      "Nico Williams",
-     "Jesús Areso",
-     "Robert Navarro"
+     "Jesús Areso"
     ],
     "motm": "Oihan Sancet",
     "xi": false
@@ -441,20 +383,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "2-3",
+    "score": "1-2",
     "scorers": [
      "J. Mateta",
-     "Yeremy Pino",
      "Bruno Fernandes",
-     "Matheus Cunha",
-     "B. Mbeumo"
+     "Matheus Cunha"
     ],
     "assists": [
      "Yeremy Pino",
-     "A. Wharton",
      "Bruno Fernandes",
-     "B. Mbeumo",
-     "Diogo Dalot"
+     "B. Mbeumo"
     ],
     "motm": "Bruno Fernandes",
     "xi": false
@@ -480,26 +418,18 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "4-3",
+    "score": "2-1",
     "scorers": [
      "R. Højlund",
-     "R. Højlund",
      "S. McTominay",
-     "K. De Bruyne",
-     "C. Pulišić",
-     "Gonçalo Ramos",
-     "Diego Moreira"
+     "C. Pulišić"
     ],
     "assists": [
      "K. De Bruyne",
-     "K. De Bruyne",
      "M. Politano",
-     "G. Di Lorenzo",
-     "L. Modrić",
-     "P. Estupiñán",
-     "C. Pulišić"
+     "L. Modrić"
     ],
-    "motm": "S. McTominay",
+    "motm": "K. De Bruyne",
     "xi": false
    },
    "site": {
@@ -523,22 +453,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "5-1",
+    "score": "3-0",
     "scorers": [
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius Júnior",
-     "J. Bellingham",
-     "A. Güler",
-     "A. Budimir"
+     "Vinícius Júnior"
     ],
     "assists": [
-     "T. Alexander-Arnold",
      "A. Güler",
-     "Vinícius Júnior",
      "J. Bellingham",
-     "Kylian Mbappé",
-     "Aimar Oroz"
+     "Vinícius Júnior"
     ],
     "motm": "Kylian Mbappé",
     "xi": false
@@ -561,9 +485,25 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-14T19:45:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-1",
+    "scorers": [
+     "N. Woltemade",
+     "Francisco Conceição",
+     "E. Zhegrova",
+     "P. Cutrone"
+    ],
+    "assists": [
+     "Francisco Conceição",
+     "A. Cambiaso",
+     "E. Zhegrova",
+     "A. Colpani"
+    ],
+    "motm": "N. Woltemade",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -575,7 +515,9 @@
    "points": null
   }
  ],
- "problems": [],
+ "problems": [
+  "Manchester City v Chelsea: sending failed, will retry"
+ ],
  "leaderboard": [
   {
    "rank": 1,
