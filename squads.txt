@@ -1,28 +1,28 @@
-# updated 2026-12-12 21:02 (local time)
+# updated 2026-12-12 21:05 (local time)
 
 ### Manchester City v Chelsea  [Premier League]  Sat 12/12 21:30  (you predicted)
-Manchester City
-  Attacker: A. Semenyo, Allan, E. Haaland
-  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, P. Foden, R. Cherki, R. McAidoo
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovacic (Inactive)
-Chelsea
-  Attacker: D. Welbeck, E. Emegha, Estêvão, J. Bynoe-Gittens
-  Midfielder: C. Palmer, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
-  Defender: Denner, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
-  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), R. James (Knee Injury), Joao Pedro (Thigh Injury)
+Manchester City  (OFFICIAL LINEUP OUT)
+  Attacker: Allan, E. Haaland *XI, I. Ndiaye
+  Midfielder: A. Bouaddi *XI, A. Semenyo *XI, E. Anderson *XI, E. Fernández *XI, J. Doku *XI, Matheus Nunes, P. Foden, R. Cherki
+  Defender: A. Khusanov *XI, J. Gvardiol *XI, M. Guéhi *XI, N. O&apos;Reilly, R. Lewis, Rúben Dias *XI, Vitor Nunes
+  OUT: M. Bettinelli (Not in official match squad), K. Braithwaite (Not in official match squad), R. Aït-Nouri (Not in official match squad), D. Oliver (Not in official match squad), F. Samba (Not in official match squad), M. Kovacic (Inactive), R. McAidoo (Not in official match squad), J. Wilson-Esbrand (Not in official match squad)
+Chelsea  (OFFICIAL LINEUP OUT)
+  Attacker: D. Welbeck, E. Emegha *XI, Estêvão
+  Midfielder: C. Palmer *XI, Geovany Tcherno Quenda, J. Henderson, M. Caicedo *XI, M. Rogers *XI, Pedro Neto *XI, R. Lavia *XI, V. Barco
+  Defender: Joshua Kofi Acheampong *XI, L. Colwill *XI, M. Gusto, M. Lacroix, M. Palestra *XI, Pep Chavarría *XI, W. Fofana
+  OUT: G. Słonina (Not in official match squad), T. Sharman-Lowe (Not in official match squad), A. Anselmino (Thigh Injury), Denner (Not in official match squad), J. Hato (Back Injury), O. Subuloye (Not in official match squad), R. James (Knee Injury), Harrison Bettoni (Not in official match squad), M. Nicoll-Jazuli (Not in official match squad), R. Watson (Not in official match squad), J. Bynoe-Gittens (Not in official match squad), Joao Pedro (Thigh Injury), K. Páez (Not in official match squad), Ronnie Stutter (Not in official match squad)
 
 ### Malaga v Barcelona  [La Liga]  Sat 12/12 21:30  (you predicted)
-Malaga
-  Attacker: Adrián Niño Heredia, Chupe, Eneko Jauregi, H. Abaida, J. Fernandez
-  Midfielder: Dani Lorenzo, David Larrubia, Izan Merino, J. Cajuste, Joaquín Muñoz, Joseph Otunenche, Juan Cruz, Pablo Martínez, Rafa Rodríguez, Ramón Enríquez
-  Defender: Adam Aznou Ben Cheikh, Einar Galilea, Fernando Calero, José Salinas, Juan Berrocal, Miguel Santaella, O. Gonzalez, Puga, Álex Pastor, Ángel Recio
-  OUT: D. Murillo (Injury), R. Garrido (Hamstring Injury), A. Ochoa (Knee Injury), C. Dotor (Muscle Injury), J. Lobete (Knee Injury - ACL)
-Barcelona
-  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Raphinha, Òscar Gistau
-  Midfielder: B. Farinas, Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Rodri
-  Defender: A. Campos, Alejandro Balde, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes
-  OUT: A. Christensen (Muscle Injury), X. Espart (Ankle Injury), F. de Jong (Calf Injury), Lamine Yamal (Hamstring Injury), Pedri (Groin Injury), R. Bardghji (Knee Injury - ACL)
+Malaga  (OFFICIAL LINEUP OUT)
+  Attacker: Adrián Niño Heredia *XI, Chupe *XI, David Larrubia, Eneko Jauregi, J. Fernandez, Joaquín Muñoz
+  Midfielder: Dani Lorenzo *XI, Izan Merino, J. Cajuste, Juan Cruz *XI, Pablo Martínez *XI, Rafa Rodríguez *XI, Ramón Enríquez
+  Defender: Adam Aznou Ben Cheikh, Einar Galilea, Fernando Calero, Juan Berrocal *XI, O. Gonzalez *XI, Puga *XI, Álex Pastor, Ángel Recio *XI
+  OUT: Andrés Céspedes (Not in official match squad), D. Murillo (Injury), José Salinas (Not in official match squad), Miguel Santaella (Not in official match squad), R. Garrido (Hamstring Injury), A. Ochoa (Knee Injury), C. Dotor (Muscle Injury), Joseph Otunenche (Not in official match squad), H. Abaida (Not in official match squad), J. Lobete (Knee Injury - ACL)
+Barcelona  (OFFICIAL LINEUP OUT)
+  Attacker: A. Gordon *XI, Gabriel Jesus, J. Bisiwu, K. Adeyemi *XI, Raphinha *XI
+  Midfielder: B. Farinas, Dani Olmo *XI, Fermín *XI, Gavi, Marc Bernal, O. Goren, Rodri *XI
+  Defender: A. Campos, Alejandro Balde, Eric García *XI, Gerard Martín *XI, J. Koundé *XI, João Cancelo, Pau Cubarsí Paredes *XI
+  OUT: Eder Aller (Not in official match squad), I. Rodriguez (Not in official match squad), A. Christensen (Muscle Injury), Guillem Víctor (Not in official match squad), J. Pesquer (Not in official match squad), X. Espart (Ankle Injury), E. Tunkara (Not in official match squad), F. de Jong (Calf Injury), Lamine Yamal (Hamstring Injury), M. Catovic (Not in official match squad), Pedri (Groin Injury), H. Abdelkarim (Not in official match squad), R. Bardghji (Knee Injury - ACL), Òscar Gistau (Not in official match squad)
 
 ### Lazio v AS Roma  [Serie A]  Sun 13/12 15:30  (you predicted)
 Lazio
