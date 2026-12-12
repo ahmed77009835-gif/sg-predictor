@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:31:07.104475+00:00",
+ "updated": "2026-12-12T15:46:15.807538+00:00",
  "matches": [
   {
    "id": "142",
@@ -81,7 +81,7 @@
     ],
     "assists": [
      "Alberto Moleiro",
-     "N. Pépé",
+     "Nicolas Pépé",
      "Sergi Cardona",
      "Isi Palazón"
     ],
@@ -89,7 +89,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [],
+    "assists": [
+     {
+      "player_id": "822",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "144",
