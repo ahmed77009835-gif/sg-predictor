@@ -57,13 +57,19 @@ def missing_names(pk, players):
     return out
 
 
-def main():
+def creds():
     user, pin = os.environ.get("SG_USER", ""), os.environ.get("SG_PIN", "")
     if not user or not pin:
         sys.exit("SG_USER / SG_PIN secrets are missing (GitHub -> Settings -> Secrets and variables -> Actions)")
-    api = P.Api()
-    st = api.login(user, pin)
-    me_id = st["user"]["id"]
+    return user, pin
+
+
+def main(api=None, me_id=None):
+    """One pass. Returns minutes until the next kickoff that still needs watching."""
+    user, pin = creds()
+    if api is None:
+        api = P.Api()
+        me_id = api.login(user, pin)["user"]["id"]
     relogin = lambda: api.login(user, pin)
     now = datetime.now(timezone.utc)
     fixtures = api.get("/fixtures").get("fixtures", [])
@@ -194,10 +200,59 @@ def main():
     jsave(STATE, state)
     for p in problems:
         print("PROBLEM:", p)
+    nxt = [(ko(f) - now).total_seconds() / 60 for f in upcoming if not f.get("lock", {}).get("locked")]
+    return min(nxt) if nxt else 9999
+
+
+def git(*a):
+    import subprocess
+    return subprocess.run(["git", *a], cwd=HERE, capture_output=True, text=True)
+
+
+def save():
+    git("add", "status.json", "squads.txt", "performance.txt", "review.txt", "cache")
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-q", "-m", f"update {datetime.now():%d/%m %H:%M}")
+    for _ in range(3):
+        if git("pull", "--rebase", "-q", "origin", "main").returncode == 0 and \
+                git("push", "-q", "origin", "HEAD:main").returncode == 0:
+            return
+        time.sleep(5)
+    print("could not push updates")
+
+
+def loop(minutes):
+    """Keep running for `minutes`: every 3 min when a kickoff is < 90 min away, else every 15 min.
+    Picks pushed by Claude are pulled in at the start of every pass."""
+    user, pin = creds()
+    api = P.Api()
+    me_id = api.login(user, pin)["user"]["id"]
+    end = time.time() + minutes * 60
+    while True:
+        git("pull", "--rebase", "-q", "origin", "main")
+        try:
+            gap = main(api, me_id)
+        except Exception:
+            traceback.print_exc()
+            try:
+                me_id = api.login(user, pin)["user"]["id"]
+            except Exception:
+                pass
+            gap = 9999
+        save()
+        wait = 180 if gap < 90 else 900
+        if time.time() + wait > end:
+            break
+        print(f"{datetime.now():%H:%M} next pass in {wait // 60} min (next kickoff in {gap:.0f} min)")
+        time.sleep(wait)
 
 
 if __name__ == "__main__":
     try:
+        if len(sys.argv) > 2 and sys.argv[1] == "--loop":
+            loop(float(sys.argv[2]))
+            sys.exit(0)
         main()
     except Exception:
         traceback.print_exc()
