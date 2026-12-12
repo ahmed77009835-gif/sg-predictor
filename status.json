@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:49:32.838209+00:00",
+ "updated": "2026-12-12T16:52:54.800632+00:00",
  "matches": [
   {
    "id": "142",
@@ -109,42 +109,41 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "waiting",
-   "sent_at": "2026-12-12T02:50:10.768288+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-12T16:52:45.890245+00:00",
    "pick": {
-    "score": "3-1",
+    "score": "3-2",
     "scorers": [
      "E. Haaland",
      "E. Haaland",
-     "I. Ndiaye",
-     "C. Palmer"
+     "A. Semenyo",
+     "C. Palmer",
+     "E. Emegha"
     ],
     "assists": [
+     "J. Doku",
      "E. Fernández",
-     "I. Ndiaye",
-     "Matheus Nunes",
-     "Pedro Neto"
+     "A. Semenyo",
+     "Pedro Neto",
+     "C. Palmer"
     ],
     "motm": "E. Haaland",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": "5-1",
+    "score": "3-2",
     "scorers": [
      "E. Haaland",
      "E. Haaland",
      "A. Semenyo",
-     "I. Ndiaye",
-     "E. Fernández",
-     "C. Palmer"
+     "C. Palmer",
+     "E. Emegha"
     ],
     "assists": [
-     "E. Fernández",
-     "E. Fernández",
-     "I. Ndiaye",
+     "J. Doku",
      "A. Semenyo",
-     "Matheus Nunes",
-     "Pedro Neto"
+     "Pedro Neto",
+     "C. Palmer"
     ],
     "motm": "E. Haaland"
    },
@@ -160,42 +159,42 @@
    "away_ar": "برشلونة",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-12T17:30:00.000Z",
-   "state": "sent_early",
-   "sent_at": "2026-12-12T08:51:13.388606+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-12T16:52:45.890265+00:00",
    "pick": {
     "score": "1-4",
     "scorers": [
      "Chupe",
      "Raphinha",
-     "Gabriel Jesus",
+     "Raphinha",
      "A. Gordon",
      "Fermín"
     ],
     "assists": [
-     "Joaquín Muñoz",
+     "Dani Lorenzo",
+     "Dani Olmo",
      "Fermín",
      "Raphinha",
-     "Alejandro Balde",
-     "K. Adeyemi"
+     "J. Koundé"
     ],
     "motm": "Raphinha",
-    "xi": false
+    "xi": true
    },
    "site": {
     "score": "1-4",
     "scorers": [
      "Chupe",
      "Raphinha",
-     "Gabriel Jesus",
+     "Raphinha",
      "A. Gordon",
      "Fermín"
     ],
     "assists": [
-     "Joaquín Muñoz",
+     "Dani Lorenzo",
+     "Dani Olmo",
      "Fermín",
      "Raphinha",
-     "Alejandro Balde",
-     "K. Adeyemi"
+     "J. Koundé"
     ],
     "motm": "Raphinha"
    },
@@ -561,7 +560,9 @@
    "points": null
   }
  ],
- "problems": [],
+ "problems": [
+  "Manchester City v Chelsea: the site refused E. Fernández - sent without that name"
+ ],
  "leaderboard": [
   {
    "rank": 1,
