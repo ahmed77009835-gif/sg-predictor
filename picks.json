@@ -35,21 +35,23 @@
  },
  {
   "match": "Manchester City v Chelsea",
-  "score": "3-1",
+  "score": "3-2",
   "scorers": [
    "E. Haaland",
    "E. Haaland",
-   "I. Ndiaye",
-   "C. Palmer"
+   "A. Semenyo",
+   "C. Palmer",
+   "E. Emegha"
   ],
   "assists": [
+   "J. Doku",
    "E. Fernández",
-   "I. Ndiaye",
-   "Matheus Nunes",
-   "Pedro Neto"
+   "A. Semenyo",
+   "Pedro Neto",
+   "C. Palmer"
   ],
   "motm": "E. Haaland",
-  "xi": false
+  "xi": true
  },
  {
   "match": "Malaga v Barcelona",
@@ -57,19 +59,19 @@
   "scorers": [
    "Chupe",
    "Raphinha",
-   "Gabriel Jesus",
+   "Raphinha",
    "A. Gordon",
    "Fermín"
   ],
   "assists": [
-   "Joaquín Muñoz",
+   "Dani Lorenzo",
+   "Dani Olmo",
    "Fermín",
    "Raphinha",
-   "Alejandro Balde",
-   "K. Adeyemi"
+   "J. Koundé"
   ],
   "motm": "Raphinha",
-  "xi": false
+  "xi": true
  },
  {
   "match": "Lazio v AS Roma",
