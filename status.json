@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:02:17.391187+00:00",
+ "updated": "2026-12-12T19:17:21.036393+00:00",
  "matches": [
   {
    "id": "142",
@@ -81,14 +81,14 @@
     ],
     "assists": [
      "Alberto Moleiro",
-     "Nicolas Pépé",
+     "N. Pépé",
      "Sergi Cardona Bermúdez",
      "Isi Palazón"
     ],
     "motm": "Georges Mikautadze"
    },
    "result": "2-0",
-   "real_motm": "A. Freeman",
+   "real_motm": "N. Pépé",
    "points": null
   },
   {
@@ -126,7 +126,7 @@
      "Erling Haaland",
      "Erling Haaland",
      "Antoine Semenyo",
-     "C. Palmer",
+     "Cole Palmer",
      "Emanuel Emegha"
     ],
     "assists": [
@@ -134,17 +134,22 @@
      "Elliot Anderson",
      "Antoine Semenyo",
      "Pedro Neto",
-     "C. Palmer"
+     "Cole Palmer"
     ],
     "motm": "Erling Haaland"
    },
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 4,
+    "total": 5,
     "scorers": [
      {
       "player_id": "424",
+      "goals": 1,
+      "points": 1
+     },
+     {
+      "player_id": "647",
       "goals": 1,
       "points": 1
      }
