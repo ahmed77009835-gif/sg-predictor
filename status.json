@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:46:23.869720+00:00",
+ "updated": "2026-12-12T18:01:28.866220+00:00",
  "matches": [
   {
    "id": "142",
@@ -127,7 +127,7 @@
      "E. Haaland",
      "A. Semenyo",
      "C. Palmer",
-     "E. Emegha"
+     "Emanuel Emegha"
     ],
     "assists": [
      "J. Doku",
@@ -140,7 +140,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [],
+    "assists": [
+     {
+      "player_id": "658",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "533",
@@ -175,23 +185,39 @@
     "score": "1-4",
     "scorers": [
      "Chupe",
-     "Raphinha",
-     "Raphinha",
+     "Raphael Dias Belloli",
+     "Raphael Dias Belloli",
      "A. Gordon",
-     "Fermín"
+     "Fermín López"
     ],
     "assists": [
      "Dani Lorenzo",
      "Dani Olmo",
-     "Fermín",
-     "Raphinha",
+     "Fermín López",
+     "Raphael Dias Belloli",
      "J. Koundé"
     ],
-    "motm": "Raphinha"
+    "motm": "Raphael Dias Belloli"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 2,
+    "scorers": [
+     {
+      "player_id": "1261",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": [
+     {
+      "player_id": "1275",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "901",
