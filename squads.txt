@@ -1,16 +1,16 @@
-# updated 2026-12-12 18:37 (local time)
+# updated 2026-12-12 18:40 (local time)
 
 ### Liverpool v Leeds  [Premier League]  Sat 12/12 19:00  (you predicted)
-Liverpool
-  Attacker: A. Isak, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, Víctor Muñoz
-  Midfielder: D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Ngumoha, T. Nyoni, W. Endo
-  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
-  OUT: V. van Dijk (Knee Injury), A. Mac Allister (Yellow Cards), B. Barcola (Red Card), R. Gravenberch (Heel Injury), A. Nallo (Leg Injury)
-Leeds
-  Attacker: D. Calvert-Lewin, H. Wilson, J. Bahoya, L. Nmecha, S. Longstaff
-  Midfielder: A. Stach, A. Tanaka, Alfie Cresswell, C. Mills, E. Ampadu, G. Gudmundsson, I. Gruev, J. Bogle, O. Pickles, R. Chadwick-Chaplin
-  Defender: F. Lane, J. Bijol, J. Justin, J. Lienou, J. Rodon, M. Bard, N. Elvedi, T. Muharemović
-  OUT: B. Aaronson (Foot Injury), D. James (Muscle Injury), N. Okafor (Groin Injury)
+Liverpool  (OFFICIAL LINEUP OUT)
+  Attacker: A. Isak *XI, F. Chiesa, L. Koumas, R. Ngumoha
+  Midfielder: C. Gakpo *XI, D. Szoboszlai *XI, F. Wirtz *XI, J. McConnell, T. Nyoni *XI, Víctor Muñoz *XI
+  Defender: J. Frimpong, J. Gomez *XI, J. Jacquet *XI, K. Tsimikas, L. Chambers, M. Kerkez *XI, R. Araújo *XI, T. Ndiaye
+  OUT: F. Woodman (Not in official match squad), H. Davies (Not in official match squad), V. van Dijk (Knee Injury), W. Omoruyi (Not in official match squad), A. Mac Allister (Yellow Cards), B. Barcola (Red Card), M. Laffey (Not in official match squad), R. Gravenberch (Heel Injury), W. Endo (Not in official match squad), J. Danns (Not in official match squad), J. Lambie (Not in official match squad), Joshua Abe (Not in official match squad), A. Nallo (Leg Injury), I. Mabaya (Not in official match squad), L. Kiaba Mounganga (Not in official match squad), V. Jaroš (Not in official match squad)
+Leeds  (OFFICIAL LINEUP OUT)
+  Attacker: D. Calvert-Lewin *XI, D. James, J. Bahoya, L. Nmecha
+  Midfielder: A. Stach, A. Tanaka *XI, E. Ampadu *XI, G. Gudmundsson *XI, H. Wilson *XI, I. Gruev, J. Bogle *XI, S. Longstaff *XI
+  Defender: J. Bijol, J. Justin *XI, J. Rodon, M. Bard, N. Elvedi *XI, T. Muharemović *XI
+  OUT: A. Cairns (Not in official match squad), Darryl Merveil Ombang (Not in official match squad), R. Mahady (Not in official match squad), F. Lane (Not in official match squad), J. Lienou (Not in official match squad), Alfie Cresswell (Not in official match squad), B. Aaronson (Foot Injury), C. Mills (Not in official match squad), O. Pickles (Not in official match squad), R. Chadwick-Chaplin (Not in official match squad), N. Okafor (Groin Injury)
 
 ### Villarreal v Rayo Vallecano  [La Liga]  Sat 12/12 19:15  (you predicted)
 Villarreal
