@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:16:46.197130+00:00",
+ "updated": "2026-12-12T18:31:54.946087+00:00",
  "matches": [
   {
    "id": "142",
@@ -202,8 +202,13 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 2,
+    "total": 3,
     "scorers": [
+     {
+      "player_id": "1275",
+      "goals": 1,
+      "points": 1
+     },
      {
       "player_id": "1261",
       "goals": 1,
