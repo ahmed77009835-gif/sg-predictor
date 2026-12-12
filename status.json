@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:31:54.946087+00:00",
+ "updated": "2026-12-12T18:46:59.061609+00:00",
  "matches": [
   {
    "id": "142",
@@ -123,27 +123,38 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "E. Haaland",
-     "E. Haaland",
-     "A. Semenyo",
+     "Erling Haaland",
+     "Erling Haaland",
+     "Antoine Semenyo",
      "C. Palmer",
      "Emanuel Emegha"
     ],
     "assists": [
-     "J. Doku",
+     "Jeremy Doku",
      "E. Anderson",
-     "A. Semenyo",
+     "Antoine Semenyo",
      "Pedro Neto",
      "C. Palmer"
     ],
-    "motm": "E. Haaland"
+    "motm": "Erling Haaland"
    },
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
-    "scorers": [],
+    "total": 3,
+    "scorers": [
+     {
+      "player_id": "424",
+      "goals": 1,
+      "points": 1
+     }
+    ],
     "assists": [
+     {
+      "player_id": "423",
+      "assists": 1,
+      "points": 1
+     },
      {
       "player_id": "658",
       "assists": 1,
