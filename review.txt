@@ -1,4 +1,4 @@
-# prediction review - 2026-12-13 16:13 (last 45 days, 112 of your predictions)
+# prediction review - 2026-12-13 17:13 (last 45 days, 112 of your predictions)
 
 outcome correct: 59/112 = 53%   exact: 8/112 = 7%   man of match: 10/112 = 9%
 draws: predicted 4/112 (4%), real 26/112 (23%)
@@ -20,7 +20,7 @@ team: winner 76%, draw 23%, loser 2%
 2026-12-12 Villarreal v Rayo Vallecano: 3-1 -> 2-0 ok | G. Mikautadze / N. Pépé
 2026-12-12 Liverpool v Leeds: 2-1 -> 0-0 WRONG | F. Wirtz / J. Trafford
 2026-12-09 Borussia Dortmund v Inter: 2-2 -> 2-1 WRONG | F. Esposito / M. Beier
-2026-12-09 PSV Eindhoven v Atletico Madrid: 1-3 -> 1-1 WRONG | Pablo Barrios Rivas / R. Pepi
+2026-12-09 PSV Eindhoven v Atletico Madrid: 1-3 -> 1-1 WRONG | Pablo Barrios / R. Pepi
 2026-12-09 Liverpool v FC Porto: 3-1 -> 1-2 WRONG | F. Wirtz / Diogo Costa
 2026-12-09 Arsenal v Real Madrid: 2-2 -> 2-4 WRONG | D. Rice / Kylian Mbappé
 2026-12-09 Rayo Vallecano v Athletic Club: 1-2 -> 0-5 ok | I. Williams / Oihan Sancet
