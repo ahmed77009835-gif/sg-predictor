@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:47:48.055077+00:00",
+ "updated": "2026-12-13T22:02:52.531309+00:00",
  "matches": [
   {
    "id": "142",
@@ -476,7 +476,7 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T20:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T19:08:56.917027+00:00",
    "pick": {
     "score": "4-1",
@@ -507,43 +507,17 @@
      "Ante Budimir"
     ],
     "assists": [
-     "Arda Güler",
-     "Arda Güler",
+     "A. Güler",
+     "A. Güler",
      "Vinícius",
      "Jude Bellingham",
      "Aimar Oroz"
     ],
     "motm": "Kylian Mbappé"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 4,
-    "scorers": [
-     {
-      "player_id": "1240",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1242",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "1228",
-      "assists": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1224",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "5-0",
+   "real_motm": "A. Güler",
+   "points": null
   },
   {
    "id": "905",
@@ -588,73 +562,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1154,
+   "points": 1162,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1062,
+   "points": 1067,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1057,
+   "points": 1064,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1048,
+   "points": 1056,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1045,
+   "points": 1053,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1018,
+   "points": 1024,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد ملا",
-   "points": 1013,
+   "points": 1022,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد أبو روميه",
-   "points": 1012,
+   "points": 1020,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 978,
+   "points": 986,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 954,
+   "points": 961,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 931,
+   "points": 937,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 865,
+   "points": 873,
    "me": false
   },
   {
