@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:32:44.497937+00:00",
+ "updated": "2026-12-13T21:47:48.055077+00:00",
  "matches": [
   {
    "id": "142",
@@ -425,7 +425,7 @@
    "away_ar": "ميلان",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T19:45:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T19:08:56.916991+00:00",
    "pick": {
     "score": "3-2",
@@ -453,41 +453,20 @@
      "R. Højlund",
      "Scott McTominay",
      "Gonçalo Ramos",
-     "Christian Pulisic"
+     "C. Pulišić"
     ],
     "assists": [
      "Kevin De Bruyne",
      "Kevin De Bruyne",
      "Noa Lang",
-     "L. Modrić",
-     "Christian Pulisic"
+     "Luka Modrić",
+     "C. Pulišić"
     ],
     "motm": "R. Højlund"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 3,
-    "scorers": [
-     {
-      "player_id": "1459",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1799",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "1454",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "1-1",
+   "real_motm": "C. Pulišić",
+   "points": null
   },
   {
    "id": "536",
@@ -523,14 +502,14 @@
     "scorers": [
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius Júnior",
+     "Vinícius",
      "Jude Bellingham",
-     "A. Budimir"
+     "Ante Budimir"
     ],
     "assists": [
      "Arda Güler",
      "Arda Güler",
-     "Vinícius Júnior",
+     "Vinícius",
      "Jude Bellingham",
      "Aimar Oroz"
     ],
@@ -539,10 +518,15 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 3,
+    "total": 4,
     "scorers": [
      {
       "player_id": "1240",
+      "goals": 1,
+      "points": 1
+     },
+     {
+      "player_id": "1242",
       "goals": 1,
       "points": 1
      }
@@ -604,73 +588,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1152,
+   "points": 1154,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1061,
+   "points": 1062,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1052,
+   "points": 1057,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1046,
+   "points": 1048,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1041,
+   "points": 1045,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1017,
+   "points": 1018,
    "me": false
   },
   {
    "rank": 7,
-   "name": "محمد أبو روميه",
-   "points": 1011,
+   "name": "محمد ملا",
+   "points": 1013,
    "me": false
   },
   {
    "rank": 8,
-   "name": "محمد ملا",
-   "points": 1011,
+   "name": "محمد أبو روميه",
+   "points": 1012,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 977,
+   "points": 978,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 951,
+   "points": 954,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 924,
+   "points": 931,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 864,
+   "points": 865,
    "me": false
   },
   {
