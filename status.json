@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:53:35.377448+00:00",
+ "updated": "2026-12-13T14:56:40.743392+00:00",
  "matches": [
   {
    "id": "142",
@@ -186,7 +186,7 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T13:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T12:22:29.516009+00:00",
    "pick": {
     "score": "3-1",
@@ -208,8 +208,8 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "J. David",
-     "J. David",
+     "Jonathan David",
+     "Jonathan David",
      "Lee Kang-In",
      "Umar Sadiq"
     ],
@@ -219,27 +219,11 @@
      "Giuliano Simeone Baldini",
      "Luis Rioja"
     ],
-    "motm": "J. David"
+    "motm": "Jonathan David"
    },
-   "result": null,
+   "result": "2-2",
    "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [
-     {
-      "player_id": "1202",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "1201",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "points": null
   },
   {
    "id": "143",
@@ -564,19 +548,19 @@
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1049,
+   "points": 1051,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1035,
+   "points": 1036,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1031,
+   "points": 1033,
    "me": false
   },
   {
@@ -588,43 +572,43 @@
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1003,
+   "points": 1012,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1002,
+   "points": 1003,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 995,
+   "points": 996,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 966,
+   "points": 967,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 938,
+   "points": 940,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 919,
+   "points": 921,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 853,
+   "points": 854,
    "me": false
   },
   {
