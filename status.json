@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:17:39.989180+00:00",
+ "updated": "2026-12-13T21:32:44.497937+00:00",
  "matches": [
   {
    "id": "142",
@@ -524,14 +524,14 @@
      "Kylian Mbappé",
      "Kylian Mbappé",
      "Vinícius Júnior",
-     "J. Bellingham",
+     "Jude Bellingham",
      "A. Budimir"
     ],
     "assists": [
      "Arda Güler",
      "Arda Güler",
      "Vinícius Júnior",
-     "J. Bellingham",
+     "Jude Bellingham",
      "Aimar Oroz"
     ],
     "motm": "Kylian Mbappé"
@@ -539,7 +539,7 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 2,
+    "total": 3,
     "scorers": [
      {
       "player_id": "1240",
@@ -550,6 +550,11 @@
     "assists": [
      {
       "player_id": "1228",
+      "assists": 1,
+      "points": 1
+     },
+     {
+      "player_id": "1224",
       "assists": 1,
       "points": 1
      }
