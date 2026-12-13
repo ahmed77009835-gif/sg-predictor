@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:18:59.498655+00:00",
+ "updated": "2026-12-13T18:22:08.969214+00:00",
  "matches": [
   {
    "id": "142",
@@ -374,32 +374,44 @@
    "away_ar": "مانشستر يونايتد",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-13T19:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T18:22:05.557333+00:00",
    "pick": {
     "score": "2-3",
     "scorers": [
      "J. Mateta",
      "Yeremy Pino",
-     "Bruno Fernandes",
      "B. Mbeumo",
-     "Matheus Cunha"
+     "Bruno Fernandes",
+     "J. Zirkzee"
     ],
     "assists": [
-     "Yeremy Pino",
      "A. Wharton",
+     "Yeremy Pino",
      "Bruno Fernandes",
      "B. Mbeumo",
-     "A. Diallo"
+     "M. Mount"
     ],
     "motm": "Bruno Fernandes",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-3",
+    "scorers": [
+     "J. Mateta",
+     "Yeremy Pino",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "J. Zirkzee"
+    ],
+    "assists": [
+     "A. Wharton",
+     "Yeremy Pino",
+     "Bruno Fernandes",
+     "B. Mbeumo",
+     "M. Mount"
+    ],
+    "motm": "Bruno Fernandes"
    },
    "result": null,
    "real_motm": null,
