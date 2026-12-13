@@ -73,19 +73,23 @@
  },
  {
   "match": "Deportivo La Coruna v Athletic Club",
-  "score": "1-2",
+  "score": "2-3",
   "scorers": [
    "P. Aubameyang",
+   "B. Nsongo",
+   "I. Williams",
    "Oihan Sancet",
-   "I. Williams"
+   "Nico Williams"
   ],
   "assists": [
    "Mario Soriano",
+   "G. Quagliata",
    "Nico Williams",
+   "Álex Berenguer",
    "Jesús Areso"
   ],
   "motm": "Oihan Sancet",
-  "xi": false
+  "xi": true
  },
  {
   "match": "Crystal Palace v Manchester United",
