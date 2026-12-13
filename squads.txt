@@ -1,16 +1,16 @@
-# updated 2026-12-13 18:44 (local time)
+# updated 2026-12-13 18:47 (local time)
 
 ### Deportivo La Coruna v Athletic Club  [La Liga]  Sun 13/12 19:15  (you predicted)
-Deportivo La Coruna
-  Attacker: Adama Traoré, Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Martín Ochoa, P. Aubameyang, Peke, Z. Eddahchouri
-  Midfielder: David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Mario Soriano, Riki Rodríguez, Rubén, Yayo
-  Defender: Adrià Alti, Angeliño, Arnau Comas, Dani Barcia, F. Fons, G. Quagliata, J. Giménez, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
-  OUT: B. Ede (Hamstring Injury), N. Carrillo (Thigh Injury)
-Athletic Club
-  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Maroan Sannadi, Nico Serrano, Nico Williams, T. Vizcay, Álvaro Djaló
-  Midfielder: Alejandro Rego, Beñat Prados, Mikel Jauregizar, Oihan Sancet, Peio Canales, Robert Navarro, Ruíz de Galarreta, S. Sanchez, Álex Berenguer
-  Defender: Aitor Paredes, Aymeric Laporte, B. Larrea, Dani Vivian, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yeray, Yuri
-  OUT: B. Gerenabarrena (Yellow Cards), G. Guruzeta (Knee Injury - ACL)
+Deportivo La Coruna  (OFFICIAL LINEUP OUT)
+  Attacker: Adama Traoré, B. Nsongo *XI, Luismi Cruz, P. Aubameyang *XI, Peke, Z. Eddahchouri
+  Midfielder: David Mella *XI, Diego Villares, Jonathan Asp Jensen, L. Amatucci *XI, Marc Casadó *XI, Mario Soriano *XI, Riki Rodríguez
+  Defender: Adrià Alti *XI, Angeliño, Arnau Comas, G. Quagliata *XI, J. Giménez *XI, L. Noubi, Miguel Loureiro *XI, Ximo Navarro
+  OUT: Germán Parreño (Not in official match squad), B. Ede (Hamstring Injury), Dani Barcia (Not in official match squad), F. Fons (Not in official match squad), Q. Teijo (Not in official match squad), S. Fernandez (Not in official match squad), N. Carrillo (Thigh Injury), Rubén (Not in official match squad), Yayo (Not in official match squad), Alvaro Fraga (Not in official match squad), Kevin Sánchez (Not in official match squad), Martín Ochoa (Not in official match squad)
+Athletic Club  (OFFICIAL LINEUP OUT)
+  Attacker: I. Williams *XI, Maroan Sannadi, Nico Serrano, Álvaro Djaló
+  Midfielder: Alejandro Rego, Beñat Prados *XI, Mikel Jauregizar, Nico Williams *XI, Oihan Sancet *XI, Peio Canales, Robert Navarro, Ruíz de Galarreta *XI, Álex Berenguer *XI
+  Defender: Aitor Paredes *XI, Aymeric Laporte *XI, Dani Vivian, Hugo Rincón, J. Louis-Jean, Jesús Areso *XI, Yeray, Yuri *XI
+  OUT: Mikel Santos (Not in official match squad), B. Larrea (Not in official match squad), Iker Monreal (Not in official match squad), B. Gerenabarrena (Yellow Cards), S. Sanchez (Not in official match squad), A. Conde (Not in official match squad), Asier Hierro (Not in official match squad), C. Mitogo (Not in official match squad), Christian Imga (Not in official match squad), G. Guruzeta (Knee Injury - ACL), T. Vizcay (Not in official match squad), Oier Gastesi (Not in official match squad)
 
 ### Crystal Palace v Manchester United  [Premier League]  Sun 13/12 23:00
 Crystal Palace
