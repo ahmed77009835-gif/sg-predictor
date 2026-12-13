@@ -1,16 +1,16 @@
-# updated 2026-12-13 17:29 (local time)
+# updated 2026-12-13 17:32 (local time)
 
 ### Arsenal v Bournemouth  [Premier League]  Sun 13/12 18:00  (you predicted)
-Arsenal
-  Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: B. Saka (Thigh Injury)
-Bournemouth
-  Attacker: B. Doak, D. Jebbison, E. Kroupi, Evanilson, J. Kluivert, Rayan, Á. Rodríguez
-  Midfielder: A. Adli, A. Scott, C. Stevens, D. Brooks, L. Cook, M. Tavernier, Malcom Dacosta, R. Christie, T. Adams, Z. Christie
-  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, J. Aibangbee, J. Hill, J. Soler, M. Aarons, Álex Jiménez
-  OUT: J. Araujo (Thigh Injury), Juanlu Sánchez (Ankle Injury), A. Tóth (Muscle Injury)
+Arsenal  (OFFICIAL LINEUP OUT)
+  Attacker: K. Havertz *XI, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães *XI, C. Tzolis *XI, D. Rice *XI, E. Eze, M. Ødegaard *XI, Mikel Merino, N. Madueke *XI
+  Defender: B. White *XI, E. Konsa, Gabriel Magalhães *XI, J. Timber, M. Lewis-Skelly, P. Hincapié, R. Calafiori *XI, W. Saliba *XI
+  OUT: I. Meslier (Not in official match squad), J. Porter (Not in official match squad), K. Ranson (Not in official match squad), B. Clarke (Not in official match squad), Cristhian Mosquera (Not in official match squad), M. Salmon (Not in official match squad), M. Washington (Not in official match squad), I. Ibrahim (Not in official match squad), Louie George Copley (Not in official match squad), M. Hashi (Not in official match squad), Martín Zubimendi (Not in official match squad), T. Julienne (Not in official match squad), A. Annous (Not in official match squad), B. Saka (Thigh Injury), C. O’Neill (Not in official match squad), L. Martin (Not in official match squad)
+Bournemouth  (OFFICIAL LINEUP OUT)
+  Attacker: A. Adli, B. Doak, E. Kroupi, Evanilson *XI
+  Midfielder: A. Scott *XI, D. Brooks, J. Kluivert *XI, L. Cook, M. Tavernier *XI, R. Christie, Rayan *XI, T. Adams *XI
+  Defender: A. Smith *XI, A. Truffert *XI, António Silva *XI, B. Diakité, J. Hill *XI, J. Soler
+  OUT: F. Forster (Not in official match squad), K. Crampton (Not in official match squad), M. Allan (Not in official match squad), J. Aibangbee (Not in official match squad), J. Araujo (Thigh Injury), Juanlu Sánchez (Ankle Injury), M. Aarons (Not in official match squad), Álex Jiménez (Not in official match squad), A. Tóth (Muscle Injury), C. Stevens (Not in official match squad), Malcom Dacosta (Not in official match squad), Z. Christie (Not in official match squad), D. Jebbison (Not in official match squad), Á. Rodríguez (Not in official match squad)
 
 ### Inter v Torino  [Serie A]  Sun 13/12 18:00  (you predicted)
 Inter

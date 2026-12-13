@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:29:08.581208+00:00",
+ "updated": "2026-12-13T13:32:15.677862+00:00",
  "matches": [
   {
    "id": "142",
@@ -135,7 +135,7 @@
    "away_ar": "روما",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T11:30:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T10:54:11.361636+00:00",
    "pick": {
     "score": "2-3",
@@ -161,8 +161,8 @@
     "scorers": [
      "Tijjani Noslin",
      "Mattia Zaccagni",
-     "Donyell Malen",
-     "Donyell Malen",
+     "D. Malen",
+     "D. Malen",
      "Paulo Dybala"
     ],
     "assists": [
@@ -172,31 +172,11 @@
      "Paulo Dybala",
      "Nahuel Molina"
     ],
-    "motm": "Donyell Malen"
+    "motm": "D. Malen"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 3,
-    "scorers": [
-     {
-      "player_id": "1862",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1856",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1894",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "2-1",
+   "real_motm": "D. Malen",
+   "points": null
   },
   {
    "id": "531",
@@ -231,7 +211,7 @@
      "J. David",
      "J. David",
      "Lee Kang-In",
-     "U. Sadiq"
+     "Umar Sadiq"
     ],
     "assists": [
      "Álex Grimaldo",
@@ -243,7 +223,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "1202",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "143",
@@ -526,49 +516,49 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1140,
+   "points": 1141,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1047,
+   "points": 1049,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1032,
+   "points": 1035,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1029,
+   "points": 1031,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1021,
+   "points": 1024,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1001,
+   "points": 1003,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1000,
+   "points": 1002,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 993,
+   "points": 995,
    "me": false
   },
   {
@@ -580,19 +570,19 @@
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 935,
+   "points": 938,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 917,
+   "points": 919,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 852,
+   "points": 853,
    "me": false
   },
   {
