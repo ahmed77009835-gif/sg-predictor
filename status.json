@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:19:22.529800+00:00",
+ "updated": "2026-12-13T13:22:36.310687+00:00",
  "matches": [
   {
    "id": "142",
@@ -253,33 +253,33 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "sent_early",
-   "sent_at": "2026-12-12T14:01:32.362289+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T13:22:30.596760+00:00",
    "pick": {
     "score": "2-1",
     "scorers": [
      "K. Havertz",
-     "V. Gyökeres",
+     "C. Tzolis",
      "Evanilson"
     ],
     "assists": [
-     "M. Ødegaard",
      "D. Rice",
+     "M. Ødegaard",
      "M. Tavernier"
     ],
     "motm": "K. Havertz",
-    "xi": false
+    "xi": true
    },
    "site": {
     "score": "2-1",
     "scorers": [
      "K. Havertz",
-     "V. Gyökeres",
+     "C. Tzolis",
      "Evanilson"
     ],
     "assists": [
-     "M. Ødegaard",
      "D. Rice",
+     "M. Ødegaard",
      "M. Tavernier"
     ],
     "motm": "K. Havertz"
@@ -296,40 +296,40 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "sent_early",
-   "sent_at": "2026-12-12T14:01:32.362333+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T13:22:30.596785+00:00",
    "pick": {
     "score": "3-1",
     "scorers": [
-     "F. Esposito",
      "Lautaro Martínez",
-     "P. Sučić",
+     "Lautaro Martínez",
+     "F. Esposito",
      "C. Adams"
     ],
     "assists": [
-     "A. Diouf",
+     "F. Dimarco",
      "F. Dimarco",
      "N. Barella",
-     "G. Gineitis"
+     "D. Zapata"
     ],
-    "motm": "F. Esposito",
-    "xi": false
+    "motm": "Lautaro Martínez",
+    "xi": true
    },
    "site": {
     "score": "3-1",
     "scorers": [
-     "F. Esposito",
      "Lautaro Martínez",
-     "P. Sučić",
+     "Lautaro Martínez",
+     "F. Esposito",
      "C. Adams"
     ],
     "assists": [
-     "A. Diouf",
+     "F. Dimarco",
      "F. Dimarco",
      "N. Barella",
-     "G. Gineitis"
+     "D. Zapata"
     ],
-    "motm": "F. Esposito"
+    "motm": "Lautaro Martínez"
    },
    "result": null,
    "real_motm": null,
