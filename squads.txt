@@ -1,4 +1,4 @@
-# updated 2026-12-13 05:36 (local time)
+# updated 2026-12-13 06:37 (local time)
 
 ### Lazio v AS Roma  [Serie A]  Sun 13/12 15:30  (you predicted)
 Lazio
@@ -14,15 +14,15 @@ AS Roma
 
 ### Atletico Madrid v Valencia  [La Liga]  Sun 13/12 17:00  (you predicted)
 Atletico Madrid
-  Attacker: Arnau Ortiz, Johnny Cardoso, Jonathan David, Julián Álvarez, Sergio Esteban
+  Attacker: Arnau Ortiz, Johnny Cardoso, Jonathan David, Sergio Esteban
   Midfielder: Giuliano Simeone Baldini, J. Castillo, Koke, Lee Kang-In, Morten Hjulmand, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
   Defender: A. Yaakobishvili, Alejandro Grimaldo, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
-  OUT: Cristian Romero (Personal Reasons), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury)
+  OUT: Cristian Romero (Personal Reasons), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury), Julián Álvarez (Foot Injury)
 Valencia
   Attacker: A. Danjuma, Aimar Blázquez, Dani Raba, Hugo Duro, Luis Rioja, U. Sadiq
   Midfielder: Aaron Mayol, David Otorbi, F. Ugrinic, G. Rodríguez, Harvey Elliott, J. Dura, Javi Guerra, M. Martinez, Pablo Carmine Maffeo Becerra, Pepelu, R. Sato
   Defender: A. Panach, Arnau Martínez López, Copete, César Tárrega, Iker Córdoba, J. de Haas, Joel Fontanet, José Gayà, M. Diakhaby, Marcos Navarro, Rubo Iranzo
-  OUT: K. van Oevelen (Injury), Jesús Vázquez (Muscle Injury), A. Dieng (Hamstring Injury), Diego López (Knee Injury)
+  OUT: K. van Oevelen (Knee Injury), Jesús Vázquez (Muscle Injury), A. Dieng (Hamstring Injury), Diego López (Knee Injury)
 
 ### Arsenal v Bournemouth  [Premier League]  Sun 13/12 18:00  (you predicted)
 Arsenal
@@ -55,8 +55,8 @@ Deportivo La Coruna
   Defender: Adrià Alti, Angeliño, Arnau Comas, Dani Barcia, F. Fons, G. Quagliata, J. Giménez, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
   OUT: B. Ede (Hamstring Injury), Noé (Thigh Injury)
 Athletic Club
-  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Nico Serrano, T. Vizcay, Álvaro Djaló
-  Midfielder: Alejandro Rego, Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Nico Williams, Oihan Sancet, Peio Canales, Robert Navarro, Ruíz de Galarreta, S. Sanchez, Álex Berenguer
+  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Nico Serrano, Nico Williams, T. Vizcay, Álvaro Djaló
+  Midfielder: Alejandro Rego, Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Oihan Sancet, Peio Canales, Robert Navarro, Ruíz de Galarreta, S. Sanchez, Álex Berenguer
   Defender: Aitor Paredes, Aymeric Laporte, B. Larrea, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yeray, Yuri
   OUT: Dani Vivian (Muscle Injury), Gorka Guruzeta (Knee Injury - ACL), Maroan Sannadi (Muscle Injury)
 
