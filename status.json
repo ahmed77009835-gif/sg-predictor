@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:01:37.001809+00:00",
+ "updated": "2026-12-13T17:16:43.908641+00:00",
  "matches": [
   {
    "id": "142",
@@ -323,7 +323,7 @@
    "away_ar": "أتلتيك بلباو",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T15:15:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T14:38:01.996962+00:00",
    "pick": {
     "score": "2-3",
@@ -348,7 +348,7 @@
     "score": "2-3",
     "scorers": [
      "P. Aubameyang",
-     "Bil Nsongo",
+     "B. Nsongo",
      "Iñaki Williams",
      "Oihan Sancet",
      "Nico Williams"
@@ -362,19 +362,9 @@
     ],
     "motm": "Oihan Sancet"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [
-     {
-      "player_id": "37669",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "1-1",
+   "real_motm": "B. Nsongo",
+   "points": null
   },
   {
    "id": "146",
@@ -544,7 +534,7 @@
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1044,
+   "points": 1047,
    "me": false
   },
   {
@@ -574,7 +564,7 @@
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 1008,
+   "points": 1009,
    "me": false
   },
   {
@@ -586,7 +576,7 @@
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 948,
+   "points": 949,
    "me": true
   },
   {
