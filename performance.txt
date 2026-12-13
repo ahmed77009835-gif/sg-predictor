@@ -1,4 +1,4 @@
-# leaderboard tracker - 2026-12-13 09:09
+# leaderboard tracker - 2026-12-13 10:09
 
 #  name                pts preds pts/pred  outcome    exact  scorers  assists     motm
 1  عبيدة              1140   274     4.16      437      138      333      175       57
