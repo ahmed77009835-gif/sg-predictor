@@ -42,34 +42,34 @@
   "score": "2-1",
   "scorers": [
    "K. Havertz",
-   "V. Gyökeres",
+   "C. Tzolis",
    "Evanilson"
   ],
   "assists": [
-   "M. Ødegaard",
    "D. Rice",
+   "M. Ødegaard",
    "M. Tavernier"
   ],
   "motm": "K. Havertz",
-  "xi": false
+  "xi": true
  },
  {
   "match": "Inter v Torino",
   "score": "3-1",
   "scorers": [
-   "F. Esposito",
    "Lautaro Martínez",
-   "P. Sučić",
+   "Lautaro Martínez",
+   "F. Esposito",
    "C. Adams"
   ],
   "assists": [
-   "A. Diouf",
+   "F. Dimarco",
    "F. Dimarco",
    "N. Barella",
-   "G. Gineitis"
+   "D. Zapata"
   ],
-  "motm": "F. Esposito",
-  "xi": false
+  "motm": "Lautaro Martínez",
+  "xi": true
  },
  {
   "match": "Deportivo La Coruna v Athletic Club",
