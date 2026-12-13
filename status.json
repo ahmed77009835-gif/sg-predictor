@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:16:52.866918+00:00",
+ "updated": "2026-12-13T20:31:57.261217+00:00",
  "matches": [
   {
    "id": "142",
@@ -400,7 +400,7 @@
     "scorers": [
      "Jean-Philippe Mateta",
      "Yeremy Pino",
-     "B. Mbeumo",
+     "Bryan Mbeumo",
      "Bruno Fernandes",
      "Joshua Zirkzee"
     ],
@@ -408,7 +408,7 @@
      "A. Wharton",
      "Yeremy Pino",
      "Bruno Fernandes",
-     "B. Mbeumo",
+     "Bryan Mbeumo",
      "M. Mount"
     ],
     "motm": "Bruno Fernandes"
@@ -527,7 +527,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "1240",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "905",
