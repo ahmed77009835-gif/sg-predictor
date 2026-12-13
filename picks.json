@@ -1,79 +1,5 @@
 [
  {
-  "match": "Liverpool v Leeds",
-  "score": "2-1",
-  "scorers": [
-   "A. Isak",
-   "C. Gakpo",
-   "D. Calvert-Lewin"
-  ],
-  "assists": [
-   "F. Wirtz",
-   "D. Szoboszlai",
-   "G. Gudmundsson"
-  ],
-  "motm": "F. Wirtz",
-  "xi": true
- },
- {
-  "match": "Villarreal v Rayo Vallecano",
-  "score": "3-1",
-  "scorers": [
-   "G. Mikautadze",
-   "G. Mikautadze",
-   "Alberto Moleiro",
-   "Sergio Camello"
-  ],
-  "assists": [
-   "Alberto Moleiro",
-   "N. Pépé",
-   "Sergi Cardona",
-   "Isi Palazón"
-  ],
-  "motm": "G. Mikautadze",
-  "xi": true
- },
- {
-  "match": "Manchester City v Chelsea",
-  "score": "3-2",
-  "scorers": [
-   "E. Haaland",
-   "E. Haaland",
-   "A. Semenyo",
-   "C. Palmer",
-   "E. Emegha"
-  ],
-  "assists": [
-   "J. Doku",
-   "E. Anderson",
-   "A. Semenyo",
-   "Pedro Neto",
-   "C. Palmer"
-  ],
-  "motm": "E. Haaland",
-  "xi": true
- },
- {
-  "match": "Malaga v Barcelona",
-  "score": "1-4",
-  "scorers": [
-   "Chupe",
-   "Raphinha",
-   "Raphinha",
-   "A. Gordon",
-   "Fermín"
-  ],
-  "assists": [
-   "Dani Lorenzo",
-   "Dani Olmo",
-   "Fermín",
-   "Raphinha",
-   "J. Koundé"
-  ],
-  "motm": "Raphinha",
-  "xi": true
- },
- {
   "match": "Lazio v AS Roma",
   "score": "1-2",
   "scorers": [
@@ -159,16 +85,20 @@
  },
  {
   "match": "Crystal Palace v Manchester United",
-  "score": "1-2",
+  "score": "2-3",
   "scorers": [
    "J. Mateta",
+   "Yeremy Pino",
    "Bruno Fernandes",
+   "B. Mbeumo",
    "Matheus Cunha"
   ],
   "assists": [
    "Yeremy Pino",
+   "A. Wharton",
    "Bruno Fernandes",
-   "B. Mbeumo"
+   "B. Mbeumo",
+   "A. Diallo"
   ],
   "motm": "Bruno Fernandes",
   "xi": false
@@ -179,28 +109,32 @@
   "scorers": [
    "R. Højlund",
    "S. McTominay",
-   "C. Pulišić"
+   "Gonçalo Ramos"
   ],
   "assists": [
    "K. De Bruyne",
    "M. Politano",
-   "L. Modrić"
+   "C. Pulišić"
   ],
-  "motm": "K. De Bruyne",
+  "motm": "S. McTominay",
   "xi": false
  },
  {
   "match": "Real Madrid v Osasuna",
-  "score": "3-0",
+  "score": "4-1",
   "scorers": [
    "Kylian Mbappé",
    "Kylian Mbappé",
-   "Vinícius Júnior"
+   "Vinícius Júnior",
+   "J. Bellingham",
+   "A. Budimir"
   ],
   "assists": [
    "A. Güler",
+   "Vinícius Júnior",
+   "T. Alexander-Arnold",
    "J. Bellingham",
-   "Vinícius Júnior"
+   "Aimar Oroz"
   ],
   "motm": "Kylian Mbappé",
   "xi": false
