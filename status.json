@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:33:46.511140+00:00",
+ "updated": "2026-12-13T19:36:52.348253+00:00",
  "matches": [
   {
    "id": "142",
@@ -398,7 +398,7 @@
    "site": {
     "score": "2-3",
     "scorers": [
-     "J. Mateta",
+     "Jean-Philippe Mateta",
      "Yeremy Pino",
      "B. Mbeumo",
      "Bruno Fernandes",
@@ -415,7 +415,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "186",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "903",
