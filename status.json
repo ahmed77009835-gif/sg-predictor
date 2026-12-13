@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:30:40.227364+00:00",
+ "updated": "2026-12-13T15:45:43.642555+00:00",
  "matches": [
   {
    "id": "142",
@@ -254,7 +254,7 @@
     "score": "2-1",
     "scorers": [
      "Kai Havertz",
-     "C. Tzolis",
+     "Christos Tzolis",
      "Francisco Evanilson"
     ],
     "assists": [
@@ -389,7 +389,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "37669",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "146",
