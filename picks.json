@@ -1,19 +1,23 @@
 [
  {
   "match": "Lazio v AS Roma",
-  "score": "1-2",
+  "score": "2-3",
   "scorers": [
    "T. Noslin",
+   "M. Zaccagni",
    "D. Malen",
-   "Rodrigo Mora"
+   "D. Malen",
+   "P. Dybala"
   ],
   "assists": [
    "M. Zaccagni",
+   "Nuno Tavares",
    "M. Soulé",
-   "Rodrigo Mora"
+   "P. Dybala",
+   "N. Molina"
   ],
   "motm": "D. Malen",
-  "xi": false
+  "xi": true
  },
  {
   "match": "Atletico Madrid v Valencia",
