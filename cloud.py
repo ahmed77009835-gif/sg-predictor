@@ -53,7 +53,8 @@ def find_pick(picks, f):
 def missing_names(pk, players):
     out = []
     for nm in list(pk.get("scorers", [])) + list(pk.get("assists", [])) + ([pk["motm"]] if pk.get("motm") else []):
-        if P._find_player(players, nm) is None and nm not in out:
+        p = P._find_player(players, nm)
+        if (p is None or p.get("available") is False) and nm not in out:
             out.append(nm)
     return out
 
@@ -132,7 +133,7 @@ def main(api=None, me_id=None):
             continue
         miss = missing_names(pk, players)
         if miss:
-            problems.append(f"{f['home_name']} v {f['away_name']}: names not found {miss}")
+            problems.append(f"{f['home_name']} v {f['away_name']}: not found or injured/out {miss}")
         tag = "line-up checked by Claude" if pk.get("xi") else "Claude's early analysis"
         plans.append((f, P.plan_exact(f, pk, players), tag, players, h, bool(pk.get("xi"))))
     if plans:
