@@ -1,20 +1,22 @@
-# prediction review - 2026-12-13 19:12 (last 45 days, 114 of your predictions)
+# prediction review - 2026-12-13 20:16 (last 45 days, 116 of your predictions)
 
-outcome correct: 59/114 = 52%   exact: 8/114 = 7%   man of match: 11/114 = 10%
-draws: predicted 4/114 (4%), real 27/114 (24%)
+outcome correct: 60/116 = 52%   exact: 8/116 = 7%   man of match: 12/116 = 10%
+draws: predicted 4/116 (3%), real 28/116 (24%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 1.96-1.92 (total 3.89), real 1.82-1.69 (total 3.52)
-picked winner but it went the other way / draw: 51 (of these ended in a draw: 27)
-when we predicted a 1-goal win, the match was a draw 14/37 (38%)
+avg goals: predicted 1.97-1.91 (total 3.88), real 1.85-1.70 (total 3.55)
+picked winner but it went the other way / draw: 52 (of these ended in a draw: 28)
+when we predicted a 1-goal win, the match was a draw 14/38 (37%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Serie A 15/27, La Liga 18/25, Premier League 9/27, UEFA Champions League 17/35
-teams we read worst (outcome right / games): Brentford 0/3, Arsenal 2/9, Napoli 2/9, Chelsea 2/7, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
+outcome by competition: Serie A 15/28, La Liga 18/25, Premier League 10/28, UEFA Champions League 17/35
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 2/9, Chelsea 2/7, Arsenal 3/10, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
 
 # who wins man of the match (all finished games)
-position: Midfielder 52%, Attacker 27%, Defender 14%, Goalkeeper 7%
-team: winner 74%, draw 23%, loser 3%
+position: Midfielder 52%, Attacker 28%, Defender 13%, Goalkeeper 7%
+team: winner 74%, draw 24%, loser 3%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
+2026-12-13 Inter v Torino: 3-1 -> 3-3 WRONG | Lautaro Martínez / Lautaro Martínez
+2026-12-13 Arsenal v Bournemouth: 2-1 -> 4-1 ok | Kai Havertz / M. Ødegaard
 2026-12-13 Atletico Madrid v Valencia: 3-1 -> 2-2 WRONG | Jonathan David / Álex Grimaldo
 2026-12-13 Lazio v AS Roma: 2-3 -> 2-1 WRONG | D. Malen / D. Malen
 2026-12-12 Malaga v Barcelona: 1-4 -> 0-6 ok | Raphinha / Fermín
@@ -25,7 +27,7 @@ team: winner 74%, draw 23%, loser 3%
 2026-12-09 PSV Eindhoven v Atletico Madrid: 1-3 -> 1-1 WRONG | Pablo Barrios Rivas / R. Pepi
 2026-12-09 Liverpool v FC Porto: 3-1 -> 1-2 WRONG | F. Wirtz / Diogo Costa
 2026-12-09 Arsenal v Real Madrid: 2-2 -> 2-4 WRONG | D. Rice / Kylian Mbappé
-2026-12-09 Rayo Vallecano v Athletic Club: 1-2 -> 0-5 ok | I. Williams / Oihan Sancet
+2026-12-09 Rayo Vallecano v Athletic Club: 1-2 -> 0-5 ok | Iñaki Williams / Oihan Sancet
 2026-12-08 AEK Athens FC v Galatasaray: 1-2 -> 3-3 WRONG | B. Yılmaz / Zini
 2026-12-08 Bayern München v Slavia Praha: 4-0 -> 3-5 WRONG | L. Díaz / D. Jurásek
 2026-12-08 AS Roma v Sporting CP: 2-1 -> 0-0 WRONG | D. Malen / Mario Hermoso
@@ -35,8 +37,6 @@ team: winner 74%, draw 23%, loser 3%
 2026-12-08 Manchester United v RB Leipzig: 3-2 -> 1-1 WRONG | Bruno Fernandes / B. Gruda
 2026-12-06 Atletico Madrid v Real Betis: 3-2 -> 5-6 WRONG | Lee Kang-In / Isco
 2026-12-06 Juventus v Udinese: 3-1 -> 4-0 ok | Francisco Conceição / N. Woltemade
-2026-12-06 Tottenham v Arsenal: 0-2 -> 1-1 WRONG | K. Havertz / Gabriel Magalhães
+2026-12-06 Tottenham v Arsenal: 0-2 -> 1-1 WRONG | Kai Havertz / Gabriel Magalhães
 2026-12-06 Athletic Club v Real Madrid: 2-5 -> 1-1 WRONG | Kylian Mbappé / A. Güler
 2026-12-05 Barcelona v Celta Vigo: 6-1 -> 4-1 ok | Raphinha / A. Gordon
-2026-12-05 Brentford v Manchester City: 2-3 -> 1-1 WRONG | E. Haaland / E. Haaland
-2026-12-05 Napoli v Lecce: 3-0 -> 0-1 WRONG | B. Gilmour / W. Falcone
