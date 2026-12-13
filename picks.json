@@ -113,19 +113,23 @@
  },
  {
   "match": "Napoli v AC Milan",
-  "score": "2-1",
+  "score": "3-2",
   "scorers": [
    "R. Højlund",
+   "R. Højlund",
    "S. McTominay",
-   "Gonçalo Ramos"
+   "Gonçalo Ramos",
+   "C. Pulišić"
   ],
   "assists": [
    "K. De Bruyne",
-   "M. Politano",
+   "K. De Bruyne",
+   "N. Lang",
+   "L. Modrić",
    "C. Pulišić"
   ],
-  "motm": "S. McTominay",
-  "xi": false
+  "motm": "R. Højlund",
+  "xi": true
  },
  {
   "match": "Real Madrid v Osasuna",
