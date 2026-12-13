@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:06:49.637043+00:00",
+ "updated": "2026-12-13T13:09:58.567110+00:00",
  "matches": [
   {
    "id": "142",
@@ -160,13 +160,13 @@
     "score": "2-3",
     "scorers": [
      "Tijjani Noslin",
-     "M. Zaccagni",
+     "Mattia Zaccagni",
      "Donyell Malen",
      "Donyell Malen",
      "Paulo Dybala"
     ],
     "assists": [
-     "M. Zaccagni",
+     "Mattia Zaccagni",
      "Nuno Tavares",
      "Matias Soule",
      "Paulo Dybala",
@@ -177,10 +177,15 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 2,
+    "total": 3,
     "scorers": [
      {
       "player_id": "1862",
+      "goals": 1,
+      "points": 1
+     },
+     {
+      "player_id": "1856",
       "goals": 1,
       "points": 1
      },
