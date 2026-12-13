@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:12:33.102607+00:00",
+ "updated": "2026-12-13T15:15:37.091321+00:00",
  "matches": [
   {
    "id": "142",
@@ -253,16 +253,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "K. Havertz",
+     "Kai Havertz",
      "C. Tzolis",
      "Evanilson"
     ],
     "assists": [
      "D. Rice",
-     "M. Ødegaard",
+     "Martin Odegaard",
      "M. Tavernier"
     ],
-    "motm": "K. Havertz"
+    "motm": "Kai Havertz"
    },
    "result": null,
    "real_motm": null,
@@ -348,7 +348,7 @@
    "away_ar": "أتلتيك بلباو",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T15:15:00.000Z",
-   "state": "sent_xi",
+   "state": "locked",
    "sent_at": "2026-12-13T14:38:01.996962+00:00",
    "pick": {
     "score": "2-3",
