@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:19:22.923741+00:00",
+ "updated": "2026-12-13T12:22:35.492756+00:00",
  "matches": [
   {
    "id": "142",
@@ -201,40 +201,40 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T13:00:00.000Z",
-   "state": "waiting",
-   "sent_at": "2026-12-12T13:10:39.703454+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T12:22:29.516009+00:00",
    "pick": {
     "score": "3-1",
     "scorers": [
      "Jonathan David",
      "Jonathan David",
-     "Giuliano Simeone Baldini",
-     "Hugo Duro"
+     "Lee Kang-In",
+     "U. Sadiq"
     ],
     "assists": [
      "Alejandro Grimaldo",
-     "Lee Kang-In",
      "Koke",
+     "Giuliano Simeone Baldini",
      "Luis Rioja"
     ],
     "motm": "Jonathan David",
-    "xi": false
+    "xi": true
    },
    "site": {
     "score": "3-1",
     "scorers": [
-     "Julián Álvarez",
      "Jonathan David",
-     "Giuliano Simeone Baldini",
-     "Hugo Duro"
+     "Jonathan David",
+     "Lee Kang-In",
+     "U. Sadiq"
     ],
     "assists": [
      "Alejandro Grimaldo",
-     "Lee Kang-In",
      "Koke",
+     "Giuliano Simeone Baldini",
      "Luis Rioja"
     ],
-    "motm": "Julián Álvarez"
+    "motm": "Jonathan David"
    },
    "result": null,
    "real_motm": null,
