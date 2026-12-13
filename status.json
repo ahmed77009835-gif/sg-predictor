@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:03:37.466920+00:00",
+ "updated": "2026-12-13T12:06:46.276881+00:00",
  "matches": [
   {
    "id": "142",
@@ -161,8 +161,8 @@
     "scorers": [
      "Tijjani Noslin",
      "M. Zaccagni",
-     "D. Malen",
-     "D. Malen",
+     "Donyell Malen",
+     "Donyell Malen",
      "P. Dybala"
     ],
     "assists": [
@@ -172,15 +172,20 @@
      "P. Dybala",
      "N. Molina"
     ],
-    "motm": "D. Malen"
+    "motm": "Donyell Malen"
    },
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 2,
     "scorers": [
      {
       "player_id": "1862",
+      "goals": 1,
+      "points": 1
+     },
+     {
+      "player_id": "1894",
       "goals": 1,
       "points": 1
      }
