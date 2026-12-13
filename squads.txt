@@ -1,16 +1,4 @@
-# updated 2026-12-13 23:43 (local time)
-
-### Napoli v AC Milan  [Serie A]  Sun 13/12 23:45  (you predicted)
-Napoli  (OFFICIAL LINEUP OUT)
-  Attacker: Alisson Santos, Giovane *XI, L. Lucca, M. Politano, N. Lang *XI, R. Højlund *XI
-  Midfielder: A. Zambo Anguissa, B. Gilmour *XI, K. De Bruyne *XI, S. Lobotka, S. McTominay *XI
-  Defender: Amir Rrahmani *XI, B. Badiashile, C. Favasuli, G. Di Lorenzo *XI, L. Spinazzola, Luca Marianucci, M. Olivera *XI, Rafa Marín, S. Beukema *XI
-  OUT: A. Meret (Back Injury), C. Pugliese (Not in official match squad), D. Spinelli (Not in official match squad), C. Lieto (Not in official match squad), Nikita Melnyk (Not in official match squad), A. Chiummariello (Not in official match squad), A. Vergara (Injury), David Neres (Muscle Injury), F. Barido (Not in official match squad), M. Pereyra (Not in official match squad), G. Ambrosino (Not in official match squad), G. Vigliotti (Not in official match squad), G. Vigliotti (Not in official match squad), L. D'Avino (Not in official match squad), P. Marranzino (Not in official match squad)
-AC Milan  (OFFICIAL LINEUP OUT)
-  Attacker: F. Camarda, Gonçalo Ramos *XI
-  Midfielder: A. Cissè, A. Jashari, C. Comotto, C. Pulišić *XI, Diego Moreira *XI, F. Tomori *XI, L. Modrić *XI, L. Ossola, O. Hutchinson *XI, Y. Musah *XI
-  Defender: D. Bartesaghi, F. Terracciano, K. De Winter *XI, Mario Gila *XI, S. Bocoum, S. Pavlović *XI, V. Vladimirov
-  OUT: L. P. Bouyer (Not in official match squad), P. Terracciano (Shoulder Injury), E. Cisse (Not in official match squad), M. Gabbia (Thigh Injury), N. Perera (Not in official match squad), P. Estupinan (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), F. Pandolfi (Not in official match squad), R. Loftus-Cheek (Thigh Injury), S. Vos (Not in official match squad), L. Menon (Not in official match squad), S. Chukwueze (Hip Injury), W. Bondo (Not in official match squad)
+# updated 2026-12-13 23:46 (local time)
 
 ### Real Madrid v Osasuna  [La Liga]  Mon 14/12 00:00  (you predicted)
 Real Madrid  (OFFICIAL LINEUP OUT)
