@@ -1,17 +1,17 @@
-# prediction review - 2026-12-13 23:15 (last 45 days, 115 of your predictions)
+# prediction review - 2026-12-14 00:16 (last 45 days, 113 of your predictions)
 
-outcome correct: 59/115 = 51%   exact: 8/115 = 7%   man of match: 12/115 = 10%
-draws: predicted 4/115 (3%), real 29/115 (25%)
+outcome correct: 58/113 = 51%   exact: 8/113 = 7%   man of match: 12/113 = 11%
+draws: predicted 4/113 (4%), real 29/113 (26%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 1.99-1.91 (total 3.90), real 1.86-1.67 (total 3.53)
-picked winner but it went the other way / draw: 52 (of these ended in a draw: 29)
-when we predicted a 1-goal win, the match was a draw 15/39 (38%)
+avg goals: predicted 2.01-1.91 (total 3.92), real 1.87-1.66 (total 3.53)
+picked winner but it went the other way / draw: 51 (of these ended in a draw: 29)
+when we predicted a 1-goal win, the match was a draw 15/37 (41%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Serie A 14/26, La Liga 18/26, Premier League 10/28, UEFA Champions League 17/35
-teams we read worst (outcome right / games): Brentford 0/3, Napoli 2/9, Chelsea 2/7, Arsenal 3/10, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
+outcome by competition: La Liga 18/26, Premier League 10/28, Serie A 13/24, UEFA Champions League 17/35
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/8, Chelsea 2/7, Arsenal 3/10, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
 
 # who wins man of the match (all finished games)
-position: Midfielder 53%, Attacker 27%, Defender 14%, Goalkeeper 7%
+position: Midfielder 53%, Attacker 26%, Defender 14%, Goalkeeper 7%
 team: winner 73%, draw 25%, loser 3%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
@@ -32,7 +32,7 @@ team: winner 73%, draw 25%, loser 3%
 2026-12-08 AEK Athens FC v Galatasaray: 1-2 -> 3-3 WRONG | B. Yılmaz / Zini
 2026-12-08 Bayern München v Slavia Praha: 4-0 -> 3-5 WRONG | L. Díaz / D. Jurásek
 2026-12-08 AS Roma v Sporting CP: 2-1 -> 0-0 WRONG | D. Malen / Mario Hermoso
-2026-12-08 Napoli v Club Brugge KV: 1-2 -> 2-1 WRONG | N. Tresoldi / B. Badiashile
+2026-12-08 Napoli v Club Brugge KV: 1-2 -> 2-1 WRONG | N. Tresoldi / Benoît Badiashile
 2026-12-08 Aston Villa v Paris Saint Germain: 1-3 -> 1-1 WRONG | O. Dembélé / J.  McGinn
 2026-12-08 Barcelona v Manchester City: 4-2 -> 2-1 ok | Raphinha / Dani Olmo
 2026-12-08 Manchester United v RB Leipzig: 3-2 -> 1-1 WRONG | Bruno Fernandes / B. Gruda

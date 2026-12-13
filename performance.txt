@@ -1,10 +1,10 @@
-# leaderboard tracker - 2026-12-13 23:15
+# leaderboard tracker - 2026-12-14 00:16
 
 #  name                pts preds pts/pred  outcome    exact  scorers  assists     motm
 1  عبيدة              1149   278     4.13      440      138      337      177       57
 2  نضال               1059   280     3.78      415      144      278      144       78
 3  طارق               1047   276     3.79      382      158      285      159       63
-4  مصطفى              1044   275     3.80      413      112      305      157       57
+4  مصطفى              1044   277     3.77      413      112      305      157       57
 5  أدهم جاسم          1034   279     3.71      413      104      300      170       47
 6  مفيد               1015   272     3.73      374      186      261      129       65
 7  محمد أبو روميه     1010   278     3.63      428      132      248      144       58
@@ -22,3 +22,5 @@
 2026-12-12 leader عبيدة           +4    outcome+3 exact+0 scorers+0 assists+1 motm+0
 2026-12-13 me                     +25   outcome+6 exact+0 scorers+13 assists+6 motm+0
 2026-12-13 leader عبيدة           +23   outcome+6 exact+0 scorers+11 assists+6 motm+0
+2026-12-14 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
+2026-12-14 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
