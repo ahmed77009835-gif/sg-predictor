@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:05:48.330264+00:00",
+ "updated": "2026-12-13T19:09:00.046433+00:00",
  "matches": [
   {
    "id": "142",
@@ -425,28 +425,44 @@
    "away_ar": "ميلان",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T19:45:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T19:08:56.916991+00:00",
    "pick": {
-    "score": "2-1",
+    "score": "3-2",
     "scorers": [
      "R. Højlund",
+     "R. Højlund",
      "S. McTominay",
-     "Gonçalo Ramos"
+     "Gonçalo Ramos",
+     "C. Pulišić"
     ],
     "assists": [
      "K. De Bruyne",
-     "M. Politano",
+     "K. De Bruyne",
+     "N. Lang",
+     "L. Modrić",
      "C. Pulišić"
     ],
-    "motm": "S. McTominay",
-    "xi": false
+    "motm": "R. Højlund",
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "3-2",
+    "scorers": [
+     "R. Højlund",
+     "R. Højlund",
+     "S. McTominay",
+     "Gonçalo Ramos",
+     "C. Pulišić"
+    ],
+    "assists": [
+     "K. De Bruyne",
+     "K. De Bruyne",
+     "N. Lang",
+     "L. Modrić",
+     "C. Pulišić"
+    ],
+    "motm": "R. Højlund"
    },
    "result": null,
    "real_motm": null,
@@ -460,8 +476,8 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T20:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T19:08:56.917027+00:00",
    "pick": {
     "score": "4-1",
     "scorers": [
@@ -473,19 +489,31 @@
     ],
     "assists": [
      "A. Güler",
+     "A. Güler",
      "Vinícius Júnior",
-     "T. Alexander-Arnold",
      "J. Bellingham",
      "Aimar Oroz"
     ],
     "motm": "Kylian Mbappé",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "4-1",
+    "scorers": [
+     "Kylian Mbappé",
+     "Kylian Mbappé",
+     "Vinícius Júnior",
+     "J. Bellingham",
+     "A. Budimir"
+    ],
+    "assists": [
+     "A. Güler",
+     "A. Güler",
+     "Vinícius Júnior",
+     "J. Bellingham",
+     "Aimar Oroz"
+    ],
+    "motm": "Kylian Mbappé"
    },
    "result": null,
    "real_motm": null,
