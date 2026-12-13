@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:47:14.085975+00:00",
+ "updated": "2026-12-13T21:02:18.898609+00:00",
  "matches": [
   {
    "id": "142",
@@ -374,7 +374,7 @@
    "away_ar": "مانشستر يونايتد",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-13T19:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T18:22:05.557333+00:00",
    "pick": {
     "score": "2-3",
@@ -413,24 +413,9 @@
     ],
     "motm": "Bruno Fernandes"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [
-     {
-      "player_id": "186",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "123",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "2-1",
+   "real_motm": "D. Osorio",
+   "points": null
   },
   {
    "id": "903",
@@ -466,22 +451,43 @@
     "scorers": [
      "R. Højlund",
      "R. Højlund",
-     "S. McTominay",
+     "Scott McTominay",
      "Gonçalo Ramos",
-     "C. Pulišić"
+     "Christian Pulisic"
     ],
     "assists": [
-     "K. De Bruyne",
-     "K. De Bruyne",
+     "Kevin De Bruyne",
+     "Kevin De Bruyne",
      "N. Lang",
      "L. Modrić",
-     "C. Pulišić"
+     "Christian Pulisic"
     ],
     "motm": "R. Højlund"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 3,
+    "scorers": [
+     {
+      "player_id": "1459",
+      "goals": 1,
+      "points": 1
+     },
+     {
+      "player_id": "1799",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": [
+     {
+      "player_id": "1454",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "536",
@@ -587,49 +593,49 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1149,
+   "points": 1152,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1059,
+   "points": 1061,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1047,
+   "points": 1052,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1044,
+   "points": 1046,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1034,
+   "points": 1041,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1015,
+   "points": 1017,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1010,
+   "points": 1011,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 1009,
+   "points": 1011,
    "me": false
   },
   {
@@ -641,19 +647,19 @@
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 949,
+   "points": 951,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 923,
+   "points": 924,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 863,
+   "points": 864,
    "me": false
   },
   {
