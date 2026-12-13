@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:06:39.719336+00:00",
+ "updated": "2026-12-13T14:09:46.096188+00:00",
  "matches": [
   {
    "id": "142",
@@ -211,12 +211,12 @@
      "J. David",
      "J. David",
      "Lee Kang-In",
-     "Umar Sadiq"
+     "U. Sadiq"
     ],
     "assists": [
-     "Alejandro Grimaldo",
+     "Álex Grimaldo",
      "Koke",
-     "Giuliano Simeone Baldini",
+     "G. Simeone",
      "Luis Rioja"
     ],
     "motm": "J. David"
@@ -269,7 +269,7 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "K. Havertz",
+     "Kai Havertz",
      "C. Tzolis",
      "Evanilson"
     ],
@@ -278,11 +278,21 @@
      "M. Ødegaard",
      "M. Tavernier"
     ],
-    "motm": "K. Havertz"
+    "motm": "Kai Havertz"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "31",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "907",
@@ -317,7 +327,7 @@
      "Lautaro Martínez",
      "Lautaro Martínez",
      "F. Esposito",
-     "C. Adams"
+     "Che Adams"
     ],
     "assists": [
      "F. Dimarco",
@@ -329,7 +339,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "1757",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "538",
