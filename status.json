@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:51:05.257377+00:00",
+ "updated": "2026-12-13T10:54:18.102187+00:00",
  "matches": [
   {
    "id": "142",
@@ -135,34 +135,42 @@
    "away_ar": "روما",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T11:30:00.000Z",
-   "state": "sent_early",
-   "sent_at": "2026-12-12T11:39:08.909613+00:00",
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T10:54:11.361636+00:00",
    "pick": {
-    "score": "1-2",
+    "score": "2-3",
     "scorers": [
      "T. Noslin",
+     "M. Zaccagni",
      "D. Malen",
-     "Rodrigo Mora"
+     "D. Malen",
+     "P. Dybala"
     ],
     "assists": [
      "M. Zaccagni",
+     "Nuno Tavares",
      "M. Soulé",
-     "Rodrigo Mora"
+     "P. Dybala",
+     "N. Molina"
     ],
     "motm": "D. Malen",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": "1-2",
+    "score": "2-3",
     "scorers": [
      "T. Noslin",
+     "M. Zaccagni",
      "D. Malen",
-     "Rodrigo Mora"
+     "D. Malen",
+     "P. Dybala"
     ],
     "assists": [
      "M. Zaccagni",
+     "Nuno Tavares",
      "M. Soulé",
-     "Rodrigo Mora"
+     "P. Dybala",
+     "N. Molina"
     ],
     "motm": "D. Malen"
    },
@@ -178,12 +186,12 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T13:00:00.000Z",
-   "state": "sent_early",
+   "state": "waiting",
    "sent_at": "2026-12-12T13:10:39.703454+00:00",
    "pick": {
     "score": "3-1",
     "scorers": [
-     "Julián Álvarez",
+     "Jonathan David",
      "Jonathan David",
      "Giuliano Simeone Baldini",
      "Hugo Duro"
@@ -194,7 +202,7 @@
      "Koke",
      "Luis Rioja"
     ],
-    "motm": "Julián Álvarez",
+    "motm": "Jonathan David",
     "xi": false
    },
    "site": {
