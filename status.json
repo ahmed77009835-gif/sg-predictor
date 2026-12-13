@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:34:56.164618+00:00",
+ "updated": "2026-12-13T14:38:06.189168+00:00",
  "matches": [
   {
    "id": "142",
@@ -359,28 +359,44 @@
    "away_ar": "أتلتيك بلباو",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-13T15:15:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-13T14:38:01.996962+00:00",
    "pick": {
-    "score": "1-2",
+    "score": "2-3",
     "scorers": [
      "P. Aubameyang",
+     "B. Nsongo",
+     "I. Williams",
      "Oihan Sancet",
-     "I. Williams"
+     "Nico Williams"
     ],
     "assists": [
      "Mario Soriano",
+     "G. Quagliata",
      "Nico Williams",
+     "Álex Berenguer",
      "Jesús Areso"
     ],
     "motm": "Oihan Sancet",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-3",
+    "scorers": [
+     "P. Aubameyang",
+     "B. Nsongo",
+     "I. Williams",
+     "Oihan Sancet",
+     "Nico Williams"
+    ],
+    "assists": [
+     "Mario Soriano",
+     "G. Quagliata",
+     "Nico Williams",
+     "Álex Berenguer",
+     "Jesús Areso"
+    ],
+    "motm": "Oihan Sancet"
    },
    "result": null,
    "real_motm": null,
