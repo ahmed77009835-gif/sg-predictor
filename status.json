@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:45:56.200541+00:00",
+ "updated": "2026-12-13T16:01:00.411243+00:00",
  "matches": [
   {
    "id": "142",
@@ -233,7 +233,7 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T13:22:30.596760+00:00",
    "pick": {
     "score": "2-1",
@@ -259,24 +259,14 @@
     ],
     "assists": [
      "D. Rice",
-     "Martin Odegaard",
+     "M. Ødegaard",
      "Marcus Tavernier"
     ],
     "motm": "Kai Havertz"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [
-     {
-      "player_id": "31",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "4-1",
+   "real_motm": "M. Ødegaard",
+   "points": null
   },
   {
    "id": "907",
@@ -286,7 +276,7 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-13T13:22:30.596785+00:00",
    "pick": {
     "score": "3-1",
@@ -321,24 +311,9 @@
     ],
     "motm": "Lautaro Martínez"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [
-     {
-      "player_id": "1370",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1757",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "3-3",
+   "real_motm": "Lautaro Martínez",
+   "points": null
   },
   {
    "id": "538",
@@ -557,73 +532,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1141,
+   "points": 1149,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1051,
+   "points": 1059,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1036,
+   "points": 1044,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1033,
+   "points": 1044,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1024,
+   "points": 1034,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1012,
+   "points": 1015,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1003,
+   "points": 1010,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد ملا",
-   "points": 996,
+   "points": 1008,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 967,
+   "points": 977,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 940,
+   "points": 948,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 921,
+   "points": 923,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 854,
+   "points": 863,
    "me": false
   },
   {
