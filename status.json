@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:02:18.898609+00:00",
+ "updated": "2026-12-13T21:17:23.435376+00:00",
  "matches": [
   {
    "id": "142",
@@ -458,7 +458,7 @@
     "assists": [
      "Kevin De Bruyne",
      "Kevin De Bruyne",
-     "N. Lang",
+     "Noa Lang",
      "L. Modrić",
      "Christian Pulisic"
     ],
@@ -528,8 +528,8 @@
      "A. Budimir"
     ],
     "assists": [
-     "A. Güler",
-     "A. Güler",
+     "Arda Güler",
+     "Arda Güler",
      "Vinícius Júnior",
      "J. Bellingham",
      "Aimar Oroz"
@@ -539,7 +539,7 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 2,
     "scorers": [
      {
       "player_id": "1240",
@@ -547,7 +547,13 @@
       "points": 1
      }
     ],
-    "assists": []
+    "assists": [
+     {
+      "player_id": "1228",
+      "assists": 1,
+      "points": 1
+     }
+    ]
    }
   },
   {
