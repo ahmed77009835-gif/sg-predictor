@@ -1,16 +1,16 @@
-# updated 2026-12-13 15:00 (local time)
+# updated 2026-12-13 15:03 (local time)
 
 ### Lazio v AS Roma  [Serie A]  Sun 13/12 15:30  (you predicted)
-Lazio
-  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Cancellieri, M. Zaccagni, T. Noslin
-  Midfielder: A. Przyborek, B. Galassi, D. Cataldi, D. Frattesi, K. Taylor, M. Lazzari, N. Rovella, R. Belahyane, V. Farcomeni
-  Defender: A. Marušić, D. Doekhi, Diogo Leite, Filipe Bordon, L. Pellegrini, M. Morelli, Nuno Tavares, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
-  OUT: J. Šutalo (Muscle Injury), F. Dele-Bashiru (Red Card)
-AS Roma
-  Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, M. Soulé, P. Dybala, Rodrigo Mora, S. Castro
-  Midfielder: B. Cristante, E. Lulli, G. Giammattei, M. Bah, M. Koné, M. de Roon, N. Molina, N. Pisilli
-  Defender: D. Ghilardi, E. Ndicka, Hermoso, K. Koulierakis, L. Balerdi, M. Seck
-  OUT: Devis Vasquez (Inactive), G. Mancini (Ankle Injury), D. Rensch (Muscle Injury), L. Pellegrini (Thigh Injury), Wesley (Groin Injury)
+Lazio  (OFFICIAL LINEUP OUT)
+  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen *XI, M. Cancellieri, M. Zaccagni *XI, T. Noslin *XI
+  Midfielder: D. Cataldi, D. Frattesi *XI, K. Taylor *XI, M. Lazzari, N. Rovella, R. Belahyane *XI, V. Farcomeni
+  Defender: A. Marušić, D. Doekhi, Diogo Leite *XI, L. Pellegrini, Nuno Tavares *XI, O. Provstgaard *XI, Pedraza, R. Floriani Mussolini *XI, Ricardo Bordon
+  OUT: Filipe Bordon (Not in official match squad), J. Šutalo (Muscle Injury), M. Morelli (Not in official match squad), A. Przyborek (Not in official match squad), B. Galassi (Not in official match squad), F. Dele-Bashiru (Red Card)
+AS Roma  (OFFICIAL LINEUP OUT)
+  Attacker: D. Malen *XI, S. Castro
+  Midfielder: B. Cristante *XI, E. Lulli *XI, M. Koné *XI, M. Soulé *XI, M. de Roon, N. Molina *XI, N. Pisilli, P. Dybala *XI, Rodrigo Mora
+  Defender: D. Ghilardi, E. Ndicka *XI, Hermoso *XI, K. Koulierakis, L. Balerdi *XI
+  OUT: Devis Vasquez (Inactive), G. Mancini (Ankle Injury), M. Seck (Not in official match squad), D. Rensch (Muscle Injury), G. Giammattei (Not in official match squad), L. Pellegrini (Thigh Injury), M. Bah (Not in official match squad), Wesley (Groin Injury), A. Arena (Not in official match squad), L. Paratici (Not in official match squad), M. Camara (Not in official match squad)
 
 ### Atletico Madrid v Valencia  [La Liga]  Sun 13/12 17:00  (you predicted)
 Atletico Madrid
