@@ -1,4 +1,4 @@
-# updated 2026-12-14 17:12 (local time)
+# updated 2026-12-14 18:13 (local time)
 
 ### Juventus v Monza  [Serie A]  Mon 14/12 23:45
 Juventus
@@ -8,6 +8,6 @@ Juventus
   OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive), K. Yıldız (Foot Injury), R. Kolo Muani (Red Card)
 Monza
   Attacker: E. Zeballos, Gustavo Varela, O. Forson, P. Cutrone
-  Midfielder: A. Colpani, Christian Mariani, Dany Mota, I. Touré, Jay Robinson, L. Colombo, M. Folorunsho, M. Mout, M. Ondoa, M. Pessina, N. Ballabio, Ricardo Mangas
+  Midfielder: A. Colpani, Christian Mariani, Dany Mota, E. Akinsanmiro, I. Touré, Jay Robinson, L. Colombo, M. Folorunsho, M. Mout, M. Ondoa, M. Pessina, N. Ballabio, Ricardo Mangas
   Defender: A. Bakoune, A. Carboni, E. Kouadio, J. Ziółkowski, S. Goglichidze, V. Antov, Y. Maye
-  OUT: L. Lucchesi (Knee Injury), E. Akinsanmiro (Injury), S. Birindelli (Broken Ankle), C. Ngonge (Injury), P. Ciurria (Injury)
+  OUT: L. Lucchesi (Knee Injury), S. Birindelli (Broken Ankle), C. Ngonge (Injury), P. Ciurria (Injury)
