@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:16:48.244167+00:00",
+ "updated": "2026-12-14T20:31:52.883075+00:00",
  "matches": [
   {
    "id": "901",
@@ -287,7 +287,7 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "N. Woltemade",
+     "Nick Woltemade",
      "Francisco Conceição",
      "Kerim Alajbegovic",
      "Gustavo Varela"
@@ -302,7 +302,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "555",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   }
  ],
  "problems": [],
