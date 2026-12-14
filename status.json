@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:35:29.619915+00:00",
+ "updated": "2026-12-14T01:50:32.899926+00:00",
  "matches": [
   {
    "id": "142",
@@ -160,17 +160,17 @@
     "score": "2-3",
     "scorers": [
      "Tijjani Noslin",
-     "Mattia Zaccagni",
+     "M. Zaccagni",
      "D. Malen",
      "D. Malen",
-     "Paulo Dybala"
+     "P. Dybala"
     ],
     "assists": [
-     "Mattia Zaccagni",
+     "M. Zaccagni",
      "Nuno Tavares",
-     "Matias Soule",
-     "Paulo Dybala",
-     "Nahuel Molina"
+     "M. Soulé",
+     "P. Dybala",
+     "N. Molina"
     ],
     "motm": "D. Malen"
    },
@@ -214,7 +214,7 @@
      "Umar Sadiq"
     ],
     "assists": [
-     "Álex Grimaldo",
+     "Alejandro Grimaldo",
      "Koke",
      "Giuliano Simeone Baldini",
      "Luis Rioja"
@@ -222,7 +222,7 @@
     "motm": "Jonathan David"
    },
    "result": "2-2",
-   "real_motm": "Álex Grimaldo",
+   "real_motm": "Alejandro Grimaldo",
    "points": null
   },
   {
@@ -253,8 +253,8 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Kai Havertz",
-     "Christos Tzolis",
+     "K. Havertz",
+     "C. Tzolis",
      "Francisco Evanilson"
     ],
     "assists": [
@@ -262,7 +262,7 @@
      "M. Ødegaard",
      "Marcus Tavernier"
     ],
-    "motm": "Kai Havertz"
+    "motm": "K. Havertz"
    },
    "result": "4-1",
    "real_motm": "M. Ødegaard",
@@ -306,7 +306,7 @@
     "assists": [
      "F. Dimarco",
      "F. Dimarco",
-     "Nicolò Barella",
+     "N. Barella",
      "Duván Zapata"
     ],
     "motm": "Lautaro Martínez"
@@ -349,7 +349,7 @@
     "scorers": [
      "P. Aubameyang",
      "B. Nsongo",
-     "Iñaki Williams",
+     "I. Williams",
      "Oihan Sancet",
      "Nico Williams"
     ],
@@ -358,7 +358,7 @@
      "G. Quagliata",
      "Nico Williams",
      "Álex Berenguer",
-     "Jesus Areso"
+     "Jesús Areso"
     ],
     "motm": "Oihan Sancet"
    },
@@ -400,15 +400,15 @@
     "scorers": [
      "Jean-Philippe Mateta",
      "Yeremy Pino",
-     "Bryan Mbeumo",
+     "B. Mbeumo",
      "Bruno Fernandes",
-     "Joshua Zirkzee"
+     "J. Zirkzee"
     ],
     "assists": [
      "A. Wharton",
      "Yeremy Pino",
      "Bruno Fernandes",
-     "Bryan Mbeumo",
+     "B. Mbeumo",
      "M. Mount"
     ],
     "motm": "Bruno Fernandes"
@@ -451,15 +451,15 @@
     "scorers": [
      "R. Højlund",
      "R. Højlund",
-     "Scott McTominay",
+     "S. McTominay",
      "Gonçalo Ramos",
      "C. Pulišić"
     ],
     "assists": [
-     "Kevin De Bruyne",
-     "Kevin De Bruyne",
-     "Noa Lang",
-     "Luka Modrić",
+     "K. De Bruyne",
+     "K. De Bruyne",
+     "N. Lang",
+     "L. Modrić",
      "C. Pulišić"
     ],
     "motm": "R. Højlund"
@@ -502,15 +502,15 @@
     "scorers": [
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius",
-     "Jude Bellingham",
-     "Ante Budimir"
+     "Vinícius Júnior",
+     "J. Bellingham",
+     "A. Budimir"
     ],
     "assists": [
      "A. Güler",
      "A. Güler",
-     "Vinícius",
-     "Jude Bellingham",
+     "Vinícius Júnior",
+     "J. Bellingham",
      "Aimar Oroz"
     ],
     "motm": "Kylian Mbappé"
