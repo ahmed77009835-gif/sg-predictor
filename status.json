@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:53:16.032034+00:00",
+ "updated": "2026-12-14T06:08:20.123817+00:00",
  "matches": [
   {
    "id": "142",
@@ -27,7 +27,7 @@
     "motm": "F. Wirtz"
    },
    "result": "0-0",
-   "real_motm": "J. Trafford",
+   "real_motm": "F. Wirtz",
    "points": null
   },
   {
@@ -91,7 +91,7 @@
     "motm": "E. Haaland"
    },
    "result": "3-3",
-   "real_motm": "E. Anderson",
+   "real_motm": "E. Haaland",
    "points": null
   },
   {
@@ -175,7 +175,7 @@
     "motm": "D. Malen"
    },
    "result": "2-1",
-   "real_motm": "D. Malen",
+   "real_motm": "M. Zaccagni",
    "points": null
   },
   {
@@ -414,7 +414,7 @@
     "motm": "Bruno Fernandes"
    },
    "result": "2-1",
-   "real_motm": "D. Osorio",
+   "real_motm": "Jean-Philippe Mateta",
    "points": null
   },
   {
@@ -465,7 +465,7 @@
     "motm": "R. Højlund"
    },
    "result": "1-1",
-   "real_motm": "C. Pulišić",
+   "real_motm": "S. McTominay",
    "points": null
   },
   {
@@ -562,73 +562,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1162,
+   "points": 1163,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1067,
+   "points": 1072,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1064,
+   "points": 1066,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1056,
+   "points": 1060,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1053,
+   "points": 1056,
    "me": false
   },
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1024,
+   "points": 1028,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد ملا",
-   "points": 1022,
+   "points": 1026,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد أبو روميه",
-   "points": 1020,
+   "points": 1022,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 986,
+   "points": 988,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 961,
+   "points": 964,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 937,
+   "points": 941,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 873,
+   "points": 874,
    "me": false
   },
   {
