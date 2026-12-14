@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:24:40.366901+00:00",
+ "updated": "2026-12-14T08:39:44.956399+00:00",
  "matches": [
   {
    "id": "142",
@@ -137,25 +137,7 @@
    "kickoff": "2026-12-13T11:30:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T10:54:11.361636+00:00",
-   "pick": {
-    "score": "2-3",
-    "scorers": [
-     "T. Noslin",
-     "M. Zaccagni",
-     "D. Malen",
-     "D. Malen",
-     "P. Dybala"
-    ],
-    "assists": [
-     "M. Zaccagni",
-     "Nuno Tavares",
-     "M. Soulé",
-     "P. Dybala",
-     "N. Molina"
-    ],
-    "motm": "D. Malen",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "2-3",
     "scorers": [
@@ -188,23 +170,7 @@
    "kickoff": "2026-12-13T13:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T12:22:29.516009+00:00",
-   "pick": {
-    "score": "3-1",
-    "scorers": [
-     "Jonathan David",
-     "Jonathan David",
-     "Lee Kang-In",
-     "U. Sadiq"
-    ],
-    "assists": [
-     "Alejandro Grimaldo",
-     "Koke",
-     "Giuliano Simeone Baldini",
-     "Luis Rioja"
-    ],
-    "motm": "Jonathan David",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "3-1",
     "scorers": [
@@ -235,21 +201,7 @@
    "kickoff": "2026-12-13T14:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T13:22:30.596760+00:00",
-   "pick": {
-    "score": "2-1",
-    "scorers": [
-     "K. Havertz",
-     "C. Tzolis",
-     "Evanilson"
-    ],
-    "assists": [
-     "D. Rice",
-     "M. Ødegaard",
-     "M. Tavernier"
-    ],
-    "motm": "K. Havertz",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "2-1",
     "scorers": [
@@ -278,23 +230,7 @@
    "kickoff": "2026-12-13T14:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T13:22:30.596785+00:00",
-   "pick": {
-    "score": "3-1",
-    "scorers": [
-     "Lautaro Martínez",
-     "Lautaro Martínez",
-     "F. Esposito",
-     "C. Adams"
-    ],
-    "assists": [
-     "F. Dimarco",
-     "F. Dimarco",
-     "N. Barella",
-     "D. Zapata"
-    ],
-    "motm": "Lautaro Martínez",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "3-1",
     "scorers": [
@@ -325,25 +261,7 @@
    "kickoff": "2026-12-13T15:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T14:38:01.996962+00:00",
-   "pick": {
-    "score": "2-3",
-    "scorers": [
-     "P. Aubameyang",
-     "B. Nsongo",
-     "I. Williams",
-     "Oihan Sancet",
-     "Nico Williams"
-    ],
-    "assists": [
-     "Mario Soriano",
-     "G. Quagliata",
-     "Nico Williams",
-     "Álex Berenguer",
-     "Jesús Areso"
-    ],
-    "motm": "Oihan Sancet",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "2-3",
     "scorers": [
@@ -376,25 +294,7 @@
    "kickoff": "2026-12-13T19:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T18:22:05.557333+00:00",
-   "pick": {
-    "score": "2-3",
-    "scorers": [
-     "J. Mateta",
-     "Yeremy Pino",
-     "B. Mbeumo",
-     "Bruno Fernandes",
-     "J. Zirkzee"
-    ],
-    "assists": [
-     "A. Wharton",
-     "Yeremy Pino",
-     "Bruno Fernandes",
-     "B. Mbeumo",
-     "M. Mount"
-    ],
-    "motm": "Bruno Fernandes",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "2-3",
     "scorers": [
@@ -427,25 +327,7 @@
    "kickoff": "2026-12-13T19:45:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T19:08:56.916991+00:00",
-   "pick": {
-    "score": "3-2",
-    "scorers": [
-     "R. Højlund",
-     "R. Højlund",
-     "S. McTominay",
-     "Gonçalo Ramos",
-     "C. Pulišić"
-    ],
-    "assists": [
-     "K. De Bruyne",
-     "K. De Bruyne",
-     "N. Lang",
-     "L. Modrić",
-     "C. Pulišić"
-    ],
-    "motm": "R. Højlund",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "3-2",
     "scorers": [
@@ -478,25 +360,7 @@
    "kickoff": "2026-12-13T20:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-13T19:08:56.917027+00:00",
-   "pick": {
-    "score": "4-1",
-    "scorers": [
-     "Kylian Mbappé",
-     "Kylian Mbappé",
-     "Vinícius Júnior",
-     "J. Bellingham",
-     "A. Budimir"
-    ],
-    "assists": [
-     "A. Güler",
-     "A. Güler",
-     "Vinícius Júnior",
-     "J. Bellingham",
-     "Aimar Oroz"
-    ],
-    "motm": "Kylian Mbappé",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "4-1",
     "scorers": [
@@ -535,7 +399,7 @@
      "N. Woltemade",
      "Francisco Conceição",
      "E. Zhegrova",
-     "P. Cutrone"
+     "Gustavo Varela"
     ],
     "assists": [
      "Francisco Conceição",
@@ -543,7 +407,7 @@
      "E. Zhegrova",
      "A. Colpani"
     ],
-    "motm": "N. Woltemade",
+    "motm": "Francisco Conceição",
     "xi": false
    },
    "site": {
@@ -592,7 +456,7 @@
   {
    "rank": 6,
    "name": "مفيد",
-   "points": 1028,
+   "points": 1029,
    "me": false
   },
   {
@@ -622,13 +486,13 @@
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 941,
+   "points": 942,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 874,
+   "points": 875,
    "me": false
   },
   {
