@@ -1,4 +1,4 @@
-# prediction review - 2026-12-14 17:28 (last 45 days, 116 of your predictions)
+# prediction review - 2026-12-14 18:28 (last 45 days, 116 of your predictions)
 
 outcome correct: 59/116 = 51%   exact: 8/116 = 7%   man of match: 13/116 = 11%
 draws: predicted 4/116 (3%), real 30/116 (26%)
@@ -17,7 +17,7 @@ team: winner 73%, draw 25%, loser 2%
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
 2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
-2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / Jean-Philippe Mateta
+2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / J. Mateta
 2026-12-13 Deportivo La Coruna v Athletic Club: 2-3 -> 1-1 WRONG | Oihan Sancet / B. Nsongo
 2026-12-13 Inter v Torino: 3-1 -> 3-3 WRONG | Lautaro Martínez / Lautaro Martínez
 2026-12-13 Arsenal v Bournemouth: 2-1 -> 4-1 ok | K. Havertz / M. Ødegaard
