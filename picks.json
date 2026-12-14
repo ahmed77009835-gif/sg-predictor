@@ -1,164 +1,12 @@
 [
  {
-  "match": "Lazio v AS Roma",
-  "score": "2-3",
-  "scorers": [
-   "T. Noslin",
-   "M. Zaccagni",
-   "D. Malen",
-   "D. Malen",
-   "P. Dybala"
-  ],
-  "assists": [
-   "M. Zaccagni",
-   "Nuno Tavares",
-   "M. Soulé",
-   "P. Dybala",
-   "N. Molina"
-  ],
-  "motm": "D. Malen",
-  "xi": true
- },
- {
-  "match": "Atletico Madrid v Valencia",
-  "score": "3-1",
-  "scorers": [
-   "Jonathan David",
-   "Jonathan David",
-   "Lee Kang-In",
-   "U. Sadiq"
-  ],
-  "assists": [
-   "Alejandro Grimaldo",
-   "Koke",
-   "Giuliano Simeone Baldini",
-   "Luis Rioja"
-  ],
-  "motm": "Jonathan David",
-  "xi": true
- },
- {
-  "match": "Arsenal v Bournemouth",
-  "score": "2-1",
-  "scorers": [
-   "K. Havertz",
-   "C. Tzolis",
-   "Evanilson"
-  ],
-  "assists": [
-   "D. Rice",
-   "M. Ødegaard",
-   "M. Tavernier"
-  ],
-  "motm": "K. Havertz",
-  "xi": true
- },
- {
-  "match": "Inter v Torino",
-  "score": "3-1",
-  "scorers": [
-   "Lautaro Martínez",
-   "Lautaro Martínez",
-   "F. Esposito",
-   "C. Adams"
-  ],
-  "assists": [
-   "F. Dimarco",
-   "F. Dimarco",
-   "N. Barella",
-   "D. Zapata"
-  ],
-  "motm": "Lautaro Martínez",
-  "xi": true
- },
- {
-  "match": "Deportivo La Coruna v Athletic Club",
-  "score": "2-3",
-  "scorers": [
-   "P. Aubameyang",
-   "B. Nsongo",
-   "I. Williams",
-   "Oihan Sancet",
-   "Nico Williams"
-  ],
-  "assists": [
-   "Mario Soriano",
-   "G. Quagliata",
-   "Nico Williams",
-   "Álex Berenguer",
-   "Jesús Areso"
-  ],
-  "motm": "Oihan Sancet",
-  "xi": true
- },
- {
-  "match": "Crystal Palace v Manchester United",
-  "score": "2-3",
-  "scorers": [
-   "J. Mateta",
-   "Yeremy Pino",
-   "B. Mbeumo",
-   "Bruno Fernandes",
-   "J. Zirkzee"
-  ],
-  "assists": [
-   "A. Wharton",
-   "Yeremy Pino",
-   "Bruno Fernandes",
-   "B. Mbeumo",
-   "M. Mount"
-  ],
-  "motm": "Bruno Fernandes",
-  "xi": true
- },
- {
-  "match": "Napoli v AC Milan",
-  "score": "3-2",
-  "scorers": [
-   "R. Højlund",
-   "R. Højlund",
-   "S. McTominay",
-   "Gonçalo Ramos",
-   "C. Pulišić"
-  ],
-  "assists": [
-   "K. De Bruyne",
-   "K. De Bruyne",
-   "N. Lang",
-   "L. Modrić",
-   "C. Pulišić"
-  ],
-  "motm": "R. Højlund",
-  "xi": true
- },
- {
-  "match": "Real Madrid v Osasuna",
-  "score": "4-1",
-  "scorers": [
-   "Kylian Mbappé",
-   "Kylian Mbappé",
-   "Vinícius Júnior",
-   "J. Bellingham",
-   "A. Budimir"
-  ],
-  "assists": [
-   "A. Güler",
-   "A. Güler",
-   "Vinícius Júnior",
-   "J. Bellingham",
-   "Aimar Oroz"
-  ],
-  "motm": "Kylian Mbappé",
-  "xi": true
- },
- {
   "match": "Juventus v Monza",
   "score": "3-1",
   "scorers": [
    "N. Woltemade",
    "Francisco Conceição",
    "E. Zhegrova",
-   "P. Cutrone"
+   "Gustavo Varela"
   ],
   "assists": [
    "Francisco Conceição",
@@ -166,7 +14,7 @@
    "E. Zhegrova",
    "A. Colpani"
   ],
-  "motm": "N. Woltemade",
+  "motm": "Francisco Conceição",
   "xi": false
  }
 ]
