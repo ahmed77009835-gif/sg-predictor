@@ -1,13 +1,13 @@
-# updated 2026-12-14 23:18 (local time)
+# updated 2026-12-14 23:21 (local time)
 
 ### Juventus v Monza  [Serie A]  Mon 14/12 23:45  (you predicted)
-Juventus
-  Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, Francisco Conceição, J. Boga, J. Ekhator, J. Oboavwoduo, Kerim-Sam Alajbegović, N. González, N. Woltemade
-  Midfielder: A. Cambiaso, A. Owusu, Douglas Luiz, F. Pagnucco, G. Makiobo, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie, Z. Çelik
-  Defender: Bremer, C. Corradi, D. Rugani, F. Gatti, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu
-  OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive), K. Yıldız (Foot Injury), R. Kolo Muani (Red Card)
-Monza
-  Attacker: E. Zeballos, Gustavo Varela, O. Forson, P. Cutrone
-  Midfielder: A. Colpani, Christian Mariani, Dany Mota, E. Akinsanmiro, I. Touré, Jay Robinson, L. Colombo, M. Folorunsho, M. Mout, M. Ondoa, M. Pessina, N. Ballabio, Ricardo Mangas
-  Defender: A. Bakoune, A. Carboni, E. Kouadio, J. Ziółkowski, S. Goglichidze, V. Antov, Y. Maye
-  OUT: L. Lucchesi (Knee Injury), S. Birindelli (Broken Ankle), C. Ngonge (Injury), P. Ciurria (Injury)
+Juventus  (OFFICIAL LINEUP OUT)
+  Attacker: E. Zhegrova, J. Boga, J. Ekhator, K. Yıldız, N. González, N. Woltemade *XI
+  Midfielder: A. Cambiaso *XI, Douglas Luiz, Francisco Conceição *XI, Kerim-Sam Alajbegović *XI, P. Sarr, T. Koopmeiners *XI, W. McKennie *XI, Z. Çelik *XI
+  Defender: Bremer *XI, D. Rugani, F. Gatti, J. Lucumí *XI, L. Kelly, P. Kalulu *XI
+  OUT: C. Pinsoglio (Not in official match squad), K. Grabara (Knee Injury - ACL), R. Radu (Not in official match squad), S. Mangiapoco (Not in official match squad), C. Corradi (Not in official match squad), J. Cabal (Thigh Injury), J. Rouhi (Not in official match squad), Louis Reynaud (Not in official match squad), N. Rizzo (Not in official match squad), A. Owusu (Not in official match squad), F. Pagnucco (Not in official match squad), G. Makiobo (Not in official match squad), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), S. Turco (Not in official match squad), A. Durmiši (Not in official match squad), A. Merola (Not in official match squad), A. Milik (Inactive), D. Elimoghale (Not in official match squad), D. Okolo (Not in official match squad), J. Oboavwoduo (Not in official match squad), R. Kolo Muani (Red Card), D. S. Samb (Not in official match squad), S. Precupanu (Not in official match squad)
+Monza  (OFFICIAL LINEUP OUT)
+  Attacker: E. Zeballos, Gustavo Varela *XI, P. Cutrone
+  Midfielder: A. Colpani, Dany Mota *XI, E. Akinsanmiro, I. Touré *XI, Jay Robinson *XI, L. Colombo *XI, M. Folorunsho, M. Mout, M. Ondoa, M. Pessina *XI, Ricardo Mangas *XI
+  Defender: A. Bakoune, A. Carboni *XI, E. Kouadio *XI, J. Ziółkowski *XI, S. Goglichidze, V. Antov, Y. Maye
+  OUT: Aleksandr Ballabio (Not in official match squad), Marco Pirro (Not in official match squad), L. Lucchesi (Knee Injury), Christian Mariani (Not in official match squad), N. Ballabio (Not in official match squad), S. Birindelli (Broken Ankle), C. Ngonge (Injury), O. Forson (Not in official match squad), P. Ciurria (Injury)
