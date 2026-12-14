@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:28:14.301535+00:00",
+ "updated": "2026-12-14T13:43:18.681152+00:00",
  "matches": [
   {
    "id": "142",
@@ -149,8 +149,8 @@
     ],
     "assists": [
      "M. Zaccagni",
-     "Nuno Tavares",
-     "M. Soulé",
+     "N. Tavares",
+     "Matías Soulé",
      "P. Dybala",
      "N. Molina"
     ],
@@ -177,18 +177,18 @@
      "Jonathan David",
      "Jonathan David",
      "Lee Kang-In",
-     "Umar Sadiq"
+     "U. Sadiq"
     ],
     "assists": [
-     "Alejandro Grimaldo",
+     "A. Grimaldo",
      "Koke",
-     "Giuliano Simeone Baldini",
-     "Luis Rioja"
+     "G. Simeone",
+     "L. Rioja"
     ],
     "motm": "Jonathan David"
    },
    "result": "2-2",
-   "real_motm": "Alejandro Grimaldo",
+   "real_motm": "A. Grimaldo",
    "points": null
   },
   {
@@ -207,12 +207,12 @@
     "scorers": [
      "K. Havertz",
      "C. Tzolis",
-     "Francisco Evanilson"
+     "Evanilson"
     ],
     "assists": [
      "D. Rice",
      "M. Ødegaard",
-     "Marcus Tavernier"
+     "M. Tavernier"
     ],
     "motm": "K. Havertz"
    },
@@ -234,21 +234,21 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Lautaro Martínez",
-     "Lautaro Martínez",
+     "L. Martinez",
+     "L. Martinez",
      "F. Esposito",
-     "Che Adams"
+     "C. Adams"
     ],
     "assists": [
      "F. Dimarco",
      "F. Dimarco",
      "N. Barella",
-     "Duván Zapata"
+     "D. Zapata"
     ],
-    "motm": "Lautaro Martínez"
+    "motm": "L. Martinez"
    },
    "result": "3-3",
-   "real_motm": "Lautaro Martínez",
+   "real_motm": "L. Martinez",
    "points": null
   },
   {
@@ -272,11 +272,11 @@
      "Nico Williams"
     ],
     "assists": [
-     "Mario Soriano",
+     "M. Soriano",
      "G. Quagliata",
      "Nico Williams",
      "Álex Berenguer",
-     "Jesús Areso"
+     "J. Areso"
     ],
     "motm": "Oihan Sancet"
    },
@@ -298,15 +298,15 @@
    "site": {
     "score": "2-3",
     "scorers": [
-     "Jean-Philippe Mateta",
-     "Yeremy Pino",
+     "J. Mateta",
+     "Y. Pino",
      "B. Mbeumo",
      "Bruno Fernandes",
      "J. Zirkzee"
     ],
     "assists": [
      "A. Wharton",
-     "Yeremy Pino",
+     "Y. Pino",
      "Bruno Fernandes",
      "B. Mbeumo",
      "M. Mount"
@@ -314,7 +314,7 @@
     "motm": "Bruno Fernandes"
    },
    "result": "2-1",
-   "real_motm": "Jean-Philippe Mateta",
+   "real_motm": "J. Mateta",
    "points": null
   },
   {
@@ -335,14 +335,14 @@
      "R. Højlund",
      "S. McTominay",
      "Gonçalo Ramos",
-     "C. Pulišić"
+     "C. Pulisic"
     ],
     "assists": [
      "K. De Bruyne",
      "K. De Bruyne",
      "N. Lang",
-     "L. Modrić",
-     "C. Pulišić"
+     "Luka Modrić",
+     "C. Pulisic"
     ],
     "motm": "R. Højlund"
    },
@@ -366,21 +366,21 @@
     "scorers": [
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius Júnior",
+     "Vinicius Junior",
      "J. Bellingham",
      "A. Budimir"
     ],
     "assists": [
-     "A. Güler",
-     "A. Güler",
-     "Vinícius Júnior",
+     "A. Guler",
+     "A. Guler",
+     "Vinicius Junior",
      "J. Bellingham",
      "Aimar Oroz"
     ],
     "motm": "Kylian Mbappé"
    },
    "result": "5-0",
-   "real_motm": "A. Güler",
+   "real_motm": "A. Guler",
    "points": null
   },
   {
