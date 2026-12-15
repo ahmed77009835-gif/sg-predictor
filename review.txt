@@ -1,4 +1,4 @@
-# prediction review - 2026-12-15 05:35 (last 45 days, 117 of your predictions)
+# prediction review - 2026-12-15 06:35 (last 45 days, 117 of your predictions)
 
 outcome correct: 59/117 = 50%   exact: 8/117 = 7%   man of match: 13/117 = 11%
 draws: predicted 4/117 (3%), real 30/117 (26%)
@@ -11,11 +11,11 @@ outcome by competition: La Liga 19/27, Premier League 10/29, Serie A 13/26, UEFA
 teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/9, Chelsea 2/7, Arsenal 3/10, Manchester City 3/10, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3
 
 # who wins man of the match (all finished games)
-position: Midfielder 53%, Attacker 28%, Defender 14%, Goalkeeper 5%
+position: Midfielder 54%, Attacker 27%, Defender 14%, Goalkeeper 5%
 team: winner 73%, draw 25%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
-2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceicao / N. Woltemade
+2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceição / T. Koopmeiners
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
 2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
 2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / J. Mateta
