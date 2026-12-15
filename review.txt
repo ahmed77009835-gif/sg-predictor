@@ -1,4 +1,4 @@
-# prediction review - 2026-12-15 17:43 (last 45 days, 117 of your predictions)
+# prediction review - 2026-12-15 18:44 (last 45 days, 117 of your predictions)
 
 outcome correct: 59/117 = 50%   exact: 8/117 = 7%   man of match: 13/117 = 11%
 draws: predicted 4/117 (3%), real 30/117 (26%)
@@ -15,7 +15,7 @@ position: Midfielder 54%, Attacker 27%, Defender 14%, Goalkeeper 5%
 team: winner 73%, draw 25%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
-2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceicao / T. Koopmeiners
+2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceição / T. Koopmeiners
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
 2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
 2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / J. Mateta
