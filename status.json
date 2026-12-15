@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-15T15:14:30.036243+00:00",
+ "updated": "2026-12-15T15:29:34.468535+00:00",
  "matches": [
-  {
-   "id": "538",
-   "home": "Deportivo La Coruna",
-   "away": "Athletic Club",
-   "home_ar": null,
-   "away_ar": "أتلتيك بلباو",
-   "comp": "الدوري الإسباني",
-   "kickoff": "2026-12-13T15:15:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-13T14:38:01.996962+00:00",
-   "pick": null,
-   "site": {
-    "score": "2-3",
-    "scorers": [
-     "P. Aubameyang",
-     "B. Nsongo",
-     "I. Williams",
-     "Oihan Sancet",
-     "Nico Williams"
-    ],
-    "assists": [
-     "Mario Soriano",
-     "G. Quagliata",
-     "Nico Williams",
-     "Álex Berenguer",
-     "Jesús Areso"
-    ],
-    "motm": "Oihan Sancet"
-   },
-   "result": "1-1",
-   "real_motm": "B. Nsongo",
-   "points": null
-  },
   {
    "id": "146",
    "home": "Crystal Palace",
