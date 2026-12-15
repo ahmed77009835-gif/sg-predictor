@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-15T12:58:04.046402+00:00",
+ "updated": "2026-12-15T13:13:08.407508+00:00",
  "matches": [
-  {
-   "id": "531",
-   "home": "Atletico Madrid",
-   "away": "Valencia",
-   "home_ar": "أتلتيكو مدريد",
-   "away_ar": null,
-   "comp": "الدوري الإسباني",
-   "kickoff": "2026-12-13T13:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-13T12:22:29.516009+00:00",
-   "pick": null,
-   "site": {
-    "score": "3-1",
-    "scorers": [
-     "Jonathan David",
-     "Jonathan David",
-     "Lee Kang-In",
-     "U. Sadiq"
-    ],
-    "assists": [
-     "Alejandro Grimaldo",
-     "Koke",
-     "Giuliano Simeone Baldini",
-     "Luis Rioja"
-    ],
-    "motm": "Jonathan David"
-   },
-   "result": "2-2",
-   "real_motm": "Alejandro Grimaldo",
-   "points": null
-  },
   {
    "id": "143",
    "home": "Arsenal",
