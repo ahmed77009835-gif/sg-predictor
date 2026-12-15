@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-15T13:58:35.747241+00:00",
+ "updated": "2026-12-15T14:13:39.916013+00:00",
  "matches": [
-  {
-   "id": "143",
-   "home": "Arsenal",
-   "away": "Bournemouth",
-   "home_ar": "أرسنال",
-   "away_ar": null,
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-13T13:22:30.596760+00:00",
-   "pick": null,
-   "site": {
-    "score": "2-1",
-    "scorers": [
-     "K. Havertz",
-     "C. Tzolis",
-     "Evanilson"
-    ],
-    "assists": [
-     "D. Rice",
-     "M. Ødegaard",
-     "M. Tavernier"
-    ],
-    "motm": "K. Havertz"
-   },
-   "result": "4-1",
-   "real_motm": "M. Ødegaard",
-   "points": null
-  },
-  {
-   "id": "907",
-   "home": "Inter",
-   "away": "Torino",
-   "home_ar": "إنتر ميلان",
-   "away_ar": null,
-   "comp": "الدوري الإيطالي",
-   "kickoff": "2026-12-13T14:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-13T13:22:30.596785+00:00",
-   "pick": null,
-   "site": {
-    "score": "3-1",
-    "scorers": [
-     "Lautaro Martínez",
-     "Lautaro Martínez",
-     "F. Esposito",
-     "C. Adams"
-    ],
-    "assists": [
-     "F. Dimarco",
-     "F. Dimarco",
-     "N. Barella",
-     "D. Zapata"
-    ],
-    "motm": "Lautaro Martínez"
-   },
-   "result": "3-3",
-   "real_motm": "Lautaro Martínez",
-   "points": null
-  },
   {
    "id": "538",
    "home": "Deportivo La Coruna",
