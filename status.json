@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:24:53.448341+00:00",
+ "updated": "2026-12-15T08:39:58.870395+00:00",
  "matches": [
   {
    "id": "901",
@@ -267,23 +267,7 @@
    "kickoff": "2026-12-14T19:45:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-14T19:09:17.476937+00:00",
-   "pick": {
-    "score": "3-1",
-    "scorers": [
-     "N. Woltemade",
-     "Francisco Conceição",
-     "Kerim-Sam Alajbegović",
-     "Gustavo Varela"
-    ],
-    "assists": [
-     "Francisco Conceição",
-     "A. Cambiaso",
-     "T. Koopmeiners",
-     "Ricardo Mangas"
-    ],
-    "motm": "Francisco Conceição",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "3-1",
     "scorers": [
