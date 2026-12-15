@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-15T19:47:41.903583+00:00",
+ "updated": "2026-12-15T20:02:46.497489+00:00",
  "matches": [
-  {
-   "id": "536",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "home_ar": "ريال مدريد",
-   "away_ar": null,
-   "comp": "الدوري الإسباني",
-   "kickoff": "2026-12-13T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-13T19:08:56.917027+00:00",
-   "pick": null,
-   "site": {
-    "score": "4-1",
-    "scorers": [
-     "Kylian Mbappé",
-     "Kylian Mbappé",
-     "Vinícius Júnior",
-     "J. Bellingham",
-     "A. Budimir"
-    ],
-    "assists": [
-     "A. Güler",
-     "A. Güler",
-     "Vinícius Júnior",
-     "J. Bellingham",
-     "Aimar Oroz"
-    ],
-    "motm": "Kylian Mbappé"
-   },
-   "result": "5-0",
-   "real_motm": "A. Güler",
-   "points": null
-  },
   {
    "id": "905",
    "home": "Juventus",
