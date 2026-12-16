@@ -1,4 +1,4 @@
-# prediction review - 2026-12-16 19:00 (last 45 days, 114 of your predictions)
+# prediction review - 2026-12-16 20:01 (last 45 days, 114 of your predictions)
 
 outcome correct: 58/114 = 51%   exact: 8/114 = 7%   man of match: 13/114 = 11%
 draws: predicted 4/114 (4%), real 30/114 (26%)
