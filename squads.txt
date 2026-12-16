@@ -1,4 +1,4 @@
-# updated 2026-12-16 20:17 (local time)
+# updated 2026-12-16 21:17 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
@@ -23,3 +23,15 @@ Hull City
   Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, E. Stroud, H. Morita, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, T. Iroegbunam, Óscar Steven Zambrano Preciado
   Defender: B. Norton-Cuffy, J. Egan, L. Coyle, L. Herrington, M. Targett, N. Mendy, P. McNair, R. Giles, S. Ajayi
   OUT: C. Hughes (Groin Injury)
+
+### AC Milan v Como  [Serie A]  Sat 19/12 21:00
+AC Milan
+  Attacker: Diego Moreira, F. Camarda, L. Menon, S. Chukwueze
+  Midfielder: A. Cissè, A. Jashari, A. Rabiot, A. Saelemaekers, C. Comotto, C. Pulišić, D. Bartesaghi, F. Pandolfi, Gonçalo Ramos, L. Modrić, L. Ossola, O. Hutchinson, R. Loftus-Cheek, S. Vos, Y. Musah
+  Defender: E. Cisse, F. Terracciano, F. Tomori, K. De Winter, M. Gabbia, Mario Gila, N. Perera, P. Estupiñán, S. Bocoum, S. Pavlović, V. Vladimirov
+  OUT: -
+Como
+  Attacker: Assane Diao, Jesús Rodríguez, K. Fustini, M. Kean, T. Douvikas, Z. Kennedy, Álvaro Morata
+  Midfielder: A. Lahdo, C. A. Mazzara, J. Addai, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
+  Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Álex Valle
+  OUT: -
