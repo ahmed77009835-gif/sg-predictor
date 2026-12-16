@@ -1,4 +1,4 @@
-# updated 2026-12-16 21:17 (local time)
+# updated 2026-12-16 22:18 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
@@ -34,4 +34,28 @@ Como
   Attacker: Assane Diao, Jesús Rodríguez, K. Fustini, M. Kean, T. Douvikas, Z. Kennedy, Álvaro Morata
   Midfielder: A. Lahdo, C. A. Mazzara, J. Addai, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
   Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Álex Valle
+  OUT: -
+
+### Liverpool v Tottenham  [Premier League]  Sat 19/12 21:30
+Liverpool
+  Attacker: A. Isak, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, Víctor Muñoz
+  Midfielder: A. Mac Allister, B. Barcola, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Gravenberch, R. Ngumoha, T. Nyoni, W. Endo
+  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
+  OUT: -
+Tottenham
+  Attacker: D. Solanke, M. Mudryk, M. Tel, Omar Marmoush, Richarlison, Sávio
+  Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, L. Williams-Barnett, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
+  Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro, T. Adarabioyo
+  OUT: -
+
+### Osasuna v Villarreal  [La Liga]  Sat 19/12 21:30
+Osasuna
+  Attacker: A. Budimir, Asier Bonel, Jonathan Dubasin, Kike Barja, Moi Gómez, R. Del Castillo, Raúl García
+  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Lucas Torró, Mauro Echegoyen, Moncayola, Raul Moro, Rubén García
+  Defender: Abel Bretones, Catena, Diego Rico, F. Boyomo, Jorge Herrando, R. Yeboah, U. Santos, V. Rosier, Íñigo Arguibide
+  OUT: -
+Villarreal
+  Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, M. Martinez, N. El Jmili, S. Barrera, T. Oluwaseyi
+  Midfielder: A. Diatta, Alberto Moleiro, C. Macia, C. Tidiane Thiam, N. Pépé, N. Saliba, P. Gueye, Santi Comesaña, T. Buchanan
+  Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, Renato Veiga, S. Mouriño, Sergi Cardona
   OUT: -
