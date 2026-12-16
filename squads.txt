@@ -1,13 +1,13 @@
-# updated 2026-12-16 05:06 (local time)
+# updated 2026-12-16 06:06 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
-  Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, M. Berisha, N. Štulić, Paco Esteban, S. Pierotti, W. Geubbels
-  Midfielder: I. Ilić, L. Coulibaly, M. Kaba, N. Kovač , O. Gandelman, O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
+  Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, N. Štulić, Paco Esteban, W. Geubbels
+  Midfielder: L. Coulibaly, M. Kaba, N. Kovač , O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
   Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, Kialonda Gaspar, M. Ubani, Tiago Gabriel
-  OUT: -
+  OUT: I. Ilić (Thigh Injury), O. Gandelman (Back Injury), M. Berisha (Thigh Injury), S. Pierotti (Ankle Injury)
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
-  Midfielder: A. Diouf, A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, H. Çalhanoğlu, Leonardo Bovo, M. Marello, N. Barella, P. Sučić, P. Zieliński
-  Defender: A. Bastoni, B. Pavard, Carlos Augusto, D. Spence, F. Stante, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji, Y. Bisseck
-  OUT: -
+  Midfielder: A. Diouf, A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
+  Defender: B. Pavard, D. Spence, F. Stante, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji
+  OUT: A. Bastoni (Muscle Injury), Carlos Augusto (Calf Injury), Y. Bisseck (Disciplinary Reasons), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury)
