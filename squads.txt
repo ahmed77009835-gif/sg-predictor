@@ -1,4 +1,4 @@
-# updated 2026-12-16 23:19 (local time)
+# updated 2026-12-17 00:20 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
@@ -26,10 +26,10 @@ Hull City
 
 ### AC Milan v Como  [Serie A]  Sat 19/12 21:00
 AC Milan
-  Attacker: Diego Moreira, F. Camarda, L. Menon, S. Chukwueze
-  Midfielder: A. Cissè, A. Jashari, A. Rabiot, A. Saelemaekers, C. Comotto, C. Pulišić, D. Bartesaghi, F. Pandolfi, Gonçalo Ramos, L. Modrić, L. Ossola, O. Hutchinson, R. Loftus-Cheek, S. Vos, Y. Musah
-  Defender: E. Cisse, F. Terracciano, F. Tomori, K. De Winter, M. Gabbia, Mario Gila, N. Perera, P. Estupiñán, S. Bocoum, S. Pavlović, V. Vladimirov
-  OUT: -
+  Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson
+  Midfielder: A. Cissè, A. Jashari, C. Comotto, Diego Moreira, F. Pandolfi, F. Tomori, L. Modrić, L. Ossola, S. Vos, Y. Musah
+  Defender: D. Bartesaghi, E. Cisse, F. Terracciano, K. De Winter, Mario Gila, N. Perera, S. Bocoum, S. Pavlović, V. Vladimirov
+  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupiñán (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), R. Loftus-Cheek (Thigh Injury), S. Chukwueze (Hip Injury)
 Como
   Attacker: Assane Diao, Jesús Rodríguez, K. Fustini, M. Kean, T. Douvikas, Z. Kennedy, Álvaro Morata
   Midfielder: A. Lahdo, C. A. Mazzara, J. Addai, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
@@ -50,12 +50,36 @@ Tottenham
 
 ### Osasuna v Villarreal  [La Liga]  Sat 19/12 21:30
 Osasuna
-  Attacker: A. Budimir, Asier Bonel, Jonathan Dubasin, Kike Barja, Moi Gómez, R. Del Castillo, Raúl García
-  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Lucas Torró, Mauro Echegoyen, Moncayola, Raul Moro, Rubén García
+  Attacker: A. Budimir, Asier Bonel, Jonathan Dubasin, Kike Barja, Moi Gómez, R. Del Castillo, Raul Moro, Raúl García
+  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Lucas Torró, Mauro Echegoyen, Moncayola, Rubén García
   Defender: Abel Bretones, Catena, Diego Rico, F. Boyomo, Jorge Herrando, R. Yeboah, U. Santos, V. Rosier, Íñigo Arguibide
   OUT: -
 Villarreal
   Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, M. Martinez, N. El Jmili, S. Barrera, T. Oluwaseyi
   Midfielder: A. Diatta, Alberto Moleiro, C. Macia, C. Tidiane Thiam, N. Pépé, N. Saliba, P. Gueye, Santi Comesaña, T. Buchanan
   Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, Renato Veiga, S. Mouriño, Sergi Cardona
+  OUT: -
+
+### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45
+AS Roma
+  Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, M. Soulé, P. Dybala, Rodrigo Mora, S. Castro
+  Midfielder: B. Cristante, D. Rensch, E. Lulli, G. Giammattei, L. Pellegrini, M. Bah, M. Koné, M. de Roon, N. Molina, N. Pisilli, Wesley
+  Defender: D. Ghilardi, E. Ndicka, G. Mancini, Hermoso, K. Koulierakis, L. Balerdi, M. Seck
+  OUT: -
+Juventus
+  Attacker: A. Durmiši, A. Merola, A. Milik, D. Elimoghale, D. Okolo, E. Zhegrova, J. Boga, J. Ekhator, J. Oboavwoduo, K. Yıldız, N. González, N. Woltemade, R. Kolo Muani
+  Midfielder: A. Cambiaso, A. Owusu, Douglas Luiz, F. Pagnucco, Francisco Conceição, G. Makiobo, K. Thuram, Kerim-Sam Alajbegović, M. Locatelli, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie, Z. Çelik
+  Defender: Bremer, C. Corradi, D. Rugani, F. Gatti, J. Cabal, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu
+  OUT: -
+
+### Barcelona v Real Sociedad  [La Liga]  Sun 20/12 00:00
+Barcelona
+  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Lamine Yamal, R. Bardghji, Raphinha, Òscar Gistau
+  Midfielder: B. Farinas, Dani Olmo, E. Tunkara, F. de Jong, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
+  Defender: A. Campos, A. Christensen, Alejandro Balde, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
+  OUT: -
+Real Sociedad
+  Attacker: Alex Garcia, Barrenetxea, Dani Díaz, Gonçalo Guedes, Gorka Carrera, Lander Astiazarán, O. Óskarsson, Sergio Gómez
+  Midfielder: A. Lebarbier, A. Zakharyan, Beñat Turrientes, Carlos Soler, Ibai Aguirre, J. Ochieng, Jon Gorrotxategi, L. Sučić, Mikel Oyarzabal, Pablo Marín, T. Kubo, Y. Herrera
+  Defender: Aihen Muñoz, Héctor Fort, J. Aramburu, Jon Martín, Jon Pacheco, K. Kita, Luken Beitia, M. Sarr, Rupérez, Zubeldia
   OUT: -
