@@ -1,4 +1,4 @@
-# updated 2026-12-16 18:15 (local time)
+# updated 2026-12-16 19:16 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
@@ -11,3 +11,15 @@ Inter
   Midfielder: A. Diouf, A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
   Defender: B. Pavard, D. Spence, F. Stante, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji
   OUT: A. Bastoni (Muscle Injury), Carlos Augusto (Calf Injury), Y. Bisseck (Disciplinary Reasons), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury)
+
+### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
+Manchester City
+  Attacker: A. Semenyo, Allan, E. Haaland
+  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, M. Kovačić, P. Foden, R. Cherki, R. McAidoo
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  OUT: -
+Hull City
+  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi, M. Cho, O. McBurnie, R. Vaz, S. Thomas
+  Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, E. Stroud, H. Morita, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, T. Iroegbunam, Óscar Steven Zambrano Preciado
+  Defender: B. Norton-Cuffy, J. Egan, L. Coyle, L. Herrington, M. Targett, N. Mendy, P. McNair, R. Giles, S. Ajayi
+  OUT: C. Hughes (Groin Injury)
