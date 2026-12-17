@@ -1,4 +1,4 @@
-# updated 2026-12-17 23:39 (local time)
+# updated 2026-12-18 00:39 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
@@ -106,4 +106,28 @@ Manchester United
   Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
   Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
+  OUT: -
+
+### Atalanta v Napoli  [Serie A]  Sun 20/12 23:45
+Atalanta
+  Attacker: G. Raspadori, G. Scamacca, J. Rowe, K. Sulemana, N. Krstović
+  Midfielder: C. De Ketelaere, D. K. Pounga, E. Elmas, F. Kessié, F. Steffanoni, G. Gaetano, L. Samardžić, Mario Pasalic, N. Zalewski, S. Levak, Éderson
+  Defender: D. Zappacosta, G. Scalvini, I. Isoa, J. Idele, Jacopo Mirra, L. Bernasconi, M. Plaia, O. Kossounou, R. Bellanova, R. ObriÄ, S. Kolašinac, T. Kristensen
+  OUT: -
+Napoli
+  Attacker: Alisson Santos, David Neres, F. Barido, Giovane, K. De Bruyne, L. Lucca, M. Pereyra, M. Politano, R. Højlund
+  Midfielder: A. Chiummariello, A. Vergara, A. Zambo Anguissa, B. Gilmour, G. Di Lorenzo, N. Lang, S. Lobotka, S. McTominay
+  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, L. Spinazzola, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín, S. Beukema
+  OUT: -
+
+### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
+Deportivo La Coruna
+  Attacker: Adama Traoré, Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Martín Ochoa, P. Aubameyang, Peke, Z. Eddahchouri
+  Midfielder: David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Mario Soriano, Noé, Riki Rodríguez, Rubén, Yayo
+  Defender: Adrià Alti, Angeliño, Arnau Comas, B. Ede, Dani Barcia, F. Fons, G. Quagliata, J. Giménez, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
+  OUT: -
+Real Madrid
+  Attacker: A. Ciria, Carlos Espí, Daniel Yañez, Endrick, Kylian Mbappé, Y. Diomande
+  Midfielder: A. Güler, A. Tchouaméni, Bernardo Silva, Brahim Díaz, E. Camavinga, J. Bellingham, J. Cestero Sancho, Sergio Martínez, Thiago Pitarch, Vinícius Júnior
+  Defender: A. Rüdiger, D. Dumfries, D. Huijsen, F. Mendy, F. Valverde, I. Konaté, J. Martinez, Jesús Fortea, L. Fati, Marc Cucurella, Mario Rivas, Raúl Asencio, T. Alexander-Arnold, Álvaro Fernández, Éder Militão
   OUT: -
