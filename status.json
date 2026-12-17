@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:45:04.083531+00:00",
+ "updated": "2026-12-17T09:00:15.218774+00:00",
  "matches": [
   {
    "id": "920",
@@ -17,7 +17,7 @@
      "N. Štulić",
      "Lautaro Martínez",
      "Lautaro Martínez",
-     "F. Esposito"
+     "M. Thuram"
     ],
     "assists": [
      "A. Gallo",
@@ -46,9 +46,25 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-1",
+    "scorers": [
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo",
+     "S. Thomas"
+    ],
+    "assists": [
+     "J. Doku",
+     "E. Fernández",
+     "J. Doku",
+     "R. Slater"
+    ],
+    "motm": "E. Haaland",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -67,9 +83,23 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T17:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "Gonçalo Ramos",
+     "C. Pulišić",
+     "T. Douvikas"
+    ],
+    "assists": [
+     "C. Pulišić",
+     "L. Modrić",
+     "N. Paz"
+    ],
+    "motm": "C. Pulišić",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -88,9 +118,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "A. Isak",
+     "C. Gakpo",
+     "D. Solanke"
+    ],
+    "assists": [
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "J. Maddison"
+    ],
+    "motm": "F. Wirtz",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -109,9 +153,23 @@
    "away_ar": "فياريال",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "A. Budimir",
+     "G. Mikautadze",
+     "Ayoze Pérez"
+    ],
+    "assists": [
+     "Rubén García",
+     "Alberto Moleiro",
+     "N. Pépé"
+    ],
+    "motm": "G. Mikautadze",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -130,9 +188,23 @@
    "away_ar": "يوفنتوس",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T19:45:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "D. Malen",
+     "P. Dybala",
+     "N. Woltemade"
+    ],
+    "assists": [
+     "M. Soulé",
+     "P. Dybala",
+     "K. Yıldız"
+    ],
+    "motm": "D. Malen",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -151,9 +223,27 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-19T20:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "4-1",
+    "scorers": [
+     "Raphinha",
+     "Raphinha",
+     "Lamine Yamal",
+     "Fermín",
+     "Mikel Oyarzabal"
+    ],
+    "assists": [
+     "Lamine Yamal",
+     "Pedri",
+     "Raphinha",
+     "Lamine Yamal",
+     "T. Kubo"
+    ],
+    "motm": "Raphinha",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
