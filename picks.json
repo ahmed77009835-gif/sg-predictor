@@ -1,10 +1,9 @@
 [
-  {
-    "match": "Lecce v Inter",
-    "score": "1-3",
-    "scorers": ["N. Štulić", "Lautaro Martínez", "Lautaro Martínez", "F. Esposito"],
-    "assists": ["A. Gallo", "F. Dimarco", "N. Barella", "F. Dimarco"],
-    "motm": "Lautaro Martínez",
-    "xi": false
-  }
+  {"match": "Lecce v Inter", "score": "1-3", "scorers": ["N. Štulić", "Lautaro Martínez", "Lautaro Martínez", "M. Thuram"], "assists": ["A. Gallo", "F. Dimarco", "N. Barella", "F. Dimarco"], "motm": "Lautaro Martínez", "xi": false},
+  {"match": "Manchester City v Hull City", "score": "3-1", "scorers": ["E. Haaland", "E. Haaland", "A. Semenyo", "S. Thomas"], "assists": ["J. Doku", "E. Fernández", "J. Doku", "R. Slater"], "motm": "E. Haaland", "xi": false},
+  {"match": "AC Milan v Como", "score": "2-1", "scorers": ["Gonçalo Ramos", "C. Pulišić", "T. Douvikas"], "assists": ["C. Pulišić", "L. Modrić", "N. Paz"], "motm": "C. Pulišić", "xi": false},
+  {"match": "Liverpool v Tottenham", "score": "2-1", "scorers": ["A. Isak", "C. Gakpo", "D. Solanke"], "assists": ["F. Wirtz", "D. Szoboszlai", "J. Maddison"], "motm": "F. Wirtz", "xi": false},
+  {"match": "Osasuna v Villarreal", "score": "1-2", "scorers": ["A. Budimir", "G. Mikautadze", "Ayoze Pérez"], "assists": ["Rubén García", "Alberto Moleiro", "N. Pépé"], "motm": "G. Mikautadze", "xi": false},
+  {"match": "AS Roma v Juventus", "score": "2-1", "scorers": ["D. Malen", "P. Dybala", "N. Woltemade"], "assists": ["M. Soulé", "P. Dybala", "K. Yıldız"], "motm": "D. Malen", "xi": false},
+  {"match": "Barcelona v Real Sociedad", "score": "4-1", "scorers": ["Raphinha", "Raphinha", "Lamine Yamal", "Fermín", "Mikel Oyarzabal"], "assists": ["Lamine Yamal", "Pedri", "Raphinha", "Lamine Yamal", "T. Kubo"], "motm": "Raphinha", "xi": false}
 ]
