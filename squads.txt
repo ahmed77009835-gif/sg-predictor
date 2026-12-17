@@ -1,16 +1,16 @@
-# updated 2026-12-17 07:25 (local time)
+# updated 2026-12-17 08:26 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
   Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, N. Štulić, Paco Esteban, W. Geubbels
   Midfielder: L. Coulibaly, M. Kaba, N. Kovač , O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
   Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, Kialonda Gaspar, M. Ubani, Tiago Gabriel
-  OUT: I. Ilic (Thigh Injury), O. Gandelman (Back Injury), M. Berisha (Thigh Injury), S. Pierotti (Ankle Injury)
+  OUT: I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
   Midfielder: A. Diouf, A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
   Defender: B. Pavard, D. Spence, F. Stante, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji
-  OUT: A. Bastoni (Muscle Injury), C. Augusto (Calf Injury), Y. Bisseck (Disciplinary Reasons), H. Calhanoglu (Muscle Injury), P. Zielinski (Foot Injury)
+  OUT: A. Bastoni (Muscle Injury), Carlos Augusto (Calf Injury), Y. Bisseck (Disciplinary Reasons), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury)
 
 ### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
 Manchester City
@@ -29,7 +29,7 @@ AC Milan
   Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson
   Midfielder: A. Cissè, A. Jashari, C. Comotto, Diego Moreira, F. Pandolfi, F. Tomori, L. Modrić, L. Ossola, S. Vos, Y. Musah
   Defender: D. Bartesaghi, E. Cisse, F. Terracciano, K. De Winter, Mario Gila, N. Perera, S. Bocoum, S. Pavlović, V. Vladimirov
-  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupinan (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), R. Loftus-Cheek (Thigh Injury), S. Chukwueze (Hip Injury)
+  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupiñán (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), R. Loftus-Cheek (Thigh Injury), S. Chukwueze (Hip Injury)
 Como
   Attacker: Assane Diao, Jesús Rodríguez, K. Fustini, M. Kean, T. Douvikas, Z. Kennedy, Álvaro Morata
   Midfielder: A. Lahdo, C. A. Mazzara, J. Addai, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
