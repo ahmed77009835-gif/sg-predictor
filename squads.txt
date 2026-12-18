@@ -1,11 +1,11 @@
-# updated 2026-12-18 06:46 (local time)
+# updated 2026-12-18 07:46 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
   Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, N. Štulić, Paco Esteban, W. Geubbels
   Midfielder: L. Coulibaly, M. Kaba, N. Kovač , O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
-  Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, Kialonda Gaspar, M. Ubani, Tiago Gabriel
-  OUT: I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
+  Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, M. Ubani, Tiago Gabriel
+  OUT: Kialonda Gaspar (Muscle Injury), I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
   Midfielder: A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
@@ -14,8 +14,8 @@ Inter
 
 ### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
 Manchester City
-  Attacker: A. Semenyo, Allan, E. Haaland
-  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, P. Foden, R. Cherki, R. McAidoo
+  Attacker: E. Haaland, I. Ndiaye, J. Doku, P. Foden, R. McAidoo
+  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, R. Cherki
   Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovačić (Inactive)
 Hull City
@@ -32,14 +32,14 @@ AC Milan
   OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupiñán (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), R. Loftus-Cheek (Thigh Injury), S. Chukwueze (Hip Injury)
 Como
   Attacker: Assane Diao, K. Fustini, T. Douvikas, Z. Kennedy, Álvaro Morata
-  Midfielder: A. Lahdo, C. A. Mazzara, L. da Cunha, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
+  Midfielder: A. Lahdo, C. A. Mazzara, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
   Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Álex Valle
-  OUT: J. Addai (Muscle Injury), Luis Milla (Thigh Injury), Jesús Rodríguez (Muscle Injury), M. Kean (Leg Injury)
+  OUT: J. Addai (Muscle Injury), Jesús Rodríguez (Muscle Injury), M. Kean (Leg Injury)
 
 ### Liverpool v Tottenham  [Premier League]  Sat 19/12 21:30
 Liverpool
-  Attacker: A. Isak, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, Víctor Muñoz
-  Midfielder: A. Mac Allister, B. Barcola, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Ngumoha, T. Nyoni
+  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
+  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
   Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
   OUT: V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Injury), A. Nallo (Leg Injury)
 Tottenham
@@ -110,24 +110,24 @@ Manchester United
 
 ### Atalanta v Napoli  [Serie A]  Sun 20/12 23:45
 Atalanta
-  Attacker: G. Raspadori, G. Scamacca, J. Rowe, K. Sulemana, N. Krstović
+  Attacker: G. Scamacca, J. Rowe, K. Sulemana, N. Krstović
   Midfielder: C. De Ketelaere, D. K. Pounga, E. Elmas, F. Kessié, F. Steffanoni, G. Gaetano, L. Samardžić, Mario Pasalic, N. Zalewski, S. Levak, Éderson
   Defender: D. Zappacosta, G. Scalvini, I. Isoa, J. Idele, Jacopo Mirra, L. Bernasconi, M. Plaia, O. Kossounou, R. Bellanova, R. ObriÄ, S. Kolašinac, T. Kristensen
-  OUT: -
+  OUT: M. Carnesecchi (Knee Injury), G. Raspadori (Muscle Injury)
 Napoli
-  Attacker: Alisson Santos, David Neres, F. Barido, Giovane, K. De Bruyne, L. Lucca, M. Pereyra, M. Politano, R. Højlund
-  Midfielder: A. Chiummariello, A. Vergara, A. Zambo Anguissa, B. Gilmour, G. Di Lorenzo, N. Lang, S. Lobotka, S. McTominay
-  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, L. Spinazzola, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín, S. Beukema
-  OUT: -
+  Attacker: Alisson Santos, F. Barido, L. Lucca, M. Pereyra, M. Politano, R. Højlund
+  Midfielder: A. Chiummariello, B. Gilmour, G. Di Lorenzo, N. Lang, S. Lobotka, S. McTominay
+  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, L. Spinazzola, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín
+  OUT: A. Meret (Back Injury), S. Beukema (Muscle Injury), A. Vergara (Injury), A. Zambo Anguissa (Injury), David Neres (Muscle Injury), Giovane (Muscle Injury), K. De Bruyne (Ankle Injury)
 
 ### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
 Deportivo La Coruna
-  Attacker: Adama Traoré, Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Martín Ochoa, P. Aubameyang, Peke, Z. Eddahchouri
-  Midfielder: David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Mario Soriano, Noé, Riki Rodríguez, Rubén, Yayo
-  Defender: Adrià Alti, Angeliño, Arnau Comas, B. Ede, Dani Barcia, F. Fons, G. Quagliata, J. Giménez, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
-  OUT: -
+  Attacker: Adama Traoré, Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Martín Ochoa, P. Aubameyang
+  Midfielder: David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Mario Soriano, Riki Rodríguez, Rubén, Yayo
+  Defender: Adrià Alti, Angeliño, Arnau Comas, Dani Barcia, F. Fons, G. Quagliata, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
+  OUT: B. Ede (Hamstring Injury), J. Giménez (Yellow Cards), Noé (Thigh Injury), Peke (Knock), Z. Eddahchouri (Hamstring Injury)
 Real Madrid
   Attacker: A. Ciria, Carlos Espí, Daniel Yañez, Endrick, Kylian Mbappé, Y. Diomande
   Midfielder: A. Güler, A. Tchouaméni, Bernardo Silva, Brahim Díaz, E. Camavinga, J. Bellingham, J. Cestero Sancho, Sergio Martínez, Thiago Pitarch, Vinícius Júnior
-  Defender: A. Rüdiger, D. Dumfries, D. Huijsen, F. Mendy, F. Valverde, I. Konaté, J. Martinez, Jesús Fortea, L. Fati, Marc Cucurella, Mario Rivas, Raúl Asencio, T. Alexander-Arnold, Álvaro Fernández, Éder Militão
-  OUT: -
+  Defender: A. Rüdiger, D. Dumfries, F. Mendy, F. Valverde, I. Konaté, J. Martinez, Jesús Fortea, L. Fati, Marc Cucurella, Mario Rivas, T. Alexander-Arnold, Álvaro Fernández, Éder Militão
+  OUT: D. Huijsen (Knee Injury), Raúl Asencio (Broken Leg)
