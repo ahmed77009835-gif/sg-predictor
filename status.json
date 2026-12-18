@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:46:29.690931+00:00",
+ "updated": "2026-12-18T21:01:32.918212+00:00",
  "matches": [
   {
    "id": "920",
@@ -31,7 +31,7 @@
    "site": {
     "score": "1-3",
     "scorers": [
-     "W. Geubbels",
+     "Willem Geubbels",
      "Lautaro Martínez",
      "Lautaro Martínez",
      "Pio Esposito"
@@ -47,8 +47,13 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 2,
+    "total": 3,
     "scorers": [
+     {
+      "player_id": "1662",
+      "goals": 1,
+      "points": 1
+     },
      {
       "player_id": "1367",
       "goals": 1,
