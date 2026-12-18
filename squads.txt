@@ -1,11 +1,11 @@
-# updated 2026-12-18 12:51 (local time)
+# updated 2026-12-18 13:52 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45
 Lecce
   Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, N. Štulić, Paco Esteban, W. Geubbels
   Midfielder: L. Coulibaly, M. Kaba, N. Kovač , O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
-  Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, M. Ubani, Tiago Gabriel
-  OUT: Kialonda Gaspar (Muscle Injury), I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
+  Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, Kialonda Gaspar, M. Ubani, Tiago Gabriel
+  OUT: I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
   Midfielder: A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
@@ -32,8 +32,8 @@ AC Milan
   OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupiñán (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), R. Loftus-Cheek (Thigh Injury), S. Chukwueze (Hip Injury)
 Como
   Attacker: Assane Diao, K. Fustini, T. Douvikas, Z. Kennedy, Álvaro Morata
-  Midfielder: A. Lahdo, C. A. Mazzara, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci, Yan Couto
-  Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Álex Valle
+  Midfielder: A. Lahdo, C. A. Mazzara, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci
+  Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Yan Couto, Álex Valle
   OUT: J. Addai (Muscle Injury), Jesús Rodríguez (Muscle Injury), M. Kean (Leg Injury)
 
 ### Liverpool v Tottenham  [Premier League]  Sat 19/12 21:30
@@ -50,13 +50,13 @@ Tottenham
 
 ### Osasuna v Villarreal  [La Liga]  Sat 19/12 21:30
 Osasuna
-  Attacker: A. Budimir, Asier Bonel, Jonathan Dubasin, Kike Barja, R. Del Castillo, Raul Moro, Raúl García
-  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Lucas Torró, Mauro Echegoyen, Moncayola, Rubén García
+  Attacker: A. Budimir, Asier Bonel, R. Del Castillo, Raul Moro, Raúl García
+  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Jonathan Dubasin, Kike Barja, Lucas Torró, Mauro Echegoyen, Moncayola, Rubén García
   Defender: Catena, Diego Rico, F. Boyomo, Jorge Herrando, R. Yeboah, U. Santos, V. Rosier, Íñigo Arguibide
   OUT: Aitor Fernández (Calf Injury), Abel Bretones (Calf Injury), Moi Gómez (Muscle Injury)
 Villarreal
-  Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, M. Martinez, N. El Jmili, S. Barrera, T. Oluwaseyi
-  Midfielder: Alberto Moleiro, C. Macia, C. Tidiane Thiam, N. Pépé, P. Gueye, Santi Comesaña
+  Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, J. A. Gaitan Diaz, M. Martinez, N. Pépé, T. Oluwaseyi
+  Midfielder: Alberto Moleiro, C. Macia, C. Tidiane Thiam, Ilias Akhomach, N. El Jmili, P. Gueye, S. Barrera, Santi Comesaña
   Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, S. Mouriño, Sergi Cardona
   OUT: Renato Veiga (Knee Injury), A. Diatta (Muscle Injury), N. Saliba (Ankle Injury), T. Buchanan (Hamstring Injury)
 
@@ -64,8 +64,8 @@ Villarreal
 AS Roma
   Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, M. Soulé, P. Dybala, Rodrigo Mora, S. Castro
   Midfielder: B. Cristante, E. Lulli, G. Giammattei, M. Bah, M. Koné, M. de Roon, N. Pisilli
-  Defender: D. Ghilardi, E. Ndicka, Hermoso, K. Koulierakis, L. Balerdi, M. Seck
-  OUT: G. Mancini (Ankle Injury), D. Rensch (Muscle Injury), L. Pellegrini (Thigh Injury), N. Molina (Muscle Injury), Wesley (Groin Injury)
+  Defender: D. Ghilardi, E. Ndicka, K. Koulierakis, L. Balerdi, M. Seck
+  OUT: G. Mancini (Ankle Injury), Hermoso (Leg Injury), D. Rensch (Muscle Injury), L. Pellegrini (Thigh Injury), N. Molina (Muscle Injury), Wesley (Groin Injury)
 Juventus
   Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, J. Boga, J. Oboavwoduo, K. Yıldız, N. González, N. Woltemade, R. Kolo Muani
   Midfielder: A. Cambiaso, A. Owusu, Douglas Luiz, F. Pagnucco, Francisco Conceição, G. Makiobo, Kerim-Sam Alajbegović, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie, Z. Çelik
@@ -74,15 +74,15 @@ Juventus
 
 ### Barcelona v Real Sociedad  [La Liga]  Sun 20/12 00:00
 Barcelona
-  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Raphinha, Òscar Gistau
-  Midfielder: B. Farinas, Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Rodri
-  Defender: A. Campos, Alejandro Balde, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes
+  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, João Cancelo, K. Adeyemi, Raphinha, Òscar Gistau
+  Midfielder: Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Rodri
+  Defender: A. Campos, Alejandro Balde, B. Farinas, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, Pau Cubarsí Paredes
   OUT: A. Christensen (Muscle Injury), X. Espart (Ankle Injury), F. de Jong (Calf Injury), Pedri (Groin Injury), Lamine Yamal (Hamstring Injury), R. Bardghji (Knee Injury - ACL)
 Real Sociedad
-  Attacker: Alex Garcia, Dani Díaz, Gorka Carrera, Lander Astiazarán, O. Óskarsson, Sergio Gómez
-  Midfielder: A. Lebarbier, A. Zakharyan, Beñat Turrientes, Ibai Aguirre, J. Ochieng, Jon Gorrotxategi, L. Sučić, Mikel Oyarzabal, Pablo Marín, T. Kubo, Y. Herrera
-  Defender: Aihen Muñoz, Héctor Fort, J. Aramburu, Jon Martín, Jon Pacheco, K. Kita, Luken Beitia, M. Sarr, Rupérez, Zubeldia
-  OUT: Carlos Soler (Hamstring Injury), Barrenetxea (Hamstring Injury), Gonçalo Guedes (Ankle Injury)
+  Attacker: Alex Garcia, Dani Díaz, Gorka Carrera, J. Ochieng, Lander Astiazarán, Mikel Oyarzabal, O. Óskarsson
+  Midfielder: A. Lebarbier, A. Zakharyan, Beñat Turrientes, Ibai Aguirre, Jon Gorrotxategi, L. Sučić, Pablo Marín, T. Kubo, Y. Herrera
+  Defender: Aihen Muñoz, Héctor Fort, J. Aramburu, Jon Martín, Jon Pacheco, K. Kita, Luken Beitia, M. Sarr, Rupérez, Sergio Gómez, Zubeldia
+  OUT: Carlos Soler (Hamstring Injury), Gonçalo Guedes (Ankle Injury), Barrenetxea (Hamstring Injury)
 
 ### Celta Vigo v Atletico Madrid  [La Liga]  Sun 20/12 19:15
 Celta Vigo
@@ -91,9 +91,9 @@ Celta Vigo
   Defender: A. Faye, C. Starfelt, Javi Rodríguez, Joel López, K. Ribes, Marcos Alonso, Sergio Carreira, Yoel Lago
   OUT: S. Cáceres (Hamstring Injury), Álvaro Núñez (Surgery), Aleix Febas (Red Card), Borja Iglesias (Injury), Iago Aspas (Muscle Injury)
 Atletico Madrid
-  Attacker: Arnau Ortiz, Johnny Cardoso, Jonathan David, Marc Domenech, Sergio Esteban
-  Midfielder: Giuliano Simeone Baldini, J. Castillo, Koke, Lee Kang-In, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
-  Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
+  Attacker: Jonathan David, Marc Domenech, Sergio Esteban
+  Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, Lee Kang-In, Marcos Llorente, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
+  Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, R. Hueso, Robin Le Normand
   OUT: Morten Hjulmand (Thigh Injury), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury), Julián Álvarez (Foot Injury)
 
 ### Arsenal v Manchester United  [Premier League]  Sun 20/12 20:30
@@ -115,10 +115,10 @@ Atalanta
   Defender: D. Zappacosta, G. Scalvini, I. Isoa, J. Idele, Jacopo Mirra, L. Bernasconi, M. Plaia, O. Kossounou, R. Bellanova, R. ObriÄ, S. Kolašinac, T. Kristensen
   OUT: M. Carnesecchi (Knee Injury), G. Raspadori (Muscle Injury)
 Napoli
-  Attacker: Alisson Santos, F. Barido, L. Lucca, M. Pereyra, M. Politano, R. Højlund
-  Midfielder: A. Chiummariello, B. Gilmour, G. Di Lorenzo, N. Lang, S. Lobotka, S. McTominay
-  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, L. Spinazzola, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín
-  OUT: A. Meret (Back Injury), S. Beukema (Muscle Injury), A. Vergara (Injury), A. Zambo Anguissa (Injury), David Neres (Muscle Injury), Giovane (Muscle Injury), K. De Bruyne (Ankle Injury)
+  Attacker: F. Barido, L. Lucca, M. Pereyra, M. Politano, N. Lang, R. Højlund
+  Midfielder: A. Chiummariello, Alisson Santos, B. Gilmour, G. Di Lorenzo, L. Spinazzola, S. Lobotka, S. McTominay
+  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín
+  OUT: A. Meret (Back Injury), S. Beukema (Muscle Injury), A. Vergara (Injury), A. Zambo Anguissa (Injury), Giovane (Muscle Injury), David Neres (Muscle Injury), K. De Bruyne (Ankle Injury)
 
 ### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
 Deportivo La Coruna
