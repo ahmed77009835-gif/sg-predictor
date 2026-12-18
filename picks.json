@@ -5,5 +5,9 @@
   {"match": "Liverpool v Tottenham", "score": "2-1", "scorers": ["A. Isak", "C. Gakpo", "D. Solanke"], "assists": ["F. Wirtz", "D. Szoboszlai", "J. Maddison"], "motm": "F. Wirtz", "xi": false},
   {"match": "Osasuna v Villarreal", "score": "1-2", "scorers": ["A. Budimir", "G. Mikautadze", "Ayoze Pérez"], "assists": ["Rubén García", "Alberto Moleiro", "N. Pépé"], "motm": "G. Mikautadze", "xi": false},
   {"match": "AS Roma v Juventus", "score": "2-1", "scorers": ["D. Malen", "P. Dybala", "N. Woltemade"], "assists": ["M. Soulé", "P. Dybala", "K. Yıldız"], "motm": "D. Malen", "xi": false},
-  {"match": "Barcelona v Real Sociedad", "score": "4-1", "scorers": ["Raphinha", "Raphinha", "Lamine Yamal", "Fermín", "Mikel Oyarzabal"], "assists": ["Lamine Yamal", "Pedri", "Raphinha", "Lamine Yamal", "T. Kubo"], "motm": "Raphinha", "xi": false}
+  {"match": "Barcelona v Real Sociedad", "score": "3-1", "scorers": ["Raphinha", "Raphinha", "Fermín", "Mikel Oyarzabal"], "assists": ["Dani Olmo", "A. Gordon", "Raphinha", "T. Kubo"], "motm": "Raphinha", "xi": false},
+  {"match": "Celta Vigo v Atletico Madrid", "score": "1-2", "scorers": ["Ferran Jutglà", "Jonathan David", "Giuliano Simeone Baldini"], "assists": ["Hugo Álvarez", "Alejandro Grimaldo", "Pablo Barrios Rivas"], "motm": "Jonathan David", "xi": false},
+  {"match": "Arsenal v Manchester United", "score": "3-1", "scorers": ["K. Havertz", "N. Madueke", "D. Rice", "Bruno Fernandes"], "assists": ["M. Ødegaard", "D. Rice", "N. Madueke", "B. Mbeumo"], "motm": "K. Havertz", "xi": false},
+  {"match": "Atalanta v Napoli", "score": "1-2", "scorers": ["G. Scamacca", "R. Højlund", "S. McTominay"], "assists": ["C. De Ketelaere", "M. Politano", "N. Lang"], "motm": "S. McTominay", "xi": false},
+  {"match": "Deportivo La Coruna v Real Madrid", "score": "1-3", "scorers": ["P. Aubameyang", "Kylian Mbappé", "Kylian Mbappé", "Vinícius Júnior"], "assists": ["Mario Soriano", "A. Güler", "Vinícius Júnior", "T. Alexander-Arnold"], "motm": "Kylian Mbappé", "xi": false}
 ]
