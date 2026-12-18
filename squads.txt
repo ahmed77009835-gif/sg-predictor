@@ -1,16 +1,16 @@
-# updated 2026-12-18 23:13 (local time)
+# updated 2026-12-18 23:16 (local time)
 
 ### Lecce v Inter  [Serie A]  Fri 18/12 23:45  (you predicted)
-Lecce
-  Attacker: A. Ahmed Fatah, H. Lærke, Joël Monteiro, K. N’Dri, N. Štulić, Paco Esteban, W. Geubbels
-  Midfielder: L. Coulibaly, M. Kaba, N. Kovač , O. Ngom, Olaf Gorter, S. Fofana, Y. Maleh
-  Defender: A. Dembélé, A. Gallo, C. Ndaba, Danilo Veiga, E. Scott, G. Jean, J. Siebert, Kialonda Gaspar, M. Ubani, Tiago Gabriel
-  OUT: I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), O. Gandelman (Back Injury), S. Pierotti (Ankle Injury)
-Inter
-  Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
-  Midfielder: A. Stanković, C. Jones, F. Dimarco, H. Mkhitaryan, Leonardo Bovo, M. Marello, N. Barella, P. Sučić
-  Defender: A. Bastoni, B. Pavard, D. Spence, F. Stante, J. Stones, L. Bovio, L. Bovio, L. Jakirović, M. Akanji, Y. Bisseck
-  OUT: Carlos Augusto (Calf Injury), A. Diouf (Muscle Injury), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury)
+Lecce  (OFFICIAL LINEUP OUT)
+  Attacker: A. Ahmed Fatah *XI, Joël Monteiro, K. N’Dri, L. Coulibaly *XI, N. Štulić, Paco Esteban, W. Geubbels *XI
+  Midfielder: A. Dembélé *XI, M. Kaba, O. Ngom *XI, Olaf Gorter, S. Fofana, Y. Maleh *XI
+  Defender: A. Gallo *XI, C. Ndaba, Danilo Veiga *XI, E. Scott, G. Jean, J. Siebert *XI, Kialonda Gaspar *XI, Tiago Gabriel
+  OUT: C. Lupo (Not in official match squad), P. Penev (Not in official match squad), M. Ubani (Not in official match squad), I. Ilić (Thigh Injury), M. Berisha (Thigh Injury), N. Kovač  (Not in official match squad), O. Gandelman (Back Injury), H. Lærke (Not in official match squad), S. Pierotti (Ankle Injury)
+Inter  (OFFICIAL LINEUP OUT)
+  Attacker: A. Bonny, F. Esposito *XI, Lautaro Martínez *XI, Luis Henrique, M. Thuram
+  Midfielder: A. Stanković *XI, C. Jones, D. Spence *XI, F. Dimarco *XI, H. Mkhitaryan *XI, Leonardo Bovo, N. Barella *XI, P. Sučić
+  Defender: A. Bastoni, B. Pavard *XI, J. Stones, L. Bovio, M. Akanji *XI, M. Marello, Y. Bisseck *XI
+  OUT: A. Taho (Not in official match squad), Carlos Augusto (Calf Injury), F. Stante (Not in official match squad), L. Bovio (Not in official match squad), L. Jakirović (Not in official match squad), A. Diouf (Muscle Injury), H. Çalhanoğlu (Muscle Injury), P. Zieliński (Foot Injury), M. Lavelli (Not in official match squad), M. Mosconi (Not in official match squad), Mike Aidoo (Not in official match squad)
 
 ### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
 Manchester City
