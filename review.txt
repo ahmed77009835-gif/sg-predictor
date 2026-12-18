@@ -1,20 +1,21 @@
-# prediction review - 2026-12-19 00:46 (last 45 days, 107 of your predictions)
+# prediction review - 2026-12-19 01:47 (last 45 days, 108 of your predictions)
 
-outcome correct: 54/107 = 50%   exact: 8/107 = 7%   man of match: 12/107 = 11%
-draws: predicted 4/107 (4%), real 30/107 (28%)
+outcome correct: 55/108 = 51%   exact: 8/108 = 7%   man of match: 12/108 = 11%
+draws: predicted 4/108 (4%), real 30/108 (28%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.02-1.93 (total 3.94), real 1.90-1.66 (total 3.56)
+avg goals: predicted 2.01-1.94 (total 3.94), real 1.89-1.69 (total 3.58)
 picked winner but it went the other way / draw: 49 (of these ended in a draw: 30)
 when we predicted a 1-goal win, the match was a draw 16/37 (43%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: UEFA Champions League 17/35, Premier League 9/26, La Liga 16/23, Serie A 12/23
+outcome by competition: UEFA Champions League 17/35, Premier League 9/26, La Liga 16/23, Serie A 13/24
 teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/8, Chelsea 1/6, Bayern München 1/3, Borussia Dortmund 1/3, FC Porto 1/3, Leeds 1/3, Paris Saint Germain 1/3
 
 # who wins man of the match (all finished games)
-position: Midfielder 55%, Attacker 28%, Defender 13%, Goalkeeper 4%
+position: Midfielder 56%, Attacker 28%, Defender 13%, Goalkeeper 4%
 team: winner 70%, draw 27%, loser 3%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
+2026-12-18 Lecce v Inter: 1-3 -> 1-5 ok | Lautaro Martínez / N. Barella
 2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceição / T. Koopmeiners
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
 2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
@@ -39,4 +40,3 @@ team: winner 70%, draw 27%, loser 3%
 2026-12-08 Napoli v Club Brugge KV: 1-2 -> 2-1 WRONG | N. Tresoldi / B. Badiashile
 2026-12-08 Aston Villa v Paris Saint Germain: 1-3 -> 1-1 WRONG | O. Dembélé / J.  McGinn
 2026-12-08 Barcelona v Manchester City: 4-2 -> 2-1 ok | Raphinha / Dani Olmo
-2026-12-08 Manchester United v RB Leipzig: 3-2 -> 1-1 WRONG | Bruno Fernandes / B. Gruda
