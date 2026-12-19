@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:01:41.524139+00:00",
+ "updated": "2026-12-19T20:16:46.340227+00:00",
  "matches": [
   {
    "id": "920",
@@ -281,22 +281,32 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Raphinha",
-     "Raphinha",
+     "Raphael Dias Belloli",
+     "Raphael Dias Belloli",
      "Fermín",
      "Mikel Oyarzabal"
     ],
     "assists": [
      "Dani Olmo",
      "A. Gordon",
-     "Raphinha",
+     "Raphael Dias Belloli",
      "T. Kubo"
     ],
-    "motm": "Raphinha"
+    "motm": "Raphael Dias Belloli"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 2,
+    "scorers": [
+     {
+      "player_id": "1275",
+      "goals": 2,
+      "points": 2
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "545",
