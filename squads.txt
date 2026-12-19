@@ -1,16 +1,4 @@
-# updated 2026-12-19 18:59 (local time)
-
-### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00  (you predicted)
-Manchester City  (OFFICIAL LINEUP OUT)
-  Attacker: A. Semenyo, Allan, E. Haaland *XI
-  Midfielder: A. Bouaddi, E. Anderson *XI, E. Fernández *XI, I. Ndiaye *XI, J. Doku *XI, Matheus Nunes, P. Foden, R. Cherki *XI
-  Defender: A. Khusanov *XI, J. Gvardiol *XI, M. Guéhi *XI, N. O&apos;Reilly, R. Lewis, Rúben Dias *XI, Vitor Nunes
-  OUT: M. Bettinelli (Not in official match squad), K. Braithwaite (Not in official match squad), R. Aït-Nouri (Not in official match squad), D. Oliver (Not in official match squad), F. Samba (Not in official match squad), M. Kovacic (Inactive), R. McAidoo (Not in official match squad), J. Wilson-Esbrand (Not in official match squad)
-Hull City  (OFFICIAL LINEUP OUT)
-  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi *XI, M. Cho, R. Vaz, S. Thomas *XI
-  Midfielder: J. Hjertø-Dahl, L. Gourna-Douath *XI, M. Crooks *XI, R. Slater *XI
-  Defender: B. Norton-Cuffy *XI, C. Hughes, J. Egan *XI, L. Coyle *XI, L. Herrington, N. Mendy *XI, P. McNair, S. Ajayi *XI
-  OUT: Archie Howard (Not in official match squad), D. Phillips (Not in official match squad), M. Targett (Ankle Injury), R. Giles (Calf Injury), A. Ömür (Not in official match squad), C. Mouzakitis (Not in official match squad), D. Gyabi (Not in official match squad), E. Stroud (Calf Injury), H. Morita (Muscle Injury), K. Dowell (Not in official match squad), T. Iroegbunam (Hamstring Injury), Óscar Steven Zambrano Preciado (Not in official match squad), O. McBurnie (Leg Injury)
+# updated 2026-12-19 19:14 (local time)
 
 ### AC Milan v Como  [Serie A]  Sat 19/12 21:00
 AC Milan
