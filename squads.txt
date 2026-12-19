@@ -1,6 +1,6 @@
-# updated 2026-12-19 23:33 (local time)
+# updated 2026-12-19 23:36 (local time)
 
-### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45
+### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45  (you predicted)
 AS Roma  (OFFICIAL LINEUP OUT)
   Attacker: D. Malen *XI, S. Castro
   Midfielder: B. Cristante *XI, D. Rensch *XI, E. Lulli *XI, M. Koné, M. Soulé *XI, M. de Roon *XI, N. Pisilli, P. Dybala *XI, Rodrigo Mora
@@ -13,16 +13,16 @@ Juventus  (OFFICIAL LINEUP OUT)
   OUT: K. Grabara (Knee Injury - ACL), R. Radu (Not in official match squad), S. Mangiapoco (Not in official match squad), C. Corradi (Not in official match squad), J. Cabal (Thigh Injury), J. Rouhi (Not in official match squad), Louis Reynaud (Not in official match squad), N. Rizzo (Not in official match squad), A. Owusu (Not in official match squad), F. Pagnucco (Not in official match squad), G. Makiobo (Not in official match squad), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), S. Turco (Not in official match squad), A. Durmiši (Not in official match squad), A. Merola (Not in official match squad), A. Milik (Inactive), D. Elimoghale (Not in official match squad), D. Okolo (Not in official match squad), J. Oboavwoduo (Not in official match squad), K. Yildiz (Illness), D. S. Samb (Not in official match squad), S. Precupanu (Not in official match squad)
 
 ### Barcelona v Real Sociedad  [La Liga]  Sun 20/12 00:00
-Barcelona
-  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, João Cancelo, K. Adeyemi, Raphinha, Òscar Gistau
-  Midfielder: Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
-  Defender: A. Campos, Alejandro Balde, B. Farinas, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, Pau Cubarsí Paredes, X. Espart
-  OUT: A. Christensen (Muscle Injury), F. de Jong (Calf Injury), Lamine Yamal (Hamstring Injury), R. Bardghji (Knee Injury - ACL)
-Real Sociedad
-  Attacker: Alex Garcia, Dani Díaz, Gorka Carrera, Lander Astiazarán, Mikel Oyarzabal, O. Óskarsson
-  Midfielder: A. Lebarbier, A. Zakharyan, Beñat Turrientes, Carlos Soler, Gonçalo Guedes, Ibai Aguirre, Jon Gorrotxategi, L. Sučić, Pablo Marín, T. Kubo, Y. Herrera
-  Defender: Aihen Muñoz, Héctor Fort, J. Aramburu, Jon Martín, Jon Pacheco, K. Kita, Luken Beitia, M. Sarr, Rupérez, Sergio Gómez, Zubeldia
-  OUT: A. Barrenetxea (Hamstring Injury), J. Ochieng (Ankle Injury)
+Barcelona  (OFFICIAL LINEUP OUT)
+  Attacker: A. Gordon *XI, Gabriel Jesus, K. Adeyemi *XI, Raphinha *XI
+  Midfielder: B. Farinas, Dani Olmo *XI, Fermín *XI, Gavi, Marc Bernal, Pedri, Rodri *XI
+  Defender: A. Campos, Alejandro Balde, Eric García *XI, Gerard Martín *XI, J. Koundé *XI, João Cancelo, Pau Cubarsí Paredes *XI, X. Espart
+  OUT: Eder Aller (Not in official match squad), I. Rodriguez (Not in official match squad), A. Christensen (Muscle Injury), Guillem Víctor (Not in official match squad), J. Pesquer (Not in official match squad), E. Tunkara (Not in official match squad), F. de Jong (Calf Injury), M. Catovic (Not in official match squad), O. Goren (Not in official match squad), H. Abdelkarim (Not in official match squad), J. Bisiwu (Not in official match squad), Lamine Yamal (Hamstring Injury), R. Bardghji (Knee Injury - ACL), Òscar Gistau (Not in official match squad)
+Real Sociedad  (OFFICIAL LINEUP OUT)
+  Attacker: Dani Díaz, Mikel Oyarzabal *XI, O. Óskarsson
+  Midfielder: A. Zakharyan, Beñat Turrientes *XI, Carlos Soler, Gonçalo Guedes *XI, Ibai Aguirre, Jon Gorrotxategi *XI, L. Sučić *XI, Pablo Marín, T. Kubo *XI, Y. Herrera
+  Defender: Aihen Muñoz, Héctor Fort *XI, J. Aramburu, Jon Martín *XI, Jon Pacheco, M. Sarr *XI, Sergio Gómez *XI, Zubeldia
+  OUT: Aitor Fraga (Not in official match squad), T. Folgado (Not in official match squad), K. Kita (Not in official match squad), Luken Beitia (Not in official match squad), Rupérez (Not in official match squad), A. Lebarbier (Not in official match squad), A. Barrenetxea (Hamstring Injury), Alex Garcia (Not in official match squad), Gorka Carrera (Not in official match squad), J. Ochieng (Ankle Injury), Lander Astiazarán (Not in official match squad)
 
 ### Celta Vigo v Atletico Madrid  [La Liga]  Sun 20/12 19:15
 Celta Vigo
