@@ -1,28 +1,28 @@
-# updated 2026-12-19 21:13 (local time)
+# updated 2026-12-19 21:16 (local time)
 
 ### Liverpool v Tottenham  [Premier League]  Sat 19/12 21:30
-Liverpool
-  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
-  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
-  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
-  OUT: V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Injury), A. Nallo (Leg Injury)
-Tottenham
-  Attacker: D. Solanke, M. Tel, Omar Marmoush, Richarlison
-  Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
-  Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro
-  OUT: T. Adarabioyo (Calf Injury), L. Williams-Barnett (Rest), M. Mudryk (Calf Injury), Savio (Muscle Injury)
+Liverpool  (OFFICIAL LINEUP OUT)
+  Attacker: A. Isak *XI, F. Chiesa, L. Koumas, R. Ngumoha, Víctor Muñoz
+  Midfielder: B. Barcola *XI, C. Gakpo *XI, D. Szoboszlai *XI, F. Wirtz *XI, J. McConnell, T. Nyoni *XI
+  Defender: A. Mac Allister *XI, J. Frimpong, J. Gomez, J. Jacquet *XI, K. Tsimikas, M. Kerkez *XI, R. Araújo *XI
+  OUT: F. Woodman (Not in official match squad), H. Davies (Not in official match squad), L. Chambers (Not in official match squad), T. Ndiaye (Not in official match squad), V. van Dijk (Knee Injury), W. Omoruyi (Not in official match squad), M. Laffey (Not in official match squad), R. Gravenberch (Heel Injury), W. Endo (Injury), J. Danns (Not in official match squad), J. Lambie (Not in official match squad), Joshua Abe (Not in official match squad), A. Nallo (Leg Injury), I. Mabaya (Not in official match squad), L. Kiaba Mounganga (Not in official match squad), V. Jaroš (Not in official match squad)
+Tottenham  (OFFICIAL LINEUP OUT)
+  Attacker: D. Solanke *XI, Omar Marmoush
+  Midfielder: A. Gray, C. Gallagher, D. Kulusevski, J. Maddison *XI, L. Bergvall, M. Kudus *XI, M. Tel *XI, Mateus Fernandes *XI, R. Bentancur, S. Tonali *XI
+  Defender: A. Robertson *XI, D. Udogie, J. van Hecke *XI, M. Senesi, M. van de Ven *XI, Pedro Porro *XI
+  OUT: B. Austin (Not in official match squad), M. Dúbravka (Not in official match squad), B. Davies (Not in official match squad), M. Hardy (Not in official match squad), T. Adarabioyo (Calf Injury), C. Olusesi (Not in official match squad), L. Williams-Barnett (Rest), Rio Kyerematen (Not in official match squad), T. Hall (Not in official match squad), T. Hall (Not in official match squad), M. Mudryk (Calf Injury), Richarlison (Not in official match squad), Savio (Muscle Injury)
 
 ### Osasuna v Villarreal  [La Liga]  Sat 19/12 21:30
-Osasuna
-  Attacker: A. Budimir, Asier Bonel, Moi Gómez, R. Del Castillo, Raul Moro, Raúl García
-  Midfielder: Aimar Oroz, Asier Osambela, Iker Muñoz, Jonathan Dubasin, Kike Barja, Lucas Torró, Mauro Echegoyen, Moncayola, Rubén García
-  Defender: Abel Bretones, Catena, Diego Rico, F. Boyomo, Jorge Herrando, R. Yeboah, U. Santos, V. Rosier, Íñigo Arguibide
-  OUT: A. Fernandez (Calf Injury)
-Villarreal
-  Attacker: A. Garcia, A. Kaares, Ayoze Pérez, G. Mikautadze, Gerard Moreno, J. A. Gaitan Diaz, M. Martinez, N. Pépé, T. Oluwaseyi
-  Midfielder: Alberto Moleiro, C. Macia, C. Tidiane Thiam, Ilias Akhomach, N. El Jmili, P. Gueye, S. Barrera, Santi Comesaña
-  Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, S. Mouriño, Sergi Cardona
-  OUT: R. Veiga (Knee Injury), A. Diatta (Muscle Injury), N. Saliba (Ankle Injury), T. Buchanan (Hamstring Injury)
+Osasuna  (OFFICIAL LINEUP OUT)
+  Attacker: A. Budimir *XI, Jonathan Dubasin, Kike Barja, Raúl García
+  Midfielder: Aimar Oroz *XI, Asier Osambela, Iker Muñoz, Lucas Torró, Mauro Echegoyen, Moi Gómez *XI, Moncayola *XI, Raul Moro *XI, Rubén García *XI
+  Defender: Abel Bretones, Catena *XI, Diego Rico *XI, F. Boyomo *XI, Jorge Herrando, R. Yeboah, V. Rosier *XI, Íñigo Arguibide
+  OUT: A. Fernandez (Calf Injury), M. Bermejo (Not in official match squad), U. Santos (Not in official match squad), Asier Bonel (Not in official match squad), R. Del Castillo (Not in official match squad)
+Villarreal  (OFFICIAL LINEUP OUT)
+  Attacker: Alberto Moleiro *XI, Ayoze Pérez, G. Mikautadze *XI, Gerard Moreno, N. El Jmili, T. Oluwaseyi
+  Midfielder: C. Macia, C. Tidiane Thiam, Carlos Romero *XI, N. Pépé *XI, P. Gueye *XI, Santi Comesaña *XI
+  Defender: A. Freeman *XI, J. Foyth, Logan Costa *XI, Pau Navarro, S. Mouriño *XI, Sergi Cardona *XI
+  OUT: C. Bonafe (Not in official match squad), E. Chukwuma (Not in official match squad), E. Pujol (Not in official match squad), R. Veiga (Knee Injury), A. Diatta (Muscle Injury), Ilias Akhomach (Not in official match squad), N. Saliba (Ankle Injury), S. Barrera (Not in official match squad), T. Buchanan (Hamstring Injury), A. Garcia (Not in official match squad), A. Kaares (Not in official match squad), J. A. Gaitan Diaz (Not in official match squad), M. Martinez (Not in official match squad), R. Rocafort (Not in official match squad)
 
 ### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45
 AS Roma

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:13:22.271180+00:00",
+ "updated": "2026-12-19T17:16:36.434129+00:00",
  "matches": [
   {
    "id": "920",
@@ -130,8 +130,8 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T17:16:30.226878+00:00",
    "pick": {
     "score": "2-1",
     "scorers": [
@@ -148,10 +148,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-1",
+    "scorers": [
+     "A. Isak",
+     "C. Gakpo",
+     "D. Solanke"
+    ],
+    "assists": [
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "J. Maddison"
+    ],
+    "motm": "F. Wirtz"
    },
    "result": null,
    "real_motm": null,
@@ -165,8 +173,8 @@
    "away_ar": "فياريال",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T17:16:30.226906+00:00",
    "pick": {
     "score": "1-2",
     "scorers": [
@@ -183,10 +191,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-2",
+    "scorers": [
+     "A. Budimir",
+     "G. Mikautadze",
+     "Ayoze Pérez"
+    ],
+    "assists": [
+     "Rubén García",
+     "Alberto Moleiro",
+     "N. Pépé"
+    ],
+    "motm": "G. Mikautadze"
    },
    "result": null,
    "real_motm": null,
