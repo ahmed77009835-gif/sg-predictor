@@ -1,11 +1,11 @@
-# updated 2026-12-19 22:14 (local time)
+# updated 2026-12-19 22:29 (local time)
 
 ### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45
 AS Roma
   Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, M. Soulé, P. Dybala, Rodrigo Mora, S. Castro
   Midfielder: B. Cristante, D. Rensch, E. Lulli, G. Giammattei, M. Bah, M. Koné, M. de Roon, N. Pisilli
-  Defender: D. Ghilardi, E. Ndicka, K. Koulierakis, L. Balerdi, M. Seck
-  OUT: G. Mancini (Ankle Injury), M. Hermoso (Leg Injury), L. Pellegrini (Thigh Injury), N. Molina (Muscle Injury), Wesley Franca (Groin Injury)
+  Defender: D. Ghilardi, E. Ndicka, K. Koulierakis, L. Balerdi, M. Hermoso, M. Seck
+  OUT: G. Mancini (Ankle Injury), L. Pellegrini (Thigh Injury), N. Molina (Muscle Injury), Wesley Franca (Groin Injury)
 Juventus
   Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, J. Boga, J. Ekhator, J. Oboavwoduo, N. González, N. Woltemade, R. Kolo Muani
   Midfielder: A. Cambiaso, A. Owusu, Douglas Luiz, F. Pagnucco, Francisco Conceição, G. Makiobo, Kerim-Sam Alajbegović, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie, Z. Çelik
