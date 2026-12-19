@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:44:03.223852+00:00",
+ "updated": "2026-12-19T14:47:15.271842+00:00",
  "matches": [
   {
    "id": "1088092",
@@ -61,8 +61,8 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T14:47:08.124667+00:00",
    "pick": {
     "score": "3-1",
     "scorers": [
@@ -81,10 +81,20 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "3-1",
+    "scorers": [
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo",
+     "S. Thomas"
+    ],
+    "assists": [
+     "J. Doku",
+     "J. Doku",
+     "E. Fernández",
+     "R. Slater"
+    ],
+    "motm": "E. Haaland"
    },
    "result": null,
    "real_motm": null,
