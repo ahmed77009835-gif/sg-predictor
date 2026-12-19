@@ -1,4 +1,4 @@
-# updated 2026-12-19 13:02 (local time)
+# updated 2026-12-19 14:03 (local time)
 
 ### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
 Manchester City
@@ -34,7 +34,7 @@ Tottenham
   Attacker: D. Solanke, M. Tel, Omar Marmoush, Richarlison
   Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
   Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro
-  OUT: T. Adarabioyo (Calf Injury), L. Williams-Barnett (Rest), M. Mudryk (Ankle Injury), Sávio (Muscle Injury)
+  OUT: T. Adarabioyo (Calf Injury), L. Williams-Barnett (Rest), M. Mudryk (Calf Injury), Sávio (Muscle Injury)
 
 ### Osasuna v Villarreal  [La Liga]  Sat 19/12 21:30
 Osasuna
@@ -55,10 +55,10 @@ AS Roma
   Defender: D. Ghilardi, E. Ndicka, K. Koulierakis, L. Balerdi, M. Seck
   OUT: G. Mancini (Ankle Injury), Hermoso (Leg Injury), L. Pellegrini (Thigh Injury), N. Molina (Muscle Injury), Wesley (Groin Injury)
 Juventus
-  Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, J. Boga, J. Oboavwoduo, N. González, N. Woltemade, R. Kolo Muani
+  Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, J. Boga, J. Ekhator, J. Oboavwoduo, N. González, N. Woltemade, R. Kolo Muani
   Midfielder: A. Cambiaso, A. Owusu, Douglas Luiz, F. Pagnucco, Francisco Conceição, G. Makiobo, Kerim-Sam Alajbegović, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie, Z. Çelik
   Defender: Bremer, C. Corradi, D. Rugani, F. Gatti, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu
-  OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive), J. Ekhator (Illness), K. Yıldız (Illness)
+  OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive), K. Yıldız (Illness)
 
 ### Barcelona v Real Sociedad  [La Liga]  Sun 20/12 00:00
 Barcelona
@@ -110,8 +110,8 @@ Napoli
 
 ### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
 Deportivo La Coruna
-  Attacker: Adama Traoré, Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Martín Ochoa, P. Aubameyang
-  Midfielder: David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Mario Soriano, Riki Rodríguez, Rubén, Yayo
+  Attacker: Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Mario Soriano, Martín Ochoa, P. Aubameyang
+  Midfielder: Adama Traoré, David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Riki Rodríguez, Rubén, Yayo
   Defender: Adrià Alti, Angeliño, Arnau Comas, Dani Barcia, F. Fons, G. Quagliata, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
   OUT: B. Ede (Hamstring Injury), J. Giménez (Yellow Cards), Noé (Thigh Injury), Peke (Knock), Z. Eddahchouri (Hamstring Injury)
 Real Madrid
@@ -134,9 +134,9 @@ Aston Villa
 
 ### Athletic Club v Real Betis  [La Liga]  Tue 22/12 00:00
 Athletic Club
-  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Maroan Sannadi, Nico Serrano, T. Vizcay, Álvaro Djaló
-  Midfielder: Alejandro Rego, Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Nico Williams, Oihan Sancet, Peio Canales, Robert Navarro, Ruíz de Galarreta, S. Sanchez, Álex Berenguer
-  Defender: Aitor Paredes, Aymeric Laporte, B. Larrea, Dani Vivian, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yuri
+  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Maroan Sannadi, Nico Serrano, Peio Canales, T. Vizcay, Álvaro Djaló
+  Midfielder: Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Nico Williams, Oihan Sancet, Robert Navarro, Ruíz de Galarreta, S. Sanchez, Álex Berenguer
+  Defender: Aitor Paredes, Alejandro Rego, Aymeric Laporte, B. Larrea, Dani Vivian, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yuri
   OUT: Yeray (Calf Injury), Gorka Guruzeta (Knee Injury - ACL)
 Real Betis
   Attacker: B. Alonso, C. Hernández, Iker Losada, Rodrigo Marina, T. Parrott
