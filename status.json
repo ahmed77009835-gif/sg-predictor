@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:01:49.104322+00:00",
+ "updated": "2026-12-19T19:04:57.552740+00:00",
  "matches": [
   {
    "id": "920",
@@ -87,7 +87,7 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T17:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-19T16:47:25.577362+00:00",
    "pick": {
     "score": "2-1",
@@ -108,29 +108,19 @@
     "score": "2-1",
     "scorers": [
      "Gonçalo Ramos",
-     "Christian Pulisic",
+     "C. Pulišić",
      "T. Douvikas"
     ],
     "assists": [
-     "Christian Pulisic",
+     "C. Pulišić",
      "L. Modrić",
      "Nico Paz"
     ],
-    "motm": "Christian Pulisic"
+    "motm": "C. Pulišić"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [
-     {
-      "player_id": "1799",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "1-1",
+   "real_motm": "C. Pulišić",
+   "points": null
   },
   {
    "id": "152",
@@ -546,73 +536,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1178,
+   "points": 1180,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1085,
+   "points": 1086,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1079,
+   "points": 1081,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1073,
+   "points": 1078,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1069,
+   "points": 1074,
    "me": false
   },
   {
    "rank": 6,
-   "name": "مفيد",
-   "points": 1043,
+   "name": "محمد ملا",
+   "points": 1044,
    "me": false
   },
   {
    "rank": 7,
-   "name": "محمد ملا",
-   "points": 1042,
+   "name": "مفيد",
+   "points": 1044,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد أبو روميه",
-   "points": 1036,
+   "points": 1037,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1004,
+   "points": 1005,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 978,
+   "points": 979,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 957,
+   "points": 964,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 889,
+   "points": 890,
    "me": false
   },
   {
