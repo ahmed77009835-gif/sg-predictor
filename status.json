@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:44:20.307713+00:00",
+ "updated": "2026-12-19T16:47:32.934831+00:00",
  "matches": [
   {
    "id": "920",
@@ -62,18 +62,18 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Erling Haaland",
-     "Erling Haaland",
-     "Antoine Semenyo",
-     "Sorba Thomas"
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo",
+     "S. Thomas"
     ],
     "assists": [
      "J. Doku",
      "J. Doku",
-     "Enzo Fernández",
+     "E. Fernández",
      "R. Slater"
     ],
-    "motm": "Erling Haaland"
+    "motm": "E. Haaland"
    },
    "result": null,
    "real_motm": null,
@@ -103,8 +103,8 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T17:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T16:47:25.577362+00:00",
    "pick": {
     "score": "2-1",
     "scorers": [
@@ -121,10 +121,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-1",
+    "scorers": [
+     "Gonçalo Ramos",
+     "C. Pulišić",
+     "T. Douvikas"
+    ],
+    "assists": [
+     "C. Pulišić",
+     "L. Modrić",
+     "N. Paz"
+    ],
+    "motm": "C. Pulišić"
    },
    "result": null,
    "real_motm": null,
