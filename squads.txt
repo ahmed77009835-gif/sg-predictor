@@ -1,16 +1,16 @@
-# updated 2026-12-19 20:31 (local time)
+# updated 2026-12-19 20:34 (local time)
 
 ### AC Milan v Como  [Serie A]  Sat 19/12 21:00
-AC Milan
-  Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson
-  Midfielder: A. Cissè, A. Jashari, C. Comotto, Diego Moreira, F. Pandolfi, F. Tomori, L. Modrić, L. Ossola, R. Loftus-Cheek, S. Vos, Y. Musah
-  Defender: D. Bartesaghi, E. Cisse, F. Terracciano, K. De Winter, Mario Gila, N. Perera, S. Bocoum, S. Pavlović, V. Vladimirov
-  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), P. Estupinan (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), S. Chukwueze (Hip Injury)
-Como
-  Attacker: Assane Diao, K. Fustini, T. Douvikas, Z. Kennedy, Álvaro Morata
-  Midfielder: A. Lahdo, C. A. Mazzara, L. da Cunha, Luis Milla, M. Baturina, M. Caqueret, M. Liberali, M. Perrone, Matteo Papaccioli, N. Paz, R. Cassano, S. Ricci
-  Defender: A. Dossena, Andrés Cuenca, C. De Paoli, E. Broggian, E. Goldaniga, F. Grilli, I. Smolčić, Jacobo Ramón Naveros, Kaiki, M. Kempf, T. Chalobah, Willy Kambwala Ndengushi, Yan Couto, Álex Valle
-  OUT: J. Addai (Muscle Injury), J. Rodriguez (Muscle Injury), M. Kean (Leg Injury)
+AC Milan  (OFFICIAL LINEUP OUT)
+  Attacker: E. Borsani, F. Camarda, Gonçalo Ramos *XI, O. Hutchinson
+  Midfielder: A. Cissè *XI, A. Jashari, C. Comotto, C. Pulišić *XI, D. Bartesaghi *XI, Diego Moreira *XI, L. Modrić *XI, L. Ossola, R. Loftus-Cheek, Y. Musah *XI
+  Defender: F. Terracciano, F. Tomori, K. De Winter *XI, Mario Gila *XI, S. Bocoum, S. Pavlović *XI, V. Vladimirov
+  OUT: L. P. Bouyer (Not in official match squad), P. Terracciano (Shoulder Injury), E. Cisse (Not in official match squad), M. Gabbia (Thigh Injury), N. Perera (Not in official match squad), P. Estupinan (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), F. Pandolfi (Not in official match squad), S. Vos (Not in official match squad), L. Menon (Not in official match squad), S. Chukwueze (Hip Injury), W. Bondo (Not in official match squad)
+Como  (OFFICIAL LINEUP OUT)
+  Attacker: T. Douvikas *XI
+  Midfielder: A. Lahdo, Assane Diao *XI, L. da Cunha *XI, Luis Milla, M. Baturina, M. Caqueret *XI, M. Liberali, M. Perrone *XI, N. Paz *XI, R. Cassano, S. Ricci
+  Defender: A. Dossena, I. Smolčić, Jacobo Ramón Naveros *XI, Kaiki, M. Kempf *XI, T. Chalobah *XI, Willy Kambwala Ndengushi, Yan Couto, Álex Valle *XI
+  OUT: L. Ginelli (Not in official match squad), Robert Sánchez (Not in official match squad), Andrés Cuenca (Not in official match squad), C. De Paoli (Not in official match squad), E. Broggian (Not in official match squad), E. Goldaniga (Not in official match squad), F. Grilli (Not in official match squad), C. A. Mazzara (Not in official match squad), J. Addai (Muscle Injury), Matteo Papaccioli (Not in official match squad), R. Cassano (Not in official match squad), J. Rodriguez (Muscle Injury), K. Fustini (Not in official match squad), M. Kean (Leg Injury), Z. Kennedy (Not in official match squad), Álvaro Morata (Not in official match squad)
 
 ### Liverpool v Tottenham  [Premier League]  Sat 19/12 21:30
 Liverpool
