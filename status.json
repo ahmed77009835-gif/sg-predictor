@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:59:43.449530+00:00",
+ "updated": "2026-12-19T18:14:52.274254+00:00",
  "matches": [
   {
    "id": "920",
@@ -161,19 +161,35 @@
     "score": "2-1",
     "scorers": [
      "A. Isak",
-     "C. Gakpo",
+     "Cody Gakpo",
      "D. Solanke"
     ],
     "assists": [
-     "F. Wirtz",
+     "Florian Wirtz",
      "D. Szoboszlai",
      "J. Maddison"
     ],
-    "motm": "F. Wirtz"
+    "motm": "Florian Wirtz"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 2,
+    "scorers": [
+     {
+      "player_id": "585",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": [
+     {
+      "player_id": "581",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "549",
@@ -204,19 +220,35 @@
     "score": "1-2",
     "scorers": [
      "Ante Budimir",
-     "G. Mikautadze",
+     "Georges Mikautadze",
      "Ayoze Pérez"
     ],
     "assists": [
      "Rubén García",
      "Alberto Moleiro",
-     "N. Pépé"
+     "Nicolas Pépé"
     ],
-    "motm": "G. Mikautadze"
+    "motm": "Georges Mikautadze"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 2,
+    "scorers": [
+     {
+      "player_id": "826",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": [
+     {
+      "player_id": "829",
+      "assists": 1,
+      "points": 1
+     }
+    ]
+   }
   },
   {
    "id": "914",
