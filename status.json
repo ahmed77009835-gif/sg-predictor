@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:17:44.110037+00:00",
+ "updated": "2026-12-19T21:32:48.405864+00:00",
  "matches": [
   {
    "id": "920",
@@ -236,16 +236,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "D. Malen",
-     "P. Dybala",
+     "Donyell Malen",
+     "Paulo Dybala",
      "Nick Woltemade"
     ],
     "assists": [
      "Matias Soule",
-     "P. Dybala",
+     "Paulo Dybala",
      "Francisco Conceicao"
     ],
-    "motm": "D. Malen"
+    "motm": "Donyell Malen"
    },
    "result": null,
    "real_motm": null,
@@ -300,14 +300,14 @@
      "Dani Olmo",
      "A. Gordon",
      "Raphael Dias Belloli",
-     "T. Kubo"
+     "Takefusa Kubo"
     ],
     "motm": "Raphael Dias Belloli"
    },
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 2,
+    "total": 3,
     "scorers": [
      {
       "player_id": "1275",
@@ -315,7 +315,13 @@
       "points": 2
      }
     ],
-    "assists": []
+    "assists": [
+     {
+      "player_id": "1275",
+      "assists": 1,
+      "points": 1
+     }
+    ]
    }
   },
   {
