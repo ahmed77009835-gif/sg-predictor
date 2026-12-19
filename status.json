@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:23:45.717009+00:00",
+ "updated": "2026-12-19T19:26:53.223216+00:00",
  "matches": [
   {
    "id": "920",
@@ -130,7 +130,7 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-19T17:16:30.226878+00:00",
    "pick": {
     "score": "2-1",
@@ -151,7 +151,7 @@
     "score": "2-1",
     "scorers": [
      "Alexander Isak",
-     "Cody Gakpo",
+     "C. Gakpo",
      "Dominic Solanke"
     ],
     "assists": [
@@ -161,25 +161,9 @@
     ],
     "motm": "Florian Wirtz"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [
-     {
-      "player_id": "585",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "581",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "2-1",
+   "real_motm": "C. Gakpo",
+   "points": null
   },
   {
    "id": "549",
@@ -209,16 +193,16 @@
    "site": {
     "score": "1-2",
     "scorers": [
-     "A. Budimir",
-     "G. Mikautadze",
+     "Ante Budimir",
+     "Georges Mikautadze",
      "Ayoze Pérez"
     ],
     "assists": [
      "Rubén García",
      "Alberto Moleiro",
-     "N. Pépé"
+     "Nicolas Pépé"
     ],
-    "motm": "G. Mikautadze"
+    "motm": "Georges Mikautadze"
    },
    "result": null,
    "real_motm": null,
@@ -536,73 +520,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1180,
+   "points": 1186,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1086,
+   "points": 1093,
    "me": false
   },
   {
    "rank": 3,
    "name": "طارق",
-   "points": 1081,
+   "points": 1086,
    "me": false
   },
   {
    "rank": 4,
    "name": "مصطفى",
-   "points": 1078,
+   "points": 1086,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1074,
+   "points": 1080,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1044,
+   "points": 1052,
    "me": false
   },
   {
    "rank": 7,
    "name": "مفيد",
-   "points": 1044,
+   "points": 1046,
    "me": false
   },
   {
    "rank": 8,
    "name": "محمد أبو روميه",
-   "points": 1037,
+   "points": 1043,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1005,
+   "points": 1014,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 979,
+   "points": 987,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 964,
+   "points": 972,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 890,
+   "points": 898,
    "me": false
   },
   {
