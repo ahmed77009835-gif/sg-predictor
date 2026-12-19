@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:17:04.225905+00:00",
+ "updated": "2026-12-19T20:32:08.901208+00:00",
  "matches": [
   {
    "id": "920",
@@ -238,10 +238,10 @@
     "scorers": [
      "D. Malen",
      "P. Dybala",
-     "N. Woltemade"
+     "Nick Woltemade"
     ],
     "assists": [
-     "M. Soulé",
+     "Matias Soule",
      "P. Dybala",
      "Francisco Conceição"
     ],
@@ -249,7 +249,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "555",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "541",
