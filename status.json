@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:29:09.950855+00:00",
+ "updated": "2026-12-19T17:44:13.932062+00:00",
  "matches": [
   {
    "id": "920",
@@ -108,19 +108,29 @@
     "score": "2-1",
     "scorers": [
      "Gonçalo Ramos",
-     "C. Pulišić",
+     "Christian Pulisic",
      "T. Douvikas"
     ],
     "assists": [
-     "C. Pulišić",
+     "Christian Pulisic",
      "L. Modrić",
      "N. Paz"
     ],
-    "motm": "C. Pulišić"
+    "motm": "Christian Pulisic"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "1799",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "152",
