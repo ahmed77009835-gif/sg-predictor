@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:38:00.461293+00:00",
+ "updated": "2026-12-19T16:41:10.112563+00:00",
  "matches": [
   {
    "id": "920",
@@ -70,7 +70,7 @@
     "assists": [
      "J. Doku",
      "J. Doku",
-     "E. Fernández",
+     "Enzo Fernández",
      "R. Slater"
     ],
     "motm": "Erling Haaland"
@@ -78,15 +78,21 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 3,
     "scorers": [
      {
       "player_id": "424",
-      "goals": 1,
-      "points": 1
+      "goals": 2,
+      "points": 2
      }
     ],
-    "assists": []
+    "assists": [
+     {
+      "player_id": "643",
+      "assists": 1,
+      "points": 1
+     }
+    ]
    }
   },
   {
