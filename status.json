@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:46:33.614029+00:00",
+ "updated": "2026-12-19T15:49:44.909343+00:00",
  "matches": [
   {
    "id": "920",
@@ -62,22 +62,32 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "E. Haaland",
-     "E. Haaland",
+     "Erling Haaland",
+     "Erling Haaland",
      "A. Semenyo",
      "Sorba Thomas"
     ],
     "assists": [
      "J. Doku",
      "J. Doku",
-     "Enzo Fernández",
+     "E. Fernández",
      "R. Slater"
     ],
-    "motm": "E. Haaland"
+    "motm": "Erling Haaland"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "424",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "912",
