@@ -1,16 +1,16 @@
-# updated 2026-12-19 18:40 (local time)
+# updated 2026-12-19 18:43 (local time)
 
 ### Manchester City v Hull City  [Premier League]  Sat 19/12 19:00
-Manchester City
-  Attacker: E. Haaland, I. Ndiaye, J. Doku, P. Foden, R. McAidoo
-  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, R. Cherki
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovacic (Inactive)
-Hull City
-  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi, M. Cho, S. Thomas
-  Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, Óscar Steven Zambrano Preciado
-  Defender: B. Norton-Cuffy, C. Hughes, J. Egan, L. Coyle, L. Herrington, N. Mendy, P. McNair, S. Ajayi
-  OUT: M. Targett (Ankle Injury), R. Giles (Calf Injury), E. Stroud (Calf Injury), H. Morita (Muscle Injury), T. Iroegbunam (Hamstring Injury), O. McBurnie (Leg Injury), R. Vaz (Inactive)
+Manchester City  (OFFICIAL LINEUP OUT)
+  Attacker: A. Semenyo, Allan, E. Haaland *XI
+  Midfielder: A. Bouaddi, E. Anderson *XI, E. Fernández *XI, I. Ndiaye *XI, J. Doku *XI, Matheus Nunes, P. Foden, R. Cherki *XI
+  Defender: A. Khusanov *XI, J. Gvardiol *XI, M. Guéhi *XI, N. O&apos;Reilly, R. Lewis, Rúben Dias *XI, Vitor Nunes
+  OUT: M. Bettinelli (Not in official match squad), K. Braithwaite (Not in official match squad), R. Aït-Nouri (Not in official match squad), D. Oliver (Not in official match squad), F. Samba (Not in official match squad), M. Kovacic (Inactive), R. McAidoo (Not in official match squad), J. Wilson-Esbrand (Not in official match squad)
+Hull City  (OFFICIAL LINEUP OUT)
+  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi *XI, M. Cho, R. Vaz, S. Thomas *XI
+  Midfielder: J. Hjertø-Dahl, L. Gourna-Douath *XI, M. Crooks *XI, R. Slater *XI
+  Defender: B. Norton-Cuffy *XI, C. Hughes, J. Egan *XI, L. Coyle *XI, L. Herrington, N. Mendy *XI, P. McNair, S. Ajayi *XI
+  OUT: Archie Howard (Not in official match squad), D. Phillips (Not in official match squad), M. Targett (Ankle Injury), R. Giles (Calf Injury), A. Ömür (Not in official match squad), C. Mouzakitis (Not in official match squad), D. Gyabi (Not in official match squad), E. Stroud (Calf Injury), H. Morita (Muscle Injury), K. Dowell (Not in official match squad), T. Iroegbunam (Hamstring Injury), Óscar Steven Zambrano Preciado (Not in official match squad), O. McBurnie (Leg Injury)
 
 ### AC Milan v Como  [Serie A]  Sat 19/12 21:00
 AC Milan
