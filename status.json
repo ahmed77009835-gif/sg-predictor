@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:30:00.355438+00:00",
+ "updated": "2026-12-19T19:33:11.574505+00:00",
  "matches": [
   {
    "id": "920",
@@ -216,8 +216,8 @@
    "away_ar": "يوفنتوس",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T19:45:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T19:33:05.730955+00:00",
    "pick": {
     "score": "2-1",
     "scorers": [
@@ -234,10 +234,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-1",
+    "scorers": [
+     "D. Malen",
+     "P. Dybala",
+     "N. Woltemade"
+    ],
+    "assists": [
+     "M. Soulé",
+     "P. Dybala",
+     "Francisco Conceição"
+    ],
+    "motm": "D. Malen"
    },
    "result": null,
    "real_motm": null,
