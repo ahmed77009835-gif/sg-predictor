@@ -1,20 +1,22 @@
-# prediction review - 2026-12-20 01:17 (last 45 days, 106 of your predictions)
+# prediction review - 2026-12-20 02:18 (last 45 days, 108 of your predictions)
 
-outcome correct: 53/106 = 50%   exact: 8/106 = 8%   man of match: 15/106 = 14%
-draws: predicted 4/106 (4%), real 31/106 (29%)
+outcome correct: 54/108 = 50%   exact: 8/108 = 7%   man of match: 16/108 = 15%
+draws: predicted 4/108 (4%), real 31/108 (29%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.04-1.90 (total 3.93), real 1.91-1.66 (total 3.57)
-picked winner but it went the other way / draw: 49 (of these ended in a draw: 31)
-when we predicted a 1-goal win, the match was a draw 17/39 (44%)
+avg goals: predicted 2.05-1.88 (total 3.93), real 1.90-1.66 (total 3.56)
+picked winner but it went the other way / draw: 50 (of these ended in a draw: 31)
+when we predicted a 1-goal win, the match was a draw 17/40 (42%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: UEFA Champions League 12/29, Premier League 11/28, La Liga 17/24, Serie A 13/25
+outcome by competition: UEFA Champions League 12/29, Premier League 11/28, La Liga 18/25, Serie A 13/26
 teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/8, Chelsea 1/6, Aston Villa 1/3, Borussia Dortmund 1/3, FC Porto 1/3, Leeds 1/3, Arsenal 3/9
 
 # who wins man of the match (all finished games)
-position: Midfielder 56%, Attacker 29%, Defender 11%, Goalkeeper 4%
+position: Midfielder 56%, Attacker 30%, Defender 11%, Goalkeeper 4%
 team: winner 70%, draw 28%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
+2026-12-19 Barcelona v Real Sociedad: 3-1 -> 3-0 ok | Raphinha / Raphinha
+2026-12-19 AS Roma v Juventus: 2-1 -> 0-3 WRONG | Donyell Malen / R. Kolo Muani
 2026-12-19 Osasuna v Villarreal: 1-2 -> 1-3 ok | G. Mikautadze / G. Mikautadze
 2026-12-19 Liverpool v Tottenham: 2-1 -> 2-1 EXACT | Florian Wirtz / C. Gakpo
 2026-12-19 AC Milan v Como: 2-1 -> 1-1 WRONG | C. Pulišić / C. Pulišić
@@ -28,8 +30,8 @@ team: winner 70%, draw 28%, loser 2%
 2026-12-13 Inter v Torino: 3-1 -> 3-3 WRONG | Lautaro Martínez / Lautaro Martínez
 2026-12-13 Arsenal v Bournemouth: 2-1 -> 4-1 ok | K. Havertz / M. Ødegaard
 2026-12-13 Atletico Madrid v Valencia: 3-1 -> 2-2 WRONG | Jonathan David / Alejandro Grimaldo
-2026-12-13 Lazio v AS Roma: 2-3 -> 2-1 WRONG | D. Malen / Mattia Zaccagni
-2026-12-12 Malaga v Barcelona: 1-4 -> 0-6 ok | Raphael Dias Belloli / Fermín
+2026-12-13 Lazio v AS Roma: 2-3 -> 2-1 WRONG | Donyell Malen / Mattia Zaccagni
+2026-12-12 Malaga v Barcelona: 1-4 -> 0-6 ok | Raphinha / Fermín López
 2026-12-12 Manchester City v Chelsea: 3-2 -> 3-3 WRONG | E. Haaland / E. Haaland
 2026-12-12 Villarreal v Rayo Vallecano: 3-1 -> 2-0 ok | G. Mikautadze / Nicolas Pépé
 2026-12-12 Liverpool v Leeds: 2-1 -> 0-0 WRONG | Florian Wirtz / Florian Wirtz
@@ -38,5 +40,3 @@ team: winner 70%, draw 28%, loser 2%
 2026-12-09 Liverpool v FC Porto: 3-1 -> 1-2 WRONG | Florian Wirtz / Pepê Aquino
 2026-12-09 Arsenal v Real Madrid: 2-2 -> 2-4 WRONG | D. Rice / Kylian Mbappé
 2026-12-09 Rayo Vallecano v Athletic Club: 1-2 -> 0-5 ok | I. Williams / Oihan Sancet
-2026-12-08 AEK Athens FC v Galatasaray: 1-2 -> 3-3 WRONG | B. Yılmaz / Zini
-2026-12-08 Bayern München v Slavia Praha: 4-0 -> 3-5 WRONG | L. Díaz / D. Jurásek

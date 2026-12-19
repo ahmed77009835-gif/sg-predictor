@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:03:19.289154+00:00",
+ "updated": "2026-12-19T22:18:24.474499+00:00",
  "matches": [
   {
    "id": "920",
@@ -259,7 +259,7 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-19T20:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-19T19:46:03.056336+00:00",
    "pick": {
     "score": "3-1",
@@ -281,38 +281,22 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Raphael Dias Belloli",
-     "Raphael Dias Belloli",
+     "Raphinha",
+     "Raphinha",
      "Fermín López",
      "Mikel Oyarzabal"
     ],
     "assists": [
      "Daniel Olmo Carvajal",
      "Anthony Gordon",
-     "Raphael Dias Belloli",
+     "Raphinha",
      "Takefusa Kubo"
     ],
-    "motm": "Raphael Dias Belloli"
+    "motm": "Raphinha"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 3,
-    "scorers": [
-     {
-      "player_id": "1275",
-      "goals": 2,
-      "points": 2
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "1275",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "3-0",
+   "real_motm": "Raphinha",
+   "points": null
   },
   {
    "id": "545",
