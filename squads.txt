@@ -1,16 +1,4 @@
-# updated 2026-12-19 23:42 (local time)
-
-### AS Roma v Juventus  [Serie A]  Sat 19/12 23:45  (you predicted)
-AS Roma  (OFFICIAL LINEUP OUT)
-  Attacker: D. Malen *XI, S. Castro
-  Midfielder: B. Cristante *XI, D. Rensch *XI, E. Lulli *XI, M. Koné, M. Soulé *XI, M. de Roon *XI, N. Pisilli, P. Dybala *XI, Rodrigo Mora
-  Defender: D. Ghilardi, E. Ndicka *XI, Hermoso *XI, K. Koulierakis, L. Balerdi *XI
-  OUT: P. Gollini (Not in official match squad), G. Mancini (Ankle Injury), M. Seck (Not in official match squad), G. Giammattei (Not in official match squad), L. Pellegrini (Thigh Injury), M. Bah (Not in official match squad), N. Molina (Muscle Injury), Wesley Franca (Groin Injury), A. Arena (Not in official match squad), L. Paratici (Not in official match squad), M. Camara (Not in official match squad)
-Juventus  (OFFICIAL LINEUP OUT)
-  Attacker: E. Zhegrova, Francisco Conceição, J. Boga, J. Ekhator, Kerim-Sam Alajbegović, N. Woltemade *XI
-  Midfielder: A. Cambiaso *XI, Douglas Luiz, N. González *XI, P. Sarr, R. Kolo Muani *XI, T. Koopmeiners *XI, W. McKennie *XI, Z. Çelik *XI
-  Defender: Bremer *XI, D. Rugani, F. Gatti, J. Lucumí *XI, L. Kelly, P. Kalulu *XI
-  OUT: K. Grabara (Knee Injury - ACL), R. Radu (Not in official match squad), S. Mangiapoco (Not in official match squad), C. Corradi (Not in official match squad), J. Cabal (Thigh Injury), J. Rouhi (Not in official match squad), Louis Reynaud (Not in official match squad), N. Rizzo (Not in official match squad), A. Owusu (Not in official match squad), F. Pagnucco (Not in official match squad), G. Makiobo (Not in official match squad), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), S. Turco (Not in official match squad), A. Durmiši (Not in official match squad), A. Merola (Not in official match squad), A. Milik (Inactive), D. Elimoghale (Not in official match squad), D. Okolo (Not in official match squad), J. Oboavwoduo (Not in official match squad), K. Yildiz (Illness), D. S. Samb (Not in official match squad), S. Precupanu (Not in official match squad)
+# updated 2026-12-19 23:46 (local time)
 
 ### Barcelona v Real Sociedad  [La Liga]  Sun 20/12 00:00
 Barcelona  (OFFICIAL LINEUP OUT)

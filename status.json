@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:42:58.114657+00:00",
+ "updated": "2026-12-19T19:46:07.681167+00:00",
  "matches": [
   {
    "id": "920",
@@ -216,7 +216,7 @@
    "away_ar": "يوفنتوس",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-19T19:45:00.000Z",
-   "state": "sent_early",
+   "state": "locked",
    "sent_at": "2026-12-19T19:33:05.730955+00:00",
    "pick": {
     "score": "2-1",
@@ -259,8 +259,8 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-19T20:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-19T19:46:03.056336+00:00",
    "pick": {
     "score": "3-1",
     "scorers": [
@@ -279,10 +279,20 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "3-1",
+    "scorers": [
+     "Raphinha",
+     "Raphinha",
+     "Fermín",
+     "Mikel Oyarzabal"
+    ],
+    "assists": [
+     "Dani Olmo",
+     "A. Gordon",
+     "Raphinha",
+     "T. Kubo"
+    ],
+    "motm": "Raphinha"
    },
    "result": null,
    "real_motm": null,
