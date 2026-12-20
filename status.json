@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:58:44.453742+00:00",
+ "updated": "2026-12-20T15:01:53.051202+00:00",
  "matches": [
   {
    "id": "920",
@@ -218,8 +218,8 @@
    "away_ar": "أتلتيكو مدريد",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-20T15:15:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-20T15:01:48.867148+00:00",
    "pick": {
     "score": "1-2",
     "scorers": [
@@ -236,10 +236,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-2",
+    "scorers": [
+     "Ferran Jutglà",
+     "J. David",
+     "G. Simeone"
+    ],
+    "assists": [
+     "Hugo Álvarez",
+     "Lee Kang-In",
+     "Pablo Barrios"
+    ],
+    "motm": "J. David"
    },
    "result": null,
    "real_motm": null,
