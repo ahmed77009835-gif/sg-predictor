@@ -1,23 +1,21 @@
-# leaderboard tracker - 2026-12-20 23:28
+# leaderboard tracker - 2026-12-21 00:29
 
 #  name                pts preds pts/pred  outcome    exact  scorers  assists     motm
 1  عبيدة              1207   290     4.16      464      138      356      189       60
 2  نضال               1117   296     3.77      433      156      292      151       85
 3  مصطفى              1113   289     3.85      431      130      323      166       63
 4  طارق               1104   290     3.81      409      158      303      167       67
-5  أدهم جاسم          1096   290     3.78      440      110      318      177       51
+5  أدهم جاسم          1096   291     3.77      440      110      318      177       51
 6  محمد ملا           1079   285     3.79      444      108      310      157       60
 7  محمد أبو روميه     1070   290     3.69      449      138      266      154       63
 8  مفيد               1062   297     3.58      392      186      273      139       72
 9  بشير               1043   281     3.71      413      158      260      147       65
-10 أحمد جاسم          1011   272     3.72      380      134      297      150       50  <== YOU
+10 أحمد جاسم          1011   274     3.69      380      134      297      150       50  <== YOU
 11 أبو نضال            987   287     3.44      403      136      251      132       65
 12 محمد جاسم           921   253     3.64      331      140      217      117       46
 13 أكرم البارودي       754   186     4.05      301      118      190      100       45
 
 # points gained per day (by category): me vs leader
-2026-12-14 me                     +15   outcome+3 exact+0 scorers+6 assists+3 motm+3
-2026-12-14 leader عبيدة           +14   outcome+3 exact+0 scorers+6 assists+4 motm+1
 2026-12-15 me                     +1    outcome+0 exact+0 scorers+1 assists+0 motm+0
 2026-12-15 leader عبيدة           +2    outcome+0 exact+0 scorers+1 assists+1 motm+0
 2026-12-16 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
@@ -30,3 +28,5 @@
 2026-12-19 leader عبيدة           +15   outcome+6 exact+0 scorers+6 assists+3 motm+0
 2026-12-20 me                     +32   outcome+12 exact+6 scorers+7 assists+3 motm+4
 2026-12-20 leader عبيدة           +27   outcome+15 exact+0 scorers+6 assists+4 motm+2
+2026-12-21 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
+2026-12-21 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0

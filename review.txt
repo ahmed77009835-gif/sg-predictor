@@ -1,18 +1,18 @@
-# prediction review - 2026-12-20 23:28 (last 45 days, 108 of your predictions)
+# prediction review - 2026-12-21 00:29 (last 45 days, 104 of your predictions)
 
-outcome correct: 55/108 = 51%   exact: 8/108 = 7%   man of match: 16/108 = 15%
-draws: predicted 4/108 (4%), real 31/108 (29%)
+outcome correct: 52/104 = 50%   exact: 8/104 = 8%   man of match: 15/104 = 14%
+draws: predicted 4/104 (4%), real 31/104 (30%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.07-1.83 (total 3.91), real 1.88-1.65 (total 3.53)
-picked winner but it went the other way / draw: 49 (of these ended in a draw: 31)
-when we predicted a 1-goal win, the match was a draw 17/41 (41%)
+avg goals: predicted 2.12-1.83 (total 3.94), real 1.87-1.64 (total 3.51)
+picked winner but it went the other way / draw: 48 (of these ended in a draw: 31)
+when we predicted a 1-goal win, the match was a draw 17/40 (42%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: UEFA Champions League 11/27, Premier League 12/29, La Liga 19/26, Serie A 13/26
-teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/8, Chelsea 1/6, Aston Villa 1/3, Borussia Dortmund 1/3, FC Porto 1/3, Leeds 1/3, AS Roma 3/8
+outcome by competition: Premier League 12/29, La Liga 19/26, Serie A 13/26, UEFA Champions League 8/23
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Aston Villa 1/3, Leeds 1/3, Arsenal 3/9, Manchester City 3/9, AS Roma 3/8
 
 # who wins man of the match (all finished games)
-position: Midfielder 55%, Attacker 30%, Defender 12%, Goalkeeper 4%
-team: winner 69%, draw 28%, loser 3%
+position: Midfielder 54%, Attacker 30%, Defender 12%, Goalkeeper 4%
+team: winner 68%, draw 29%, loser 3%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
 2026-12-20 Arsenal v Manchester United: 3-1 -> 3-2 ok | Kai Havertz / Bruno Fernandes
@@ -26,7 +26,7 @@ team: winner 69%, draw 28%, loser 3%
 2026-12-18 Lecce v Inter: 1-3 -> 1-5 ok | Lautaro Martínez / N. Barella
 2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceição / I. Touré
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
-2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
+2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | Rasmus Hojlund / S. McTominay
 2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / J. Mateta
 2026-12-13 Deportivo La Coruna v Athletic Club: 2-3 -> 1-1 WRONG | Oihan Sancet / B. Nsongo
 2026-12-13 Inter v Torino: 3-1 -> 3-3 WRONG | Lautaro Martínez / Lautaro Martínez
