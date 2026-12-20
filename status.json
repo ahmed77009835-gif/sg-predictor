@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:22:18.898123+00:00",
+ "updated": "2026-12-20T18:25:24.447889+00:00",
  "matches": [
   {
    "id": "920",
@@ -261,7 +261,7 @@
    "away_ar": "مانشستر يونايتد",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-20T16:30:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-20T16:16:55.940050+00:00",
    "pick": {
     "score": "3-1",
@@ -296,24 +296,9 @@
     ],
     "motm": "Kai Havertz"
    },
-   "result": null,
+   "result": "3-2",
    "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [
-     {
-      "player_id": "31",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "110",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "points": null
   },
   {
    "id": "915",
@@ -463,73 +448,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1202,
+   "points": 1207,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1111,
+   "points": 1117,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1105,
+   "points": 1113,
    "me": false
   },
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1098,
+   "points": 1104,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1092,
+   "points": 1096,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1072,
+   "points": 1079,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1061,
+   "points": 1070,
    "me": false
   },
   {
    "rank": 8,
    "name": "مفيد",
-   "points": 1058,
+   "points": 1062,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1035,
+   "points": 1043,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1006,
+   "points": 1011,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 982,
+   "points": 987,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 916,
+   "points": 921,
    "me": false
   },
   {
