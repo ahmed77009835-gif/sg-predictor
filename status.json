@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:10:26.586639+00:00",
+ "updated": "2026-12-20T06:25:31.078689+00:00",
  "matches": [
   {
    "id": "920",
@@ -64,13 +64,13 @@
     "scorers": [
      "E. Haaland",
      "E. Haaland",
-     "A. Semenyo",
-     "S. Thomas"
+     "Antoine Semenyo",
+     "Sorba Thomas"
     ],
     "assists": [
      "J. Doku",
      "J. Doku",
-     "E. Fernández",
+     "Enzo Fernández",
      "R. Slater"
     ],
     "motm": "E. Haaland"
@@ -150,16 +150,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "A. Isak",
+     "Alexander Isak",
      "C. Gakpo",
      "D. Solanke"
     ],
     "assists": [
-     "F. Wirtz",
-     "D. Szoboszlai",
+     "Florian Wirtz",
+     "Dominik Szoboszlai",
      "J. Maddison"
     ],
-    "motm": "F. Wirtz"
+    "motm": "Florian Wirtz"
    },
    "result": "2-1",
    "real_motm": "C. Gakpo",
@@ -194,18 +194,18 @@
     "score": "1-2",
     "scorers": [
      "Ante Budimir",
-     "G. Mikautadze",
+     "Georges Mikautadze",
      "Ayoze Pérez"
     ],
     "assists": [
-     "R. Garcia",
+     "Rubén García",
      "Alberto Moleiro",
-     "N. Pépé"
+     "Nicolas Pépé"
     ],
-    "motm": "G. Mikautadze"
+    "motm": "Georges Mikautadze"
    },
    "result": "1-3",
-   "real_motm": "G. Mikautadze",
+   "real_motm": "Georges Mikautadze",
    "points": null
   },
   {
@@ -281,21 +281,21 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Raphinha",
-     "Raphinha",
-     "Fermín",
+     "Raphael Dias Belloli",
+     "Raphael Dias Belloli",
+     "Fermín López",
      "Mikel Oyarzabal"
     ],
     "assists": [
-     "Dani Olmo",
-     "A. Gordon",
-     "Raphinha",
+     "Daniel Olmo Carvajal",
+     "Anthony Gordon",
+     "Raphael Dias Belloli",
      "Takefusa Kubo"
     ],
-    "motm": "Raphinha"
+    "motm": "Raphael Dias Belloli"
    },
    "result": "3-0",
-   "real_motm": "Raphinha",
+   "real_motm": "Raphael Dias Belloli",
    "points": null
   },
   {
