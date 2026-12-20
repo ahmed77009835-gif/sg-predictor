@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:20:07.871260+00:00",
+ "updated": "2026-12-20T00:35:11.686742+00:00",
  "matches": [
   {
    "id": "920",
@@ -15,7 +15,7 @@
    "site": {
     "score": "1-3",
     "scorers": [
-     "Willem Geubbels",
+     "W. Geubbels",
      "Lautaro Martínez",
      "Lautaro Martínez",
      "F. Esposito"
@@ -64,13 +64,13 @@
     "scorers": [
      "E. Haaland",
      "E. Haaland",
-     "Antoine Semenyo",
-     "Sorba Thomas"
+     "A. Semenyo",
+     "S. Thomas"
     ],
     "assists": [
      "J. Doku",
      "J. Doku",
-     "Enzo Fernández",
+     "E. Fernández",
      "R. Slater"
     ],
     "motm": "E. Haaland"
@@ -114,7 +114,7 @@
     "assists": [
      "C. Pulišić",
      "L. Modrić",
-     "Nico Paz"
+     "N. Paz"
     ],
     "motm": "C. Pulišić"
    },
@@ -150,16 +150,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Alexander Isak",
+     "A. Isak",
      "C. Gakpo",
-     "Dominic Solanke"
+     "D. Solanke"
     ],
     "assists": [
-     "Florian Wirtz",
-     "Dominik Szoboszlai",
-     "James Maddison"
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "J. Maddison"
     ],
-    "motm": "Florian Wirtz"
+    "motm": "F. Wirtz"
    },
    "result": "2-1",
    "real_motm": "C. Gakpo",
@@ -198,9 +198,9 @@
      "Ayoze Pérez"
     ],
     "assists": [
-     "Rubén García",
+     "R. Garcia",
      "Alberto Moleiro",
-     "Nicolas Pépé"
+     "N. Pépé"
     ],
     "motm": "G. Mikautadze"
    },
@@ -236,16 +236,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Donyell Malen",
-     "Paulo Dybala",
-     "Nick Woltemade"
+     "D. Malen",
+     "P. Dybala",
+     "N. Woltemade"
     ],
     "assists": [
-     "Matias Soule",
-     "Paulo Dybala",
-     "Francisco Conceicao"
+     "M. Soulé",
+     "P. Dybala",
+     "Francisco Conceição"
     ],
-    "motm": "Donyell Malen"
+    "motm": "D. Malen"
    },
    "result": "0-3",
    "real_motm": "R. Kolo Muani",
@@ -283,12 +283,12 @@
     "scorers": [
      "Raphinha",
      "Raphinha",
-     "Fermín López",
+     "Fermín",
      "Mikel Oyarzabal"
     ],
     "assists": [
-     "Daniel Olmo Carvajal",
-     "Anthony Gordon",
+     "Dani Olmo",
+     "A. Gordon",
      "Raphinha",
      "Takefusa Kubo"
     ],
