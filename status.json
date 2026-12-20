@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:28:07.673690+00:00",
+ "updated": "2026-12-20T19:31:16.196976+00:00",
  "matches": [
   {
    "id": "920",
@@ -308,8 +308,8 @@
    "away_ar": "نابولي",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-20T19:45:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-20T19:31:12.898800+00:00",
    "pick": {
     "score": "2-1",
     "scorers": [
@@ -326,10 +326,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-1",
+    "scorers": [
+     "N. Krstović",
+     "C. De Ketelaere",
+     "R. Højlund"
+    ],
+    "assists": [
+     "C. De Ketelaere",
+     "N. Zalewski",
+     "M. Politano"
+    ],
+    "motm": "C. De Ketelaere"
    },
    "result": null,
    "real_motm": null,
