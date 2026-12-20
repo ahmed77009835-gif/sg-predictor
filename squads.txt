@@ -1,16 +1,16 @@
-# updated 2026-12-20 20:10 (local time)
+# updated 2026-12-20 20:13 (local time)
 
 ### Arsenal v Manchester United  [Premier League]  Sun 20/12 20:30
-Arsenal
-  Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Mikel Merino, N. Madueke, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: Martín Zubimendi (Muscle Injury), B. Saka (Thigh Injury)
-Manchester United
-  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), C. Baleba (Thigh Injury), B. Šeško (Leg Injury), Matheus Cunha (Injury)
+Arsenal  (OFFICIAL LINEUP OUT)
+  Attacker: K. Havertz *XI, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães *XI, C. Tzolis *XI, D. Rice *XI, E. Eze, M. Ødegaard *XI, Martín Zubimendi, Mikel Merino, N. Madueke *XI
+  Defender: B. White *XI, E. Konsa *XI, Gabriel Magalhães *XI, J. Timber, P. Hincapié *XI, R. Calafiori, W. Saliba
+  OUT: I. Meslier (Not in official match squad), J. Porter (Not in official match squad), K. Ranson (Not in official match squad), B. Clarke (Not in official match squad), Cristhian Mosquera (Not in official match squad), M. Lewis-Skelly (Not in official match squad), M. Salmon (Not in official match squad), M. Washington (Not in official match squad), I. Ibrahim (Not in official match squad), Louie George Copley (Not in official match squad), M. Hashi (Not in official match squad), T. Julienne (Not in official match squad), A. Annous (Not in official match squad), B. Saka (Thigh Injury), C. O’Neill (Not in official match squad), L. Martin (Not in official match squad)
+Manchester United  (OFFICIAL LINEUP OUT)
+  Attacker: A. Diallo, J. Zirkzee, M. Rashford *XI, Matheus Cunha, S. Lacey
+  Midfielder: Andrey Santos *XI, B. Mbeumo *XI, Bruno Fernandes *XI, K. Mainoo *XI, M. Mount *XI, Y. Tielemans
+  Defender: A. Heaven, Diogo Dalot *XI, H. Maguire *XI, L. Shaw *XI, N. Mazraoui *XI, P. Dorgu, R. Munro
+  OUT: Dermot William Mee (Not in official match squad), T. Heaton (Not in official match squad), Daniel Armer (Not in official match squad), H. Amass (Not in official match squad), J. Kamason (Not in official match squad), L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), C. Baleba (Thigh Injury), J. Fletcher (Not in official match squad), J. Thwaites (Not in official match squad), T. Fletcher (Not in official match squad), B. Šeško (Leg Injury), J. Gabriel (Not in official match squad), T. Thompson (Not in official match squad), T. Thompson (Not in official match squad), E. Kana-Biyik (Not in official match squad), J. Sancho (Not in official match squad), S. Koné (Not in official match squad)
 
 ### Atalanta v Napoli  [Serie A]  Sun 20/12 23:45
 Atalanta
