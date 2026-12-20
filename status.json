@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:30:21.624032+00:00",
+ "updated": "2026-12-20T21:45:25.598046+00:00",
  "matches": [
   {
    "id": "155",
@@ -277,7 +277,7 @@
    "away_ar": "نابولي",
    "comp": "الدوري الإيطالي",
    "kickoff": "2026-12-20T19:45:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-20T19:31:12.898800+00:00",
    "pick": {
     "score": "2-1",
@@ -308,35 +308,9 @@
     ],
     "motm": "Charles De Ketelaere"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 4,
-    "scorers": [
-     {
-      "player_id": "1694",
-      "goals": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1465",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": [
-     {
-      "player_id": "1691",
-      "assists": 1,
-      "points": 1
-     },
-     {
-      "player_id": "1468",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "result": "2-2",
+   "real_motm": "S. McTominay",
+   "points": null
   },
   {
    "id": "547",
@@ -371,13 +345,13 @@
      "Z. Eddahchouri",
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius Júnior"
+     "Vinícius"
     ],
     "assists": [
      "Mario Soriano",
      "Arda Güler",
-     "J. Bellingham",
-     "Vinícius Júnior"
+     "Jude Bellingham",
+     "Vinícius"
     ],
     "motm": "Kylian Mbappé"
    },
@@ -477,73 +451,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1207,
+   "points": 1217,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1117,
+   "points": 1121,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1113,
+   "points": 1118,
    "me": false
   },
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1104,
+   "points": 1108,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1096,
+   "points": 1100,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1079,
+   "points": 1082,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1070,
+   "points": 1074,
    "me": false
   },
   {
    "rank": 8,
    "name": "مفيد",
-   "points": 1062,
+   "points": 1073,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1043,
+   "points": 1046,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1011,
+   "points": 1015,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 987,
+   "points": 990,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 921,
+   "points": 926,
    "me": false
   },
   {
