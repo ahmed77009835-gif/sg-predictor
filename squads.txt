@@ -1,16 +1,4 @@
-# updated 2026-12-20 23:43 (local time)
-
-### Atalanta v Napoli  [Serie A]  Sun 20/12 23:45  (you predicted)
-Atalanta  (OFFICIAL LINEUP OUT)
-  Attacker: G. Scamacca, J. Rowe, K. Sulemana, N. Krstović *XI
-  Midfielder: C. De Ketelaere *XI, E. Elmas *XI, F. Kessié *XI, G. Gaetano, L. Samardžić, Mario Pasalic *XI, N. Zalewski *XI, Éderson
-  Defender: D. Zappacosta *XI, G. Scalvini *XI, L. Bernasconi, O. Kossounou, R. Bellanova *XI, R. ObriÄ, S. Kolašinac, T. Kristensen *XI
-  OUT: M. Carnesecchi (Knee Injury), M. Sonzogni (Not in official match squad), T. Pompei (Not in official match squad), I. Isoa (Not in official match squad), J. Idele (Not in official match squad), Jacopo Mirra (Not in official match squad), M. Plaia (Not in official match squad), D. K. Pounga (Not in official match squad), F. Steffanoni (Not in official match squad), S. Levak (Not in official match squad), G. Raspadori (Muscle Injury)
-Napoli  (OFFICIAL LINEUP OUT)
-  Attacker: Alisson Santos, David Neres, R. Højlund *XI
-  Midfielder: A. Zambo Anguissa, B. Gilmour *XI, C. Favasuli *XI, G. Di Lorenzo *XI, M. Politano *XI, N. Lang *XI, S. Lobotka, S. McTominay *XI
-  Defender: B. Badiashile *XI, L. Spinazzola, Luca Marianucci, M. Olivera *XI, Rafa Marín *XI
-  OUT: A. Meret (Back Injury), C. Pugliese (Not in official match squad), D. Spinelli (Not in official match squad), A. Rrahmani (Inactive), C. Lieto (Not in official match squad), Nikita Melnyk (Not in official match squad), S. Beukema (Muscle Injury), A. Chiummariello (Not in official match squad), A. Vergara (Injury), F. Barido (Not in official match squad), Giovane (Muscle Injury), K. De Bruyne (Ankle Injury), L. Lucca (Inactive), M. Pereyra (Not in official match squad), G. Ambrosino (Not in official match squad), G. Vigliotti (Not in official match squad), G. Vigliotti (Not in official match squad), L. D'Avino (Not in official match squad), P. Marranzino (Not in official match squad)
+# updated 2026-12-20 23:46 (local time)
 
 ### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
 Deportivo La Coruna  (OFFICIAL LINEUP OUT)
