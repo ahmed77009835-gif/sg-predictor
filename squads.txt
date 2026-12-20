@@ -1,16 +1,4 @@
-# updated 2026-12-20 19:14 (local time)
-
-### Celta Vigo v Atletico Madrid  [La Liga]  Sun 20/12 19:15  (you predicted)
-Celta Vigo  (OFFICIAL LINEUP OUT)
-  Attacker: C. Driouech, Ferran Jutglà, Hugo González, Hugo Álvarez *XI, J. El Abdellaoui, Pablo Durán *XI, W. Swedberg, Ángel Arcos *XI
-  Midfielder: A. Kibet, Andrés Antañón, Hugo Burcio *XI, I. Moriba *XI, Javi Rueda *XI, Miguel Román, Sergio Carreira *XI
-  Defender: A. Faye, C. Starfelt *XI, Javi Galán, Javi Rodríguez *XI, Marcos Alonso, Yoel Lago *XI
-  OUT: Iván Villar (Not in official match squad), A. Nunez (Surgery), S. Caceres (Hamstring Injury), A. Febas (Red Card), H. Burcio (Not in official match squad), B. Iglesias (Injury), G. Miller (Not in official match squad), I. Aspas (Muscle Injury), Vladimir Silva (Not in official match squad)
-Atletico Madrid  (OFFICIAL LINEUP OUT)
-  Attacker: Arnau Ortiz *XI, J. David, Lee Kang-In *XI
-  Midfielder: G. Simeone *XI, J. Cardoso *XI, J. Castillo, Koke *XI, O. Vargas, Pablo Barrios *XI, Rodrigo Mendoza
-  Defender: C. Romero *XI, D. Hancko *XI, Dani MartÃ­nez, Marc Pubill, Marcos Llorente *XI, R. Hueso, Robin Le Normand, Álex Grimaldo *XI
-  OUT: A. Yaakobishvili (Not in official match squad), Javier Gil (Not in official match squad), M. Llorente (Not in official match squad), M. Hjulmand (Thigh Injury), A. Baena (Groin Injury), A. Lookman (Knee Injury), A. Sorloth (Calf Injury), J. Alvarez (Foot Injury), Marc Domenech (Not in official match squad), Sergio Esteban (Not in official match squad), Carlos Giménez (Not in official match squad), D. Munoz (Not in official match squad), O. Bazaga (Not in official match squad), Pablo Pérez (Not in official match squad)
+# updated 2026-12-20 19:17 (local time)
 
 ### Arsenal v Manchester United  [Premier League]  Sun 20/12 20:30
 Arsenal
