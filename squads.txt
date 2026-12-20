@@ -1,11 +1,11 @@
-# updated 2026-12-20 10:09 (local time)
+# updated 2026-12-20 11:10 (local time)
 
 ### Celta Vigo v Atletico Madrid  [La Liga]  Sun 20/12 19:15
 Celta Vigo
-  Attacker: Borja Iglesias, C. Driouech, Ferran Jutglà, G. Miller, Hugo González, Hugo Álvarez, J. El Abdellaoui, Pablo Durán, Vladimir Silva, W. Swedberg, Ángel Arcos
+  Attacker: C. Driouech, Ferran Jutglà, G. Miller, Hugo González, Hugo Álvarez, J. El Abdellaoui, Pablo Durán, Vladimir Silva, W. Swedberg, Ángel Arcos
   Midfielder: Andrés Antañón, H. Burcio, Hugo Burcio, I. Moriba, Javi Galán, Javi Rueda, Miguel Román
   Defender: A. Faye, C. Starfelt, Javi Rodríguez, Marcos Alonso, Sergio Carreira, Yoel Lago
-  OUT: S. Cáceres (Hamstring Injury), Álvaro Núñez (Surgery), Aleix Febas (Red Card), Iago Aspas (Muscle Injury)
+  OUT: S. Cáceres (Hamstring Injury), Álvaro Núñez (Surgery), Aleix Febas (Red Card), Borja Iglesias (Injury), Iago Aspas (Muscle Injury)
 Atletico Madrid
   Attacker: Jonathan David, Marc Domenech, Sergio Esteban
   Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, Lee Kang-In, Marcos Llorente, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
@@ -38,10 +38,10 @@ Napoli
 
 ### Deportivo La Coruna v Real Madrid  [La Liga]  Mon 21/12 00:00
 Deportivo La Coruna
-  Attacker: Alvaro Fraga, B. Nsongo, Kevin Sánchez, Luismi Cruz, Mario Soriano, Martín Ochoa
-  Midfielder: Adama Traoré, David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Riki Rodríguez, Rubén, Yayo
+  Attacker: B. Nsongo, Kevin Sánchez, Luismi Cruz, Mario Soriano, Martín Ochoa, Z. Eddahchouri
+  Midfielder: Adama Traoré, David Mella, Diego Villares, Jonathan Asp Jensen, L. Amatucci, Marc Casadó, Peke, Riki Rodríguez, Rubén, Yayo
   Defender: Adrià Alti, Angeliño, Arnau Comas, Dani Barcia, F. Fons, G. Quagliata, L. Noubi, Miguel Loureiro, Q. Teijo, S. Fernandez, Ximo Navarro
-  OUT: B. Ede (Hamstring Injury), J. Giménez (Yellow Cards), Noé (Thigh Injury), Peke (Knock), P. Aubameyang (Injury), Z. Eddahchouri (Hamstring Injury)
+  OUT: B. Ede (Hamstring Injury), J. Giménez (Yellow Cards), Noé (Thigh Injury), P. Aubameyang (Injury)
 Real Madrid
   Attacker: A. Ciria, Carlos Espí, Daniel Yañez, Kylian Mbappé, Y. Diomande
   Midfielder: A. Güler, Bernardo Silva, Brahim Díaz, E. Camavinga, Endrick, J. Bellingham, J. Cestero Sancho, Sergio Martínez, T. Alexander-Arnold, Thiago Pitarch, Vinícius Júnior
