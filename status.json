@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:30:28.978346+00:00",
+ "updated": "2026-12-20T17:45:35.018772+00:00",
  "matches": [
   {
    "id": "920",
@@ -283,7 +283,7 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "K. Havertz",
+     "Kai Havertz",
      "V. Gyökeres",
      "N. Madueke",
      "Bruno Fernandes"
@@ -294,13 +294,18 @@
      "D. Rice",
      "B. Mbeumo"
     ],
-    "motm": "K. Havertz"
+    "motm": "Kai Havertz"
    },
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 2,
     "scorers": [
+     {
+      "player_id": "31",
+      "goals": 1,
+      "points": 1
+     },
      {
       "player_id": "110",
       "goals": 1,
