@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:00:59.933742+00:00",
+ "updated": "2026-12-20T18:16:06.599984+00:00",
  "matches": [
   {
    "id": "920",
@@ -285,14 +285,14 @@
     "scorers": [
      "Kai Havertz",
      "V. Gyökeres",
-     "N. Madueke",
+     "Noni Madueke",
      "Bruno Fernandes"
     ],
     "assists": [
-     "M. Ødegaard",
-     "M. Ødegaard",
+     "Martin Odegaard",
+     "Martin Odegaard",
      "D. Rice",
-     "B. Mbeumo"
+     "Bryan Mbeumo"
     ],
     "motm": "Kai Havertz"
    },
@@ -463,25 +463,25 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1201,
+   "points": 1202,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1110,
+   "points": 1111,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1104,
+   "points": 1105,
    "me": false
   },
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1097,
+   "points": 1098,
    "me": false
   },
   {
@@ -493,13 +493,13 @@
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1071,
+   "points": 1072,
    "me": false
   },
   {
    "rank": 7,
    "name": "محمد أبو روميه",
-   "points": 1060,
+   "points": 1061,
    "me": false
   },
   {
@@ -511,25 +511,25 @@
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1033,
+   "points": 1035,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1004,
+   "points": 1006,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 980,
+   "points": 982,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 914,
+   "points": 916,
    "me": false
   },
   {
