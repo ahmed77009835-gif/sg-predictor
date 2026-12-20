@@ -1,16 +1,16 @@
-# updated 2026-12-20 18:46 (local time)
+# updated 2026-12-20 18:49 (local time)
 
 ### Celta Vigo v Atletico Madrid  [La Liga]  Sun 20/12 19:15
-Celta Vigo
-  Attacker: C. Driouech, Ferran Jutglà, G. Miller, Hugo González, Hugo Álvarez, J. El Abdellaoui, Pablo Durán, Vladimir Silva, W. Swedberg, Ángel Arcos
-  Midfielder: Andrés Antañón, H. Burcio, Hugo Burcio, I. Moriba, Javi Galán, Javi Rueda, Miguel Román
-  Defender: A. Faye, C. Starfelt, Javi Rodríguez, Marcos Alonso, Sergio Carreira, Yoel Lago
-  OUT: S. Cáceres (Hamstring Injury), Álvaro Núñez (Surgery), Aleix Febas (Red Card), Borja Iglesias (Injury), Iago Aspas (Muscle Injury)
-Atletico Madrid
-  Attacker: Jonathan David, Marc Domenech, Sergio Esteban
-  Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, Lee Kang-In, Marcos Llorente, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
-  Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, R. Hueso, Robin Le Normand
-  OUT: Morten Hjulmand (Thigh Injury), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury), Julián Álvarez (Foot Injury)
+Celta Vigo  (OFFICIAL LINEUP OUT)
+  Attacker: C. Driouech, Ferran Jutglà, Hugo González, Hugo Álvarez *XI, J. El Abdellaoui, Pablo Durán *XI, W. Swedberg, Ángel Arcos *XI
+  Midfielder: A. Kibet, Andrés Antañón, Hugo Burcio *XI, I. Moriba *XI, Javi Rueda *XI, Miguel Román, Sergio Carreira *XI
+  Defender: A. Faye, C. Starfelt *XI, Javi Galán, Javi Rodríguez *XI, Marcos Alonso, Yoel Lago *XI
+  OUT: Iván Villar (Not in official match squad), S. Cáceres (Hamstring Injury), Álvaro Núñez (Surgery), Aleix Febas (Red Card), H. Burcio (Not in official match squad), Borja Iglesias (Injury), G. Miller (Not in official match squad), Iago Aspas (Muscle Injury), Vladimir Silva (Not in official match squad)
+Atletico Madrid  (OFFICIAL LINEUP OUT)
+  Attacker: Arnau Ortiz *XI, J. David, Lee Kang-In *XI
+  Midfielder: G. Simeone *XI, J. Cardoso *XI, J. Castillo, Koke *XI, O. Vargas, Pablo Barrios *XI, Rodrigo Mendoza
+  Defender: C. Romero *XI, D. Hancko *XI, Dani MartÃ­nez, Marc Pubill, Marcos Llorente *XI, R. Hueso, Robin Le Normand, Álex Grimaldo *XI
+  OUT: A. Yaakobishvili (Not in official match squad), Javier Gil (Not in official match squad), M. Llorente (Not in official match squad), Morten Hjulmand (Thigh Injury), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury), Julián Álvarez (Foot Injury), Marc Domenech (Not in official match squad), Sergio Esteban (Not in official match squad), Carlos Giménez (Not in official match squad), D. Munoz (Not in official match squad), O. Bazaga (Not in official match squad), Pablo Pérez (Not in official match squad)
 
 ### Arsenal v Manchester United  [Premier League]  Sun 20/12 20:30
 Arsenal
