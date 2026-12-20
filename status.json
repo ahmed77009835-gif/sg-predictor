@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:00:18.123351+00:00",
+ "updated": "2026-12-20T17:15:22.164869+00:00",
  "matches": [
   {
    "id": "920",
@@ -218,7 +218,7 @@
    "away_ar": "أتلتيكو مدريد",
    "comp": "الدوري الإسباني",
    "kickoff": "2026-12-20T15:15:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-20T15:01:48.867148+00:00",
    "pick": {
     "score": "1-2",
@@ -249,8 +249,8 @@
     ],
     "motm": "Jonathan David"
    },
-   "result": null,
-   "real_motm": null,
+   "result": "0-2",
+   "real_motm": "Marcos Llorente",
    "points": null
   },
   {
@@ -448,25 +448,25 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1197,
+   "points": 1200,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1103,
+   "points": 1109,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1100,
+   "points": 1103,
    "me": false
   },
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1093,
+   "points": 1096,
    "me": false
   },
   {
@@ -478,31 +478,31 @@
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1066,
+   "points": 1069,
    "me": false
   },
   {
    "rank": 7,
+   "name": "محمد أبو روميه",
+   "points": 1058,
+   "me": false
+  },
+  {
+   "rank": 8,
    "name": "مفيد",
    "points": 1056,
    "me": false
   },
   {
-   "rank": 8,
-   "name": "محمد أبو روميه",
-   "points": 1054,
-   "me": false
-  },
-  {
    "rank": 9,
    "name": "بشير",
-   "points": 1028,
+   "points": 1031,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 999,
+   "points": 1002,
    "me": true
   },
   {
@@ -514,7 +514,7 @@
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 909,
+   "points": 912,
    "me": false
   },
   {
