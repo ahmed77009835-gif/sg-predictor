@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:25:31.078689+00:00",
+ "updated": "2026-12-20T06:40:34.823161+00:00",
  "matches": [
   {
    "id": "920",
@@ -64,13 +64,13 @@
     "scorers": [
      "E. Haaland",
      "E. Haaland",
-     "Antoine Semenyo",
-     "Sorba Thomas"
+     "A. Semenyo",
+     "S. Thomas"
     ],
     "assists": [
      "J. Doku",
      "J. Doku",
-     "Enzo Fernández",
+     "E. Fernández",
      "R. Slater"
     ],
     "motm": "E. Haaland"
@@ -150,16 +150,16 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Alexander Isak",
+     "A. Isak",
      "C. Gakpo",
      "D. Solanke"
     ],
     "assists": [
-     "Florian Wirtz",
-     "Dominik Szoboszlai",
+     "F. Wirtz",
+     "D. Szoboszlai",
      "J. Maddison"
     ],
-    "motm": "Florian Wirtz"
+    "motm": "F. Wirtz"
    },
    "result": "2-1",
    "real_motm": "C. Gakpo",
@@ -194,18 +194,18 @@
     "score": "1-2",
     "scorers": [
      "Ante Budimir",
-     "Georges Mikautadze",
+     "G. Mikautadze",
      "Ayoze Pérez"
     ],
     "assists": [
-     "Rubén García",
+     "R. Garcia",
      "Alberto Moleiro",
-     "Nicolas Pépé"
+     "N. Pépé"
     ],
-    "motm": "Georges Mikautadze"
+    "motm": "G. Mikautadze"
    },
    "result": "1-3",
-   "real_motm": "Georges Mikautadze",
+   "real_motm": "G. Mikautadze",
    "points": null
   },
   {
@@ -248,7 +248,7 @@
     "motm": "D. Malen"
    },
    "result": "0-3",
-   "real_motm": "R. Kolo Muani",
+   "real_motm": "N. Woltemade",
    "points": null
   },
   {
@@ -281,21 +281,21 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Raphael Dias Belloli",
-     "Raphael Dias Belloli",
-     "Fermín López",
+     "Raphinha",
+     "Raphinha",
+     "Fermín",
      "Mikel Oyarzabal"
     ],
     "assists": [
-     "Daniel Olmo Carvajal",
-     "Anthony Gordon",
-     "Raphael Dias Belloli",
+     "Dani Olmo",
+     "A. Gordon",
+     "Raphinha",
      "Takefusa Kubo"
     ],
-    "motm": "Raphael Dias Belloli"
+    "motm": "Raphinha"
    },
    "result": "3-0",
-   "real_motm": "Raphael Dias Belloli",
+   "real_motm": "Raphinha",
    "points": null
   },
   {
