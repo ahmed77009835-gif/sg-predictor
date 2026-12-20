@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:15:17.430215+00:00",
+ "updated": "2026-12-20T21:30:21.624032+00:00",
  "matches": [
   {
    "id": "155",
@@ -298,15 +298,15 @@
     "score": "2-1",
     "scorers": [
      "Nikola Krstović",
-     "C. De Ketelaere",
+     "Charles De Ketelaere",
      "Rasmus Hojlund"
     ],
     "assists": [
-     "C. De Ketelaere",
+     "Charles De Ketelaere",
      "Nicola Zalewski",
      "Matteo Politano"
     ],
-    "motm": "C. De Ketelaere"
+    "motm": "Charles De Ketelaere"
    },
    "result": null,
    "real_motm": null,
@@ -375,7 +375,7 @@
     ],
     "assists": [
      "Mario Soriano",
-     "A. Güler",
+     "Arda Güler",
      "J. Bellingham",
      "Vinícius Júnior"
     ],
@@ -384,15 +384,21 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 3,
     "scorers": [
      {
       "player_id": "1240",
-      "goals": 1,
-      "points": 1
+      "goals": 2,
+      "points": 2
      }
     ],
-    "assists": []
+    "assists": [
+     {
+      "player_id": "1228",
+      "assists": 1,
+      "points": 1
+     }
+    ]
    }
   },
   {
