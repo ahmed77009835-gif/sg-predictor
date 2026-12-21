@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:38:49.538428+00:00",
+ "updated": "2026-12-21T08:54:09.714130+00:00",
  "matches": [
   {
    "id": "155",
@@ -189,21 +189,7 @@
    "kickoff": "2026-12-20T15:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-20T15:01:48.867148+00:00",
-   "pick": {
-    "score": "1-2",
-    "scorers": [
-     "Ferran Jutglà",
-     "Jonathan David",
-     "Giuliano Simeone Baldini"
-    ],
-    "assists": [
-     "Hugo Álvarez",
-     "Lee Kang-In",
-     "Pablo Barrios Rivas"
-    ],
-    "motm": "Jonathan David",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "1-2",
     "scorers": [
@@ -232,23 +218,7 @@
    "kickoff": "2026-12-20T16:30:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-20T16:16:55.940050+00:00",
-   "pick": {
-    "score": "3-1",
-    "scorers": [
-     "K. Havertz",
-     "V. Gyökeres",
-     "N. Madueke",
-     "Bruno Fernandes"
-    ],
-    "assists": [
-     "M. Ødegaard",
-     "D. Rice",
-     "M. Ødegaard",
-     "B. Mbeumo"
-    ],
-    "motm": "K. Havertz",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "3-1",
     "scorers": [
@@ -279,21 +249,7 @@
    "kickoff": "2026-12-20T19:45:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-20T19:31:12.898800+00:00",
-   "pick": {
-    "score": "2-1",
-    "scorers": [
-     "N. Krstović",
-     "C. De Ketelaere",
-     "R. Højlund"
-    ],
-    "assists": [
-     "C. De Ketelaere",
-     "N. Zalewski",
-     "M. Politano"
-    ],
-    "motm": "C. De Ketelaere",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "2-1",
     "scorers": [
@@ -322,23 +278,7 @@
    "kickoff": "2026-12-20T20:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-20T19:46:41.748209+00:00",
-   "pick": {
-    "score": "1-3",
-    "scorers": [
-     "Z. Eddahchouri",
-     "Kylian Mbappé",
-     "Kylian Mbappé",
-     "Vinícius Júnior"
-    ],
-    "assists": [
-     "Mario Soriano",
-     "A. Güler",
-     "J. Bellingham",
-     "Vinícius Júnior"
-    ],
-    "motm": "Kylian Mbappé",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "1-3",
     "scorers": [
@@ -370,16 +310,20 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "2-1",
+    "score": "3-2",
     "scorers": [
-     "M. Rogers",
      "C. Palmer",
-     "N. Jackson"
+     "M. Rogers",
+     "Pedro Neto",
+     "N. Jackson",
+     "J. Manzambi"
     ],
     "assists": [
      "C. Palmer",
      "Pedro Neto",
-     "J.  McGinn"
+     "Estêvão",
+     "J.  McGinn",
+     "I. Maatsen"
     ],
     "motm": "C. Palmer",
     "xi": false
@@ -409,7 +353,7 @@
     "scorers": [
      "I. Williams",
      "Oihan Sancet",
-     "C. Hernández"
+     "A. Ezzalzouli"
     ],
     "assists": [
      "Nico Williams",
