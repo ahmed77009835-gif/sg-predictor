@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-21T14:58:49.099776+00:00",
+ "updated": "2026-12-21T15:13:55.831688+00:00",
  "matches": [
-  {
-   "id": "155",
-   "home": "Manchester City",
-   "away": "Hull City",
-   "home_ar": "مانشستر سيتي",
-   "away_ar": null,
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-19T15:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-19T14:47:08.124667+00:00",
-   "pick": null,
-   "site": {
-    "score": "3-1",
-    "scorers": [
-     "E. Haaland",
-     "E. Haaland",
-     "A. Semenyo",
-     "S. Thomas"
-    ],
-    "assists": [
-     "J. Doku",
-     "J. Doku",
-     "E. Fernández",
-     "R. Slater"
-    ],
-    "motm": "E. Haaland"
-   },
-   "result": "2-1",
-   "real_motm": "E. Haaland",
-   "points": null
-  },
   {
    "id": "912",
    "home": "AC Milan",
