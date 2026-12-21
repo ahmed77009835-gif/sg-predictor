@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:17:34.494538+00:00",
+ "updated": "2026-12-21T00:32:38.568434+00:00",
  "matches": [
   {
    "id": "155",
@@ -104,12 +104,12 @@
    "site": {
     "score": "1-2",
     "scorers": [
-     "A. Budimir",
+     "Ante Budimir",
      "G. Mikautadze",
      "Ayoze Pérez"
     ],
     "assists": [
-     "Rubén García",
+     "R. Garcia",
      "Alberto Moleiro",
      "N. Pépé"
     ],
@@ -171,7 +171,7 @@
      "Dani Olmo",
      "A. Gordon",
      "Raphinha",
-     "T. Kubo"
+     "Takefusa Kubo"
     ],
     "motm": "Raphinha"
    },
@@ -207,14 +207,14 @@
    "site": {
     "score": "1-2",
     "scorers": [
-     "Ferran Jutglà",
+     "F. Jutgla",
      "Jonathan David",
-     "G. Simeone"
+     "Giuliano Simeone Baldini"
     ],
     "assists": [
-     "Hugo Alvarez Antunez",
+     "H. Alvarez",
      "Lee Kang-In",
-     "Pablo Barrios"
+     "Pablo Barrios Rivas"
     ],
     "motm": "Jonathan David"
    },
@@ -252,18 +252,18 @@
    "site": {
     "score": "3-1",
     "scorers": [
-     "Kai Havertz",
+     "K. Havertz",
      "V. Gyökeres",
-     "Noni Madueke",
+     "N. Madueke",
      "Bruno Fernandes"
     ],
     "assists": [
-     "Martin Odegaard",
-     "Martin Odegaard",
+     "M. Ødegaard",
+     "M. Ødegaard",
      "D. Rice",
-     "Bryan Mbeumo"
+     "B. Mbeumo"
     ],
-    "motm": "Kai Havertz"
+    "motm": "K. Havertz"
    },
    "result": "3-2",
    "real_motm": "Bruno Fernandes",
@@ -298,15 +298,15 @@
     "score": "2-1",
     "scorers": [
      "Nikola Krstović",
-     "Charles De Ketelaere",
+     "C. De Ketelaere",
      "Rasmus Hojlund"
     ],
     "assists": [
-     "Charles De Ketelaere",
-     "Nicola Zalewski",
+     "C. De Ketelaere",
+     "N. Zalewski",
      "Matteo Politano"
     ],
-    "motm": "Charles De Ketelaere"
+    "motm": "C. De Ketelaere"
    },
    "result": "2-2",
    "real_motm": "S. McTominay",
@@ -345,13 +345,13 @@
      "Z. Eddahchouri",
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius"
+     "Vinícius Júnior"
     ],
     "assists": [
-     "Mario Soriano",
-     "Arda Güler",
-     "Jude Bellingham",
-     "Vinícius"
+     "M. Soriano",
+     "A. Güler",
+     "J. Bellingham",
+     "Vinícius Júnior"
     ],
     "motm": "Kylian Mbappé"
    },
