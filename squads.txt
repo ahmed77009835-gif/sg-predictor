@@ -1,25 +1,25 @@
-# updated 2026-12-21 22:17 (local time)
+# updated 2026-12-21 22:32 (local time)
 
 ### Chelsea v Aston Villa  [Premier League]  Tue 22/12 00:00
 Chelsea
-  Attacker: D. Welbeck, Estêvão, J. Bynoe-Gittens, João Pedro
+  Attacker: D. Welbeck, Estêvão, João Pedro
   Midfielder: C. Palmer, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
   Defender: Denner, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
-  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), R. James (Knee Injury), E. Emegha (Hamstring Injury)
+  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), R. James (Knee Injury), E. Emegha (Hamstring Injury), J. Gittens (Ankle Injury)
 Aston Villa
-  Attacker: Alysson Edward, Brian Madjo, George Hemmings, N. Jackson, T. Abraham, T. Mulley
-  Midfielder: B. Kamara, E. Buendía, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, R. Barkley, R. Fortes
-  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
-  OUT: V. Lindelöf (Muscle Injury), L. Goretzka (Muscle Injury), A. Garnacho (Loan Agreement)
+  Attacker: Alysson, Brian Madjo, G. Hemmings, N. Jackson, T. Abraham, T. Mulley
+  Midfielder: B. Kamara, E. Buendia, I. Mbaye, J. Jimoh, J. Manzambi, J. McGinn, João Gomes, L. Bogarde, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, M. Cissé, M. Ruggeri, Matty Cash, P. Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
+  OUT: V. Lindelof (Muscle Injury), L. Goretzka (Muscle Injury), A. Garnacho (Loan Agreement)
 
 ### Athletic Club v Real Betis  [La Liga]  Tue 22/12 00:00
 Athletic Club
   Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, I. Williams, Maroan Sannadi, Nico Serrano, Peio Canales, T. Vizcay, Álex Berenguer, Álvaro Djaló
   Midfielder: Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Nico Williams, Oihan Sancet, Robert Navarro, Ruíz de Galarreta, S. Sanchez
   Defender: Aitor Paredes, Alejandro Rego, Aymeric Laporte, B. Larrea, Dani Vivian, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yuri
-  OUT: Yeray (Calf Injury), Gorka Guruzeta (Knee Injury - ACL)
+  OUT: Y. Alvarez (Calf Injury), G. Guruzeta (Knee Injury - ACL)
 Real Betis
-  Attacker: B. Alonso, C. Hernández, Iker Losada, Rodrigo Marina, T. Parrott
-  Midfielder: A. Ezzalzouli, Aitor Ruibal, F. Bernal, Isco, Ivan Corralejo, J. A. Morante, Marc Roca, N. Deossa, Ricardo Fúnez, Rodrigo Riquelme, Álvaro Fidalgo
-  Defender: Diego Llorente, Fran García, Héctor Bellerín, Junior Firpo, Marc Bartra, Natan, Ángel Ortiz
-  OUT: V. Gómez (Back Injury), Antony (Muscle Injury), Dani Ceballos (Muscle Injury), G. Lo Celso (Knee Injury), Pablo Fornals (Muscle Injury)
+  Attacker: B. Alonso, C. Hernandez, Iker Losada, Rodrigo Marina, T. Parrott
+  Midfielder: A. Ezzalzouli, Aitor Ruibal, F. Bernal, Isco, Ivan Corralejo, J. A. Morante, Marc Roca, N. Deossa, R. Riquelme, Ricardo Fúnez, Álvaro Fidalgo
+  Defender: A. Ortiz, Diego Llorente, Fran García, Héctor Bellerín, J. Firpo, Marc Bartra, Natan
+  OUT: V. Gomez (Back Injury), Antony (Muscle Injury), D. Ceballos (Muscle Injury), G. Lo Celso (Knee Injury), P. Fornals (Muscle Injury)
