@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-22T15:00:30.659625+00:00",
+ "updated": "2026-12-22T15:15:35.169333+00:00",
  "matches": [
-  {
-   "id": "545",
-   "home": "Celta Vigo",
-   "away": "Atletico Madrid",
-   "home_ar": null,
-   "away_ar": "أتلتيكو مدريد",
-   "comp": "الدوري الإسباني",
-   "kickoff": "2026-12-20T15:15:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-20T15:01:48.867148+00:00",
-   "pick": null,
-   "site": {
-    "score": "1-2",
-    "scorers": [
-     "Ferran Jutglà",
-     "Jonathan David",
-     "Giuliano Simeone Baldini"
-    ],
-    "assists": [
-     "Hugo Álvarez",
-     "Lee Kang-In",
-     "Pablo Barrios Rivas"
-    ],
-    "motm": "Jonathan David"
-   },
-   "result": "0-2",
-   "real_motm": "Marcos Llorente",
-   "points": null
-  },
   {
    "id": "153",
    "home": "Arsenal",
