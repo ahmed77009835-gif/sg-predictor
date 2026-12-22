@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:18:30.771023+00:00",
+ "updated": "2026-12-22T00:33:34.122187+00:00",
  "matches": [
   {
    "id": "545",
@@ -50,8 +50,8 @@
      "Bruno Fernandes"
     ],
     "assists": [
-     "M. Odegaard",
-     "M. Odegaard",
+     "M. Ødegaard",
+     "M. Ødegaard",
      "D. Rice",
      "B. Mbeumo"
     ],
@@ -77,12 +77,12 @@
     "scorers": [
      "Nikola Krstović",
      "Charles De Ketelaere",
-     "Rasmus Højlund"
+     "R. Højlund"
     ],
     "assists": [
      "Charles De Ketelaere",
      "N. Zalewski",
-     "Matteo Politano"
+     "M. Politano"
     ],
     "motm": "Charles De Ketelaere"
    },
@@ -107,13 +107,13 @@
      "Z. Eddahchouri",
      "Kylian Mbappé",
      "Kylian Mbappé",
-     "Vinícius"
+     "Vinícius Júnior"
     ],
     "assists": [
      "Mario Soriano",
-     "Arda Güler",
-     "Jude Bellingham",
-     "Vinícius"
+     "A. Güler",
+     "J. Bellingham",
+     "Vinícius Júnior"
     ],
     "motm": "Kylian Mbappé"
    },
@@ -153,20 +153,20 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "Cole Palmer",
+     "C. Palmer",
      "M. Rogers",
      "Pedro Neto",
-     "Nicolas Jackson",
-     "Johan Manzambi"
+     "N. Jackson",
+     "J. Manzambi"
     ],
     "assists": [
-     "Cole Palmer",
+     "C. Palmer",
      "Pedro Neto",
      "Estêvão",
-     "John McGinn",
+     "J.  McGinn",
      "I. Maatsen"
     ],
-    "motm": "Cole Palmer"
+    "motm": "C. Palmer"
    },
    "result": "0-2",
    "real_motm": "Alysson Edward",
@@ -200,9 +200,9 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Iñaki Williams",
+     "I. Williams",
      "Oihan Sancet",
-     "Abde Ezzalzouli"
+     "A. Ezzalzouli"
     ],
     "assists": [
      "Nico Williams",
