@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-22T16:16:22.938045+00:00",
+ "updated": "2026-12-22T16:31:26.783942+00:00",
  "matches": [
-  {
-   "id": "153",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "home_ar": "أرسنال",
-   "away_ar": "مانشستر يونايتد",
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-20T16:30:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-20T16:16:55.940050+00:00",
-   "pick": null,
-   "site": {
-    "score": "3-1",
-    "scorers": [
-     "K. Havertz",
-     "V. Gyökeres",
-     "N. Madueke",
-     "Bruno Fernandes"
-    ],
-    "assists": [
-     "M. Ødegaard",
-     "M. Ødegaard",
-     "D. Rice",
-     "B. Mbeumo"
-    ],
-    "motm": "K. Havertz"
-   },
-   "result": "3-2",
-   "real_motm": "Bruno Fernandes",
-   "points": null
-  },
   {
    "id": "915",
    "home": "Atalanta",
