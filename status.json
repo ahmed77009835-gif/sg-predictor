@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-22T19:34:43.362542+00:00",
+ "updated": "2026-12-22T19:49:48.749462+00:00",
  "matches": [
-  {
-   "id": "915",
-   "home": "Atalanta",
-   "away": "Napoli",
-   "home_ar": null,
-   "away_ar": "نابولي",
-   "comp": "الدوري الإيطالي",
-   "kickoff": "2026-12-20T19:45:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-20T19:31:12.898800+00:00",
-   "pick": null,
-   "site": {
-    "score": "2-1",
-    "scorers": [
-     "N. Krstović",
-     "C. De Ketelaere",
-     "R. Højlund"
-    ],
-    "assists": [
-     "C. De Ketelaere",
-     "N. Zalewski",
-     "M. Politano"
-    ],
-    "motm": "C. De Ketelaere"
-   },
-   "result": "2-2",
-   "real_motm": "S. McTominay",
-   "points": null
-  },
   {
    "id": "547",
    "home": "Deportivo La Coruna",
