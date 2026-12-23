@@ -1,4 +1,4 @@
-# updated 2026-12-23 23:39 (local time)
+# updated 2026-12-24 00:40 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -22,4 +22,16 @@ Liverpool
   Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
   Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Gravenberch, T. Nyoni, W. Endo
   Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
+  OUT: -
+
+### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00
+Newcastle
+  Attacker: A. Ca, A. Elanga, K. Thompson, M. Fernandez-Pardo, M. Mills, T. Sanusi, V. Salia, W. Osula, Y. Wissa
+  Midfielder: A. Bamba, B. Touré, H. Barnes, J. Murphy, J. Ramsey, J. Willock, Joelinton, M. Miley, Miodrag Pivaš, Nico González, Park Seung-Soo, Sean Steur
+  Defender: A. Dedić, D. Burn, F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman, T. Livramento
+  OUT: -
+Manchester City
+  Attacker: E. Haaland, I. Ndiaye, J. Doku, P. Foden, R. McAidoo
+  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, M. Kovačić, R. Cherki
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: -
