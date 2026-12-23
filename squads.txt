@@ -1,4 +1,4 @@
-# updated 2026-12-23 20:36 (local time)
+# updated 2026-12-23 21:37 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -10,4 +10,16 @@ Leeds
   Attacker: D. Calvert-Lewin, D. James, J. Bahoya, L. Nmecha, N. Okafor
   Midfielder: A. Stach, A. Tanaka, Alfie Cresswell, B. Aaronson, C. Mills, E. Ampadu, G. Gudmundsson, H. Wilson, I. Gruev, J. Bogle, O. Pickles, R. Chadwick-Chaplin, S. Longstaff
   Defender: F. Lane, J. Bijol, J. Justin, J. Lienou, J. Rodon, M. Bard, N. Elvedi, T. Muharemović
+  OUT: -
+
+### Hull City v Liverpool  [Premier League]  Sat 26/12 21:30
+Hull City
+  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi, M. Cho, O. McBurnie, R. Vaz, S. Thomas
+  Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, E. Stroud, H. Morita, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, T. Iroegbunam, Óscar Steven Zambrano Preciado
+  Defender: B. Norton-Cuffy, J. Egan, L. Coyle, L. Herrington, M. Targett, N. Mendy, P. McNair, R. Giles, S. Ajayi
+  OUT: C. Hughes (Groin Injury)
+Liverpool
+  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
+  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Gravenberch, T. Nyoni, W. Endo
+  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
   OUT: -
