@@ -1,10 +1,10 @@
-# updated 2026-12-24 15:52 (local time)
+# updated 2026-12-24 16:53 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
-  Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, N. Jackson, T. Abraham, T. Mulley
-  Midfielder: B. Kamara, E. Buendía, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, L. Bogarde, R. Barkley, R. Fortes
-  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
+  Attacker: A. Garnacho, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
+  Midfielder: Alysson Edward, B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, L. Bogarde, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
   OUT: V. Lindelöf (Muscle Injury), João Gomes (Red Card), L. Goretzka (Muscle Injury)
 Leeds
   Attacker: D. Calvert-Lewin, D. James, L. Nmecha, N. Okafor
@@ -19,10 +19,10 @@ Hull City
   Defender: B. Norton-Cuffy, C. Hughes, J. Egan, L. Herrington, N. Mendy, P. McNair, S. Ajayi
   OUT: L. Coyle (Head Injury), M. Targett (Ankle Injury), R. Giles (Calf Injury), E. Stroud (Calf Injury), H. Morita (Muscle Injury), T. Iroegbunam (Hamstring Injury), O. McBurnie (Leg Injury)
 Liverpool
-  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha
+  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
   Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
   Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, T. Ndiaye, W. Omoruyi
-  OUT: R. Araújo (Yellow Cards), V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
+  OUT: R. Araújo (Yellow Cards), V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), A. Nallo (Leg Injury)
 
 ### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00
 Newcastle
