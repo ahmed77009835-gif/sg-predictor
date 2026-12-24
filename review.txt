@@ -1,18 +1,18 @@
-# prediction review - 2026-12-24 17:38 (last 45 days, 102 of your predictions)
+# prediction review - 2026-12-24 18:39 (last 45 days, 99 of your predictions)
 
-outcome correct: 51/102 = 50%   exact: 8/102 = 8%   man of match: 16/102 = 16%
-draws: predicted 4/102 (4%), real 30/102 (29%)
+outcome correct: 49/99 = 49%   exact: 6/99 = 6%   man of match: 16/99 = 16%
+draws: predicted 4/99 (4%), real 30/99 (30%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.16-1.85 (total 4.01), real 1.85-1.70 (total 3.55)
-picked winner but it went the other way / draw: 47 (of these ended in a draw: 30)
-when we predicted a 1-goal win, the match was a draw 17/42 (40%)
+avg goals: predicted 2.20-1.83 (total 4.03), real 1.88-1.70 (total 3.58)
+picked winner but it went the other way / draw: 46 (of these ended in a draw: 30)
+when we predicted a 1-goal win, the match was a draw 17/41 (41%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Premier League 11/28, Serie A 12/25, La Liga 20/26, UEFA Champions League 8/23
-teams we read worst (outcome right / games): Brentford 0/3, Chelsea 1/7, Napoli 1/7, Aston Villa 1/4, Arsenal 2/8, AS Roma 2/7, Leeds 1/3, Manchester City 3/8
+outcome by competition: Premier League 10/26, Serie A 11/24, La Liga 20/26, UEFA Champions League 8/23
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Aston Villa 1/4, Arsenal 2/8, AS Roma 2/7, Leeds 1/3, Manchester City 3/8
 
 # who wins man of the match (all finished games)
-position: Midfielder 55%, Attacker 30%, Defender 11%, Goalkeeper 3%
-team: winner 69%, draw 29%, loser 3%
+position: Midfielder 54%, Attacker 31%, Defender 12%, Goalkeeper 3%
+team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
 2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Nico Williams
