@@ -1,17 +1,17 @@
-# prediction review - 2026-12-24 20:41 (last 45 days, 98 of your predictions)
+# prediction review - 2026-12-24 21:41 (last 45 days, 96 of your predictions)
 
-outcome correct: 49/98 = 50%   exact: 6/98 = 6%   man of match: 15/98 = 15%
-draws: predicted 4/98 (4%), real 29/98 (30%)
+outcome correct: 47/96 = 49%   exact: 4/96 = 4%   man of match: 15/96 = 16%
+draws: predicted 4/96 (4%), real 29/96 (30%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.21-1.82 (total 4.03), real 1.86-1.67 (total 3.53)
+avg goals: predicted 2.22-1.85 (total 4.07), real 1.85-1.71 (total 3.56)
 picked winner but it went the other way / draw: 45 (of these ended in a draw: 29)
 when we predicted a 1-goal win, the match was a draw 17/41 (41%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Serie A 11/24, La Liga 20/26, Premier League 10/25, UEFA Champions League 8/23
+outcome by competition: Serie A 10/23, La Liga 19/25, Premier League 10/25, UEFA Champions League 8/23
 teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Arsenal 2/8, AS Roma 2/7, Aston Villa 1/3, Leeds 1/3, Manchester City 3/8
 
 # who wins man of the match (all finished games)
-position: Midfielder 54%, Attacker 31%, Defender 12%, Goalkeeper 3%
+position: Midfielder 55%, Attacker 30%, Defender 12%, Goalkeeper 3%
 team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
