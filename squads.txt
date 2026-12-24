@@ -1,4 +1,4 @@
-# updated 2026-12-24 17:53 (local time)
+# updated 2026-12-24 18:54 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -35,3 +35,15 @@ Manchester City
   Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
   Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovačić (Inactive)
+
+### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
+Coventry
+  Attacker: B. Thomas-Asante, Caleb Marfo Yirenkyi, E. Simms, J. Rudoni, L. Tchaouna, S. Cherif, T. Awoniyi, Y. Gboho
+  Midfielder: E. Mason-Clark, F. Onyeka, G. Hamer, J. Eccles, M. Grimes, M. van Ewijk, S. Mfuni, T. Sakamoto, V. Torp
+  Defender: A. Amenda, B. Thomas, E. Pinnock, J. Bidwell, J. Dasilva, J. Latibeaudiere, K. Kesler-Hayden
+  OUT: -
+Chelsea
+  Attacker: D. Welbeck, E. Emegha, J. Bynoe-Gittens, João Pedro
+  Midfielder: C. Palmer, Estêvão, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
+  Defender: A. Anselmino, Denner, J. Hato, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, R. James, W. Fofana
+  OUT: -
