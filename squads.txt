@@ -1,4 +1,4 @@
-# updated 2026-12-24 22:58 (local time)
+# updated 2026-12-24 23:58 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -58,4 +58,16 @@ Nottingham Forest
   Attacker: A. Kalimuendo, C. Hudson-Odoi, C. Wood, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
   Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. McAtee, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
   Defender: Jair, Murillo, N. Milenković, N. Williams, O. Aina, O. Diomande
+  OUT: -
+
+### Crystal Palace v Arsenal  [Premier League]  Sun 27/12 23:00
+Crystal Palace
+  Attacker: Adler Nascimento, I. Sarr, J. Mateta, J. Strand Larsen, Z. Gozo
+  Midfielder: A. Khalaili, A. Wharton, C. Doucouré, C. Kporha, C. Okoli, D. Kamada, D. McNeil, D. Osorio, E. Guessand, E. Nketiah, J. Drakes-Thomas, N. Kalembo, Q. Timber, S. Williams, W. Hughes, Yeremy Pino
+  Defender: A. Disasi, B. Chilwell, C. Richards, C. Smith, D. Benamar, G. King, H. Ahanor, J. Canvot, J. Lerma, T. Mitchell, T. Tomiyasu, Óscar Mingueza
+  OUT: C. Riad (Jumpers Knee)
+Arsenal
+  Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
   OUT: -
