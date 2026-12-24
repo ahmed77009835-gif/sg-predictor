@@ -1,4 +1,4 @@
-# updated 2026-12-24 03:42 (local time)
+# updated 2026-12-24 04:43 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -14,24 +14,24 @@ Leeds
 
 ### Hull City v Liverpool  [Premier League]  Sat 26/12 21:30
 Hull City
-  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi, M. Cho, O. McBurnie, R. Vaz, S. Thomas
-  Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, E. Stroud, H. Morita, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, T. Iroegbunam, Óscar Steven Zambrano Preciado
-  Defender: B. Norton-Cuffy, J. Egan, L. Coyle, L. Herrington, M. Targett, N. Mendy, P. McNair, R. Giles, S. Ajayi
-  OUT: C. Hughes (Groin Injury)
+  Attacker: Ilyas  Ansah, J. Gelhardt, M. Belloumi, M. Cho, R. Vaz, S. Thomas
+  Midfielder: A. Ömür, C. Mouzakitis, D. Gyabi, J. Hjertø-Dahl, K. Dowell, L. Gourna-Douath, M. Crooks, R. Slater, Óscar Steven Zambrano Preciado
+  Defender: B. Norton-Cuffy, C. Hughes, J. Egan, L. Herrington, N. Mendy, P. McNair, S. Ajayi
+  OUT: L. Coyle (Head Injury), M. Targett (Ankle Injury), R. Giles (Calf Injury), E. Stroud (Calf Injury), H. Morita (Muscle Injury), T. Iroegbunam (Hamstring Injury), O. McBurnie (Leg Injury)
 Liverpool
-  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
-  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, R. Gravenberch, T. Nyoni, W. Endo
-  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
-  OUT: -
+  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha
+  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
+  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, T. Ndiaye, W. Omoruyi
+  OUT: R. Araújo (Yellow Cards), V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
 
 ### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00
 Newcastle
-  Attacker: A. Ca, A. Elanga, K. Thompson, M. Fernandez-Pardo, M. Mills, T. Sanusi, V. Salia, W. Osula, Y. Wissa
+  Attacker: A. Ca, A. Elanga, K. Thompson, M. Fernandez-Pardo, M. Mills, T. Sanusi, V. Salia, W. Osula
   Midfielder: A. Bamba, B. Touré, H. Barnes, J. Murphy, J. Ramsey, J. Willock, Joelinton, M. Miley, Miodrag Pivaš, Nico González, Park Seung-Soo, Sean Steur
-  Defender: A. Dedić, D. Burn, F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman, T. Livramento
-  OUT: -
+  Defender: F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman
+  OUT: E. Jaouen (Muscle Injury), A. Dedić (Muscle Injury), D. Burn (Ankle Injury), T. Livramento (Hamstring Injury), Y. Wissa (Yellow Cards)
 Manchester City
   Attacker: E. Haaland, I. Ndiaye, J. Doku, P. Foden, R. McAidoo
-  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, M. Kovačić, R. Cherki
+  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, R. Cherki
   Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: -
+  OUT: M. Kovačić (Inactive)
