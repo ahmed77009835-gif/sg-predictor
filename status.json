@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:34:40.721484+00:00",
+ "updated": "2026-12-24T08:49:47.428000+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -9,9 +9,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T12:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "N. Jackson",
+     "Alysson Edward",
+     "D. Calvert-Lewin"
+    ],
+    "assists": [
+     "J.  McGinn",
+     "I. Maatsen",
+     "H. Wilson"
+    ],
+    "motm": "J.  McGinn",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -30,9 +44,23 @@
    "away_ar": "ليفربول",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T17:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "M. Belloumi",
+     "A. Isak",
+     "C. Gakpo"
+    ],
+    "assists": [
+     "S. Thomas",
+     "F. Wirtz",
+     "D. Szoboszlai"
+    ],
+    "motm": "F. Wirtz",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -51,9 +79,23 @@
    "away_ar": "مانشستر سيتي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T20:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "H. Barnes",
+     "E. Haaland",
+     "R. Cherki"
+    ],
+    "assists": [
+     "J. Murphy",
+     "J. Doku",
+     "R. Cherki"
+    ],
+    "motm": "E. Haaland",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
