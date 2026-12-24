@@ -1,4 +1,4 @@
-# updated 2026-12-24 21:56 (local time)
+# updated 2026-12-24 22:58 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -38,15 +38,15 @@ Manchester City
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
 Coventry
-  Attacker: B. Thomas-Asante, Caleb Marfo Yirenkyi, E. Simms, J. Rudoni, L. Tchaouna, S. Cherif, T. Awoniyi, Y. Gboho
-  Midfielder: E. Mason-Clark, F. Onyeka, G. Hamer, J. Eccles, M. Grimes, M. van Ewijk, S. Mfuni, T. Sakamoto, V. Torp
+  Attacker: B. Thomas-Asante, Caleb Marfo Yirenkyi, E. Simms, L. Tchaouna, S. Cherif, Y. Gboho
+  Midfielder: E. Mason-Clark, F. Onyeka, G. Hamer, M. Grimes, M. van Ewijk, S. Mfuni, T. Sakamoto, V. Torp
   Defender: A. Amenda, B. Thomas, E. Pinnock, J. Bidwell, J. Dasilva, J. Latibeaudiere, K. Kesler-Hayden
-  OUT: -
+  OUT: J. Eccles (Ankle Injury), J. Rudoni (Shoulder Injury), T. Awoniyi (Ankle Injury)
 Chelsea
-  Attacker: D. Welbeck, E. Emegha, J. Bynoe-Gittens, João Pedro
+  Attacker: D. Welbeck, João Pedro
   Midfielder: C. Palmer, Estêvão, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
-  Defender: A. Anselmino, Denner, J. Hato, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, R. James, W. Fofana
-  OUT: -
+  Defender: Denner, Joshua Kofi Acheampong, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
+  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), L. Colwill (Yellow Cards), R. James (Knee Injury), E. Emegha (Hamstring Injury), J. Bynoe-Gittens (Ankle Injury)
 
 ### Manchester United v Nottingham Forest  [Premier League]  Sun 27/12 20:30
 Manchester United
@@ -55,7 +55,7 @@ Manchester United
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
 Nottingham Forest
-  Attacker: A. Kalimuendo, C. Hudson-Odoi, C. Wood, Igor Jesus, L. Delap
-  Midfielder: D. Muñoz, D. Ndoye, Grady Mcdonnell, I. Sangaré, J. McAtee, J. Sinclair, L. Netz, M. Gibbs-White, N. Domínguez, R. Yates, X. Schlager
+  Attacker: A. Kalimuendo, C. Hudson-Odoi, C. Wood, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
+  Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. McAtee, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
   Defender: Jair, Murillo, N. Milenković, N. Williams, O. Aina, O. Diomande
   OUT: -
