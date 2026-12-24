@@ -1,16 +1,16 @@
-# updated 2026-12-24 09:47 (local time)
+# updated 2026-12-24 10:48 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
   Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, N. Jackson, T. Abraham, T. Mulley
-  Midfielder: B. Kamara, E. Buendía, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, L. Goretzka, R. Barkley, R. Fortes
-  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings, V. Lindelöf
-  OUT: -
+  Midfielder: B. Kamara, E. Buendía, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, L. Bogarde, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
+  OUT: V. Lindelöf (Muscle Injury), João Gomes (Red Card), L. Goretzka (Muscle Injury)
 Leeds
-  Attacker: D. Calvert-Lewin, D. James, J. Bahoya, L. Nmecha, N. Okafor
-  Midfielder: A. Stach, A. Tanaka, Alfie Cresswell, B. Aaronson, C. Mills, E. Ampadu, G. Gudmundsson, H. Wilson, I. Gruev, J. Bogle, O. Pickles, R. Chadwick-Chaplin, S. Longstaff
+  Attacker: D. Calvert-Lewin, D. James, L. Nmecha, N. Okafor
+  Midfielder: A. Tanaka, Alfie Cresswell, C. Mills, H. Wilson, I. Gruev, J. Bogle, O. Pickles, R. Chadwick-Chaplin, S. Longstaff
   Defender: F. Lane, J. Bijol, J. Justin, J. Lienou, J. Rodon, M. Bard, N. Elvedi, T. Muharemović
-  OUT: -
+  OUT: A. Stach (Rib Injury), B. Aaronson (Foot Injury), E. Ampadu (Yellow Cards), G. Gudmundsson (Groin Injury), J. Bahoya (Groin Injury)
 
 ### Hull City v Liverpool  [Premier League]  Sat 26/12 21:30
 Hull City
@@ -31,7 +31,7 @@ Newcastle
   Defender: F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman
   OUT: E. Jaouen (Muscle Injury), A. Dedić (Muscle Injury), D. Burn (Ankle Injury), T. Livramento (Hamstring Injury), Y. Wissa (Yellow Cards)
 Manchester City
-  Attacker: E. Haaland, I. Ndiaye, J. Doku, P. Foden, R. McAidoo
-  Midfielder: A. Bouaddi, A. Semenyo, Allan, D. Oliver, E. Anderson, E. Fernández, F. Samba, R. Cherki
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  Attacker: A. Semenyo, Allan, E. Haaland, R. McAidoo
+  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovačić (Inactive)
