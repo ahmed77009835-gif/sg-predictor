@@ -1,4 +1,4 @@
-# prediction review - 2026-12-24 22:42 (last 45 days, 96 of your predictions)
+# prediction review - 2026-12-24 23:43 (last 45 days, 96 of your predictions)
 
 outcome correct: 47/96 = 49%   exact: 4/96 = 4%   man of match: 15/96 = 16%
 draws: predicted 4/96 (4%), real 29/96 (30%)
@@ -11,14 +11,14 @@ outcome by competition: Serie A 10/23, La Liga 19/25, Premier League 10/25, UEFA
 teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Arsenal 2/8, AS Roma 2/7, Aston Villa 1/3, Leeds 1/3, Manchester City 3/8
 
 # who wins man of the match (all finished games)
-position: Midfielder 55%, Attacker 30%, Defender 12%, Goalkeeper 3%
+position: Midfielder 54%, Attacker 31%, Defender 12%, Goalkeeper 3%
 team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
-2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Nico Williams
+2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Robert Navarro
 2026-12-21 Chelsea v Aston Villa: 3-2 -> 0-2 WRONG | C. Palmer / Alysson Edward
 2026-12-20 Deportivo La Coruna v Real Madrid: 1-3 -> 0-3 ok | Kylian Mbappé / Kylian Mbappé
-2026-12-20 Atalanta v Napoli: 2-1 -> 2-2 WRONG | C. De Ketelaere / S. McTominay
+2026-12-20 Atalanta v Napoli: 2-1 -> 2-2 WRONG | C. De Ketelaere / N. Krstović
 2026-12-20 Arsenal v Manchester United: 3-1 -> 3-2 ok | K. Havertz / Bruno Fernandes
 2026-12-20 Celta Vigo v Atletico Madrid: 1-2 -> 0-2 ok | Jonathan David / Marcos Llorente
 2026-12-19 Barcelona v Real Sociedad: 3-1 -> 3-0 ok | Raphinha / Raphinha
