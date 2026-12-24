@@ -1,1 +1,5 @@
-[]
+[
+ {"match": "Aston Villa v Leeds", "score": "2-1", "scorers": ["N. Jackson", "Alysson Edward", "D. Calvert-Lewin"], "assists": ["J.  McGinn", "I. Maatsen", "H. Wilson"], "motm": "J.  McGinn", "xi": false},
+ {"match": "Hull City v Liverpool", "score": "1-2", "scorers": ["M. Belloumi", "A. Isak", "C. Gakpo"], "assists": ["S. Thomas", "F. Wirtz", "D. Szoboszlai"], "motm": "F. Wirtz", "xi": false},
+ {"match": "Newcastle v Manchester City", "score": "1-2", "scorers": ["H. Barnes", "E. Haaland", "R. Cherki"], "assists": ["J. Murphy", "J. Doku", "R. Cherki"], "motm": "E. Haaland", "xi": false}
+]
