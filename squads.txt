@@ -1,4 +1,4 @@
-# updated 2026-12-24 19:55 (local time)
+# updated 2026-12-24 20:56 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -46,4 +46,16 @@ Chelsea
   Attacker: D. Welbeck, E. Emegha, J. Bynoe-Gittens, João Pedro
   Midfielder: C. Palmer, Estêvão, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
   Defender: A. Anselmino, Denner, J. Hato, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, R. James, W. Fofana
+  OUT: -
+
+### Manchester United v Nottingham Forest  [Premier League]  Sun 27/12 20:30
+Manchester United
+  Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
+  OUT: -
+Nottingham Forest
+  Attacker: A. Kalimuendo, C. Hudson-Odoi, C. Wood, Igor Jesus, L. Delap
+  Midfielder: D. Muñoz, D. Ndoye, Grady Mcdonnell, I. Sangaré, J. McAtee, J. Sinclair, L. Netz, M. Gibbs-White, N. Domínguez, R. Yates, X. Schlager
+  Defender: Jair, Murillo, N. Milenković, N. Williams, O. Aina, O. Diomande
   OUT: -
