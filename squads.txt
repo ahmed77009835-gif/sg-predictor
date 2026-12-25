@@ -1,4 +1,4 @@
-# updated 2026-12-25 22:16 (local time)
+# updated 2026-12-25 23:17 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -19,9 +19,9 @@ Hull City
   Defender: B. Norton-Cuffy, C. Hughes, J. Egan, L. Herrington, N. Mendy, P. McNair, S. Ajayi
   OUT: L. Coyle (Head Injury), M. Targett (Ankle Injury), R. Giles (Calf Injury), E. Stroud (Calf Injury), H. Morita (Muscle Injury), T. Iroegbunam (Hamstring Injury), O. McBurnie (Leg Injury)
 Liverpool
-  Attacker: A. Isak, B. Barcola, C. Gakpo, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
-  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
-  Defender: J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, T. Ndiaye, W. Omoruyi
+  Attacker: A. Isak, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz
+  Midfielder: A. Mac Allister, B. Barcola, C. Gakpo, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
+  Defender: D. Szoboszlai, J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, T. Ndiaye, W. Omoruyi
   OUT: R. Araújo (Yellow Cards), V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), A. Nallo (Leg Injury)
 
 ### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00
