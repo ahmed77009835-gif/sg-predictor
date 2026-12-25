@@ -1,4 +1,4 @@
-# leaderboard tracker - 2026-12-25 23:02
+# leaderboard tracker - 2026-12-26 00:03
 
 #  name                pts preds pts/pred  outcome    exact  scorers  assists     motm
 1  عبيدة              1226   293     4.18      467      144      362      192       61
@@ -16,8 +16,6 @@
 13 أكرم البارودي       754   186     4.05      301      118      190      100       45
 
 # points gained per day (by category): me vs leader
-2026-12-19 me                     +14   outcome+6 exact+0 scorers+5 assists+3 motm+0
-2026-12-19 leader عبيدة           +15   outcome+6 exact+0 scorers+6 assists+3 motm+0
 2026-12-20 me                     +32   outcome+12 exact+6 scorers+7 assists+3 motm+4
 2026-12-20 leader عبيدة           +27   outcome+15 exact+0 scorers+6 assists+4 motm+2
 2026-12-21 me                     +11   outcome+3 exact+0 scorers+4 assists+3 motm+1
@@ -30,3 +28,5 @@
 2026-12-24 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
 2026-12-25 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
 2026-12-25 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
+2026-12-26 me                     +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
+2026-12-26 leader عبيدة           +0    outcome+0 exact+0 scorers+0 assists+0 motm+0
