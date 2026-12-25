@@ -1,4 +1,4 @@
-# updated 2026-12-25 04:01 (local time)
+# updated 2026-12-25 05:02 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -50,24 +50,24 @@ Chelsea
 
 ### Manchester United v Nottingham Forest  [Premier League]  Sun 27/12 20:30
 Manchester United
-  Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: -
+  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, P. Dorgu, R. Munro
+  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), C. Baleba (Thigh Injury), B. Šeško (Leg Injury)
 Nottingham Forest
-  Attacker: A. Kalimuendo, C. Hudson-Odoi, C. Wood, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
-  Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. McAtee, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
+  Attacker: A. Kalimuendo, C. Hudson-Odoi, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
+  Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
   Defender: Jair, Murillo, N. Milenković, N. Williams, O. Aina, O. Diomande
-  OUT: -
+  OUT: J. McAtee (Muscle Injury), C. Wood (Muscle Injury)
 
 ### Crystal Palace v Arsenal  [Premier League]  Sun 27/12 23:00
 Crystal Palace
-  Attacker: Adler Nascimento, I. Sarr, J. Mateta, J. Strand Larsen, Z. Gozo
-  Midfielder: A. Khalaili, A. Wharton, C. Doucouré, C. Kporha, C. Okoli, D. Kamada, D. McNeil, D. Osorio, E. Guessand, E. Nketiah, J. Drakes-Thomas, N. Kalembo, Q. Timber, S. Williams, W. Hughes, Yeremy Pino
-  Defender: A. Disasi, B. Chilwell, C. Richards, C. Smith, D. Benamar, G. King, H. Ahanor, J. Canvot, J. Lerma, T. Mitchell, T. Tomiyasu, Óscar Mingueza
-  OUT: C. Riad (Jumpers Knee)
+  Attacker: Adler Nascimento, Z. Gozo
+  Midfielder: A. Khalaili, A. Wharton, C. Kporha, C. Okoli, D. Kamada, D. McNeil, D. Osorio, E. Guessand, E. Nketiah, J. Drakes-Thomas, N. Kalembo, S. Williams, W. Hughes, Yeremy Pino
+  Defender: A. Disasi, C. Richards, C. Smith, D. Benamar, G. King, J. Canvot, J. Lerma, T. Tomiyasu, Óscar Mingueza
+  OUT: B. Chilwell (Calf Injury), C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), C. Doucouré (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Mateta (Muscle Injury), J. Strand Larsen (Ankle Injury)
 Arsenal
-  Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
+  Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
   Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
   Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: -
+  OUT: J. Porter (Injury), B. Saka (Thigh Injury)
