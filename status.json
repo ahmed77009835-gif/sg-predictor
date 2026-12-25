@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:38:59.551653+00:00",
+ "updated": "2026-12-25T08:54:04.833540+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -14,16 +14,16 @@
    "pick": {
     "score": "2-1",
     "scorers": [
-     "N. Jackson",
      "Alysson Edward",
+     "N. Jackson",
      "D. Calvert-Lewin"
     ],
     "assists": [
+     "J. Manzambi",
      "J.  McGinn",
-     "I. Maatsen",
      "H. Wilson"
     ],
-    "motm": "J.  McGinn",
+    "motm": "Alysson Edward",
     "xi": false
    },
    "site": {
@@ -56,7 +56,7 @@
     "assists": [
      "S. Thomas",
      "F. Wirtz",
-     "D. Szoboszlai"
+     "B. Barcola"
     ],
     "motm": "F. Wirtz",
     "xi": false
@@ -82,16 +82,20 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-2",
+    "score": "2-3",
     "scorers": [
      "H. Barnes",
+     "M. Fernandez-Pardo",
+     "E. Haaland",
      "E. Haaland",
      "R. Cherki"
     ],
     "assists": [
      "J. Murphy",
+     "Joelinton",
      "J. Doku",
-     "R. Cherki"
+     "R. Cherki",
+     "J. Doku"
     ],
     "motm": "E. Haaland",
     "xi": false
@@ -114,9 +118,23 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-27T14:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "B. Thomas-Asante",
+     "M. Rogers",
+     "João Pedro"
+    ],
+    "assists": [
+     "T. Sakamoto",
+     "Pedro Neto",
+     "Estêvão"
+    ],
+    "motm": "M. Rogers",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -135,9 +153,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-27T16:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "L. Delap"
+    ],
+    "assists": [
+     "Bruno Fernandes",
+     "Matheus Cunha",
+     "M. Gibbs-White"
+    ],
+    "motm": "Bruno Fernandes",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -156,9 +188,25 @@
    "away_ar": "أرسنال",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-27T19:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-3",
+    "scorers": [
+     "Yeremy Pino",
+     "K. Havertz",
+     "M. Ødegaard",
+     "N. Madueke"
+    ],
+    "assists": [
+     "D. Kamada",
+     "D. Rice",
+     "M. Ødegaard",
+     "N. Madueke"
+    ],
+    "motm": "M. Ødegaard",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
