@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:28:14.078794+00:00",
+ "updated": "2026-12-26T08:43:23.637652+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -47,15 +47,17 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-2",
+    "score": "1-3",
     "scorers": [
      "M. Belloumi",
      "A. Isak",
-     "C. Gakpo"
+     "C. Gakpo",
+     "F. Wirtz"
     ],
     "assists": [
      "S. Thomas",
      "F. Wirtz",
+     "D. Szoboszlai",
      "B. Barcola"
     ],
     "motm": "F. Wirtz",
@@ -95,7 +97,7 @@
      "Joelinton",
      "J. Doku",
      "R. Cherki",
-     "J. Doku"
+     "I. Ndiaye"
     ],
     "motm": "E. Haaland",
     "xi": false
@@ -121,18 +123,20 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-2",
+    "score": "1-3",
     "scorers": [
      "B. Thomas-Asante",
-     "M. Rogers",
-     "João Pedro"
+     "João Pedro",
+     "C. Palmer",
+     "Estêvão"
     ],
     "assists": [
      "T. Sakamoto",
+     "C. Palmer",
      "Pedro Neto",
      "Estêvão"
     ],
-    "motm": "M. Rogers",
+    "motm": "C. Palmer",
     "xi": false
    },
    "site": {
@@ -164,7 +168,7 @@
     ],
     "assists": [
      "Bruno Fernandes",
-     "Matheus Cunha",
+     "M. Mount",
      "M. Gibbs-White"
     ],
     "motm": "Bruno Fernandes",
@@ -193,7 +197,7 @@
    "pick": {
     "score": "1-3",
     "scorers": [
-     "Yeremy Pino",
+     "E. Nketiah",
      "K. Havertz",
      "M. Ødegaard",
      "N. Madueke"
