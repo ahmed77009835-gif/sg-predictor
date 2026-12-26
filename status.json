@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:48:07.519789+00:00",
+ "updated": "2026-12-26T22:03:14.683767+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -107,7 +107,7 @@
    "away_ar": "مانشستر سيتي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T20:00:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-26T19:24:30.292049+00:00",
    "pick": {
     "score": "2-3",
@@ -133,8 +133,8 @@
     "scorers": [
      "Harvey Barnes",
      "M. Fernandez-Pardo",
-     "Erling Haaland",
-     "Erling Haaland",
+     "E. Haaland",
+     "E. Haaland",
      "Antoine Semenyo"
     ],
     "assists": [
@@ -144,21 +144,11 @@
      "Antoine Semenyo",
      "E. Anderson"
     ],
-    "motm": "Erling Haaland"
+    "motm": "E. Haaland"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [
-     {
-      "player_id": "424",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "1-2",
+   "real_motm": "E. Haaland",
+   "points": null
   },
   {
    "id": "170",
@@ -296,73 +286,73 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1232,
+   "points": 1237,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1143,
+   "points": 1150,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1132,
+   "points": 1136,
    "me": false
   },
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1122,
+   "points": 1123,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1114,
+   "points": 1119,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1105,
+   "points": 1112,
    "me": false
   },
   {
    "rank": 7,
-   "name": "مفيد",
-   "points": 1098,
+   "name": "محمد أبو روميه",
+   "points": 1100,
    "me": false
   },
   {
    "rank": 8,
-   "name": "محمد أبو روميه",
-   "points": 1095,
+   "name": "مفيد",
+   "points": 1100,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1058,
+   "points": 1063,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1034,
+   "points": 1038,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 1001,
+   "points": 1009,
    "me": false
   },
   {
    "rank": 12,
    "name": "محمد جاسم",
-   "points": 945,
+   "points": 950,
    "me": false
   },
   {

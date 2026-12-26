@@ -1,4 +1,4 @@
-# updated 2026-12-27 01:02 (local time)
+# updated 2026-12-27 02:03 (local time)
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
 Coventry
@@ -43,7 +43,7 @@ Everton
   Defender: G. Finney, J. Branthwaite, J. O&apos;Brien, J. Tarkowski, M. Keane, M. Röhl, V. Mykolenko, W. Tamen
   OUT: -
 Manchester City
-  Attacker: Allan, E. Haaland, I. Ndiaye, R. McAidoo
-  Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, M. Kovacic, Matheus Nunes, P. Foden, R. Cherki
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  Attacker: Allan, E. Haaland, Iliman Ndiaye, R. McAidoo
+  Midfielder: A. Bouaddi, Antoine Semenyo, D. Oliver, E. Anderson, Enzo Fernández, F. Samba, Jeremy Doku, M. Kovacic, Matheus Nunes, P. Foden, Rayan Cherki
+  Defender: A. Khusanov, Josko Gvardiol, K. Braithwaite, M. Guéhi, Nico O'Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: -
