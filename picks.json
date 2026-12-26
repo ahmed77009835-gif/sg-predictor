@@ -1,7 +1,7 @@
 [
  {"match": "Aston Villa v Leeds", "score": "3-2", "scorers": ["N. Jackson", "N. Jackson", "E. Buendía", "D. Calvert-Lewin", "H. Wilson"], "assists": ["E. Buendía", "I. Maatsen", "J.  McGinn", "H. Wilson", "J. Justin"], "motm": "N. Jackson", "xi": true},
  {"match": "Hull City v Liverpool", "score": "1-3", "scorers": ["M. Belloumi", "A. Isak", "A. Isak", "Víctor Muñoz"], "assists": ["S. Thomas", "D. Szoboszlai", "J. Frimpong", "M. Kerkez"], "motm": "A. Isak", "xi": true},
- {"match": "Newcastle v Manchester City", "score": "2-3", "scorers": ["H. Barnes", "M. Fernandez-Pardo", "E. Haaland", "E. Haaland", "R. Cherki"], "assists": ["J. Murphy", "Joelinton", "J. Doku", "R. Cherki", "I. Ndiaye"], "motm": "E. Haaland", "xi": false},
+ {"match": "Newcastle v Manchester City", "score": "2-3", "scorers": ["H. Barnes", "M. Fernandez-Pardo", "E. Haaland", "E. Haaland", "A. Semenyo"], "assists": ["J. Murphy", "Joelinton", "J. Doku", "A. Semenyo", "E. Anderson"], "motm": "E. Haaland", "xi": true},
  {"match": "Coventry v Chelsea", "score": "1-3", "scorers": ["B. Thomas-Asante", "João Pedro", "C. Palmer", "Estêvão"], "assists": ["T. Sakamoto", "C. Palmer", "Pedro Neto", "Estêvão"], "motm": "C. Palmer", "xi": false},
  {"match": "Manchester United v Nottingham Forest", "score": "2-1", "scorers": ["B. Mbeumo", "Bruno Fernandes", "L. Delap"], "assists": ["Bruno Fernandes", "M. Mount", "M. Gibbs-White"], "motm": "Bruno Fernandes", "xi": false},
  {"match": "Crystal Palace v Arsenal", "score": "1-3", "scorers": ["E. Nketiah", "K. Havertz", "M. Ødegaard", "N. Madueke"], "assists": ["D. Kamada", "D. Rice", "M. Ødegaard", "N. Madueke"], "motm": "M. Ødegaard", "xi": false}
