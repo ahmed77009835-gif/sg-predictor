@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:49:46.154445+00:00",
+ "updated": "2026-12-26T18:52:53.058858+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -88,7 +88,7 @@
      "Víctor Muñoz"
     ],
     "assists": [
-     "S. Thomas",
+     "Sorba Thomas",
      "Dominik Szoboszlai",
      "J. Frimpong",
      "M. Kerkez"
@@ -98,9 +98,14 @@
    "result": null,
    "real_motm": null,
    "points": {
-    "total": 1,
+    "total": 2,
     "scorers": [],
     "assists": [
+     {
+      "player_id": "419461",
+      "assists": 1,
+      "points": 1
+     },
      {
       "player_id": "580",
       "assists": 1,
