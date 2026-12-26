@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:21:23.437672+00:00",
+ "updated": "2026-12-26T19:24:33.321112+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -60,7 +60,7 @@
    "away_ar": "ليفربول",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T17:30:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-26T16:52:37.860329+00:00",
    "pick": {
     "score": "1-3",
@@ -95,24 +95,9 @@
     ],
     "motm": "A. Isak"
    },
-   "result": null,
+   "result": "1-1",
    "real_motm": null,
-   "points": {
-    "total": 2,
-    "scorers": [],
-    "assists": [
-     {
-      "player_id": "419461",
-      "assists": 1,
-      "points": 1
-     },
-     {
-      "player_id": "580",
-      "assists": 1,
-      "points": 1
-     }
-    ]
-   }
+   "points": null
   },
   {
    "id": "162",
@@ -122,8 +107,8 @@
    "away_ar": "مانشستر سيتي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T20:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-26T19:24:30.292049+00:00",
    "pick": {
     "score": "2-3",
     "scorers": [
@@ -131,23 +116,35 @@
      "M. Fernandez-Pardo",
      "E. Haaland",
      "E. Haaland",
-     "R. Cherki"
+     "A. Semenyo"
     ],
     "assists": [
      "J. Murphy",
      "Joelinton",
      "J. Doku",
-     "R. Cherki",
-     "I. Ndiaye"
+     "A. Semenyo",
+     "E. Anderson"
     ],
     "motm": "E. Haaland",
-    "xi": false
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "2-3",
+    "scorers": [
+     "H. Barnes",
+     "M. Fernandez-Pardo",
+     "E. Haaland",
+     "E. Haaland",
+     "A. Semenyo"
+    ],
+    "assists": [
+     "J. Murphy",
+     "Joelinton",
+     "J. Doku",
+     "A. Semenyo",
+     "E. Anderson"
+    ],
+    "motm": "E. Haaland"
    },
    "result": null,
    "real_motm": null,
@@ -268,13 +265,13 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1231,
+   "points": 1232,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1142,
+   "points": 1143,
    "me": false
   },
   {
@@ -286,19 +283,19 @@
   {
    "rank": 4,
    "name": "طارق",
-   "points": 1118,
+   "points": 1122,
    "me": false
   },
   {
    "rank": 5,
    "name": "أدهم جاسم",
-   "points": 1113,
+   "points": 1114,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1104,
+   "points": 1105,
    "me": false
   },
   {
@@ -322,7 +319,7 @@
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1032,
+   "points": 1034,
    "me": true
   },
   {
