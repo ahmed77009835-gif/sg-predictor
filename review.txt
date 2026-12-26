@@ -1,4 +1,4 @@
-# prediction review - 2026-12-27 00:17 (last 45 days, 96 of your predictions)
+# prediction review - 2026-12-27 01:17 (last 45 days, 96 of your predictions)
 
 outcome correct: 47/96 = 49%   exact: 4/96 = 4%   man of match: 16/96 = 17%
 draws: predicted 4/96 (4%), real 29/96 (30%)
@@ -28,7 +28,7 @@ team: winner 69%, draw 29%, loser 2%
 2026-12-19 Osasuna v Villarreal: 1-2 -> 1-3 ok | G. Mikautadze / G. Mikautadze
 2026-12-19 Liverpool v Tottenham: 2-1 -> 2-1 EXACT | Florian Wirtz / C. Gakpo
 2026-12-19 AC Milan v Como: 2-1 -> 1-1 WRONG | C. Pulišić / C. Pulišić
-2026-12-19 Manchester City v Hull City: 3-1 -> 2-1 ok | E. Haaland / E. Haaland
+2026-12-19 Manchester City v Hull City: 3-1 -> 2-1 ok | Erling Haaland / Erling Haaland
 2026-12-18 Lecce v Inter: 1-3 -> 1-5 ok | Lautaro Martínez / N. Barella
 2026-12-14 Juventus v Monza: 3-1 -> 1-2 WRONG | Francisco Conceição / I. Touré
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
