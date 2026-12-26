@@ -1,20 +1,21 @@
-# prediction review - 2026-12-26 23:15 (last 45 days, 95 of your predictions)
+# prediction review - 2026-12-27 00:17 (last 45 days, 96 of your predictions)
 
-outcome correct: 47/95 = 49%   exact: 4/95 = 4%   man of match: 16/95 = 17%
-draws: predicted 4/95 (4%), real 28/95 (29%)
+outcome correct: 47/96 = 49%   exact: 4/96 = 4%   man of match: 16/96 = 17%
+draws: predicted 4/96 (4%), real 29/96 (30%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.25-1.83 (total 4.08), real 1.86-1.68 (total 3.55)
-picked winner but it went the other way / draw: 44 (of these ended in a draw: 28)
+avg goals: predicted 2.24-1.84 (total 4.08), real 1.85-1.68 (total 3.53)
+picked winner but it went the other way / draw: 45 (of these ended in a draw: 29)
 when we predicted a 1-goal win, the match was a draw 16/41 (39%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Premier League 11/26, Serie A 10/22, La Liga 18/24, UEFA Champions League 8/23
-teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Arsenal 2/8, AS Roma 2/7, Manchester City 3/8, Inter 3/7, AC Milan 2/4
+outcome by competition: Premier League 11/27, Serie A 10/22, La Liga 18/24, UEFA Champions League 8/23
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Chelsea 1/6, Arsenal 2/8, AS Roma 2/7, Manchester City 3/8, Inter 3/7, Liverpool 4/9
 
 # who wins man of the match (all finished games)
-position: Midfielder 53%, Attacker 32%, Defender 12%, Goalkeeper 3%
+position: Midfielder 54%, Attacker 31%, Defender 12%, Goalkeeper 3%
 team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
+2026-12-26 Hull City v Liverpool: 1-3 -> 1-1 WRONG | A. Isak / D. Szoboszlai
 2026-12-26 Aston Villa v Leeds: 3-2 -> 2-0 ok | N. Jackson / N. Jackson
 2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Robert Navarro
 2026-12-21 Chelsea v Aston Villa: 3-2 -> 0-2 WRONG | C. Palmer / Alysson Edward
@@ -39,4 +40,3 @@ team: winner 69%, draw 29%, loser 2%
 2026-12-13 Atletico Madrid v Valencia: 3-1 -> 2-2 WRONG | Jonathan David / Alejandro Grimaldo
 2026-12-13 Lazio v AS Roma: 2-3 -> 2-1 WRONG | D. Malen / M. Zaccagni
 2026-12-12 Malaga v Barcelona: 1-4 -> 0-6 ok | Raphinha / Fermín
-2026-12-12 Manchester City v Chelsea: 3-2 -> 3-3 WRONG | E. Haaland / E. Haaland
