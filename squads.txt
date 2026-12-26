@@ -1,16 +1,16 @@
-# updated 2026-12-26 23:36 (local time)
+# updated 2026-12-26 23:39 (local time)
 
 ### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00  (you predicted)
-Newcastle
-  Attacker: A. Ca, A. Elanga, K. Thompson, M. Fernandez-Pardo, M. Mills, T. Sanusi, V. Salia, W. Osula
-  Midfielder: A. Bamba, B. Touré, H. Barnes, J. Murphy, J. Ramsey, J. Willock, Joelinton, M. Miley, Miodrag Pivaš, Nico González, Park Seung-Soo, Sean Steur
-  Defender: F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman
-  OUT: E. Jaouen (Muscle Injury), A. Dedic (Muscle Injury), D. Burn (Ankle Injury), V. Livramento (Hamstring Injury), Y. Wissa (Yellow Cards)
-Manchester City
-  Attacker: A. Semenyo, Allan, E. Haaland, R. McAidoo
-  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovacic (Inactive)
+Newcastle  (OFFICIAL LINEUP OUT)
+  Attacker: A. Elanga, B. Touré, M. Fernandez-Pardo *XI, W. Osula
+  Midfielder: A. Bamba, H. Barnes *XI, J. Murphy *XI, J. Ramsey *XI, J. Willock, Joelinton *XI, Nico González *XI
+  Defender: A. Dedić, D. Burn *XI, F. Schär, L. Hall *XI, L. Miley *XI, M. Thiaw *XI, S. Botman
+  OUT: Aidan Harris (Not in official match squad), E. Jaouen (Muscle Injury), M. Gillespie (Not in official match squad), V. Livramento (Hamstring Injury), M. Miley (Not in official match squad), Miodrag Pivaš (Not in official match squad), Park Seung-Soo (Not in official match squad), Sean Steur (Not in official match squad), A. Ca (Not in official match squad), K. Thompson (Not in official match squad), M. Mills (Not in official match squad), T. Sanusi (Not in official match squad), V. Salia (Not in official match squad), Y. Wissa (Yellow Cards)
+Manchester City  (OFFICIAL LINEUP OUT)
+  Attacker: Allan, E. Haaland *XI, I. Ndiaye
+  Midfielder: A. Bouaddi *XI, A. Semenyo *XI, E. Anderson *XI, E. Fernández *XI, J. Doku *XI, Matheus Nunes, P. Foden, R. Cherki
+  Defender: A. Khusanov *XI, J. Gvardiol *XI, M. Guéhi *XI, N. O&apos;Reilly, R. Lewis, Rúben Dias *XI, Vitor Nunes
+  OUT: M. Bettinelli (Not in official match squad), K. Braithwaite (Not in official match squad), R. Aït-Nouri (Not in official match squad), D. Oliver (Not in official match squad), F. Samba (Not in official match squad), M. Kovacic (Inactive), R. McAidoo (Not in official match squad), J. Wilson-Esbrand (Not in official match squad)
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
 Coventry
