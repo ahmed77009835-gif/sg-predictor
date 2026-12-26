@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:44:31.261591+00:00",
+ "updated": "2026-12-26T12:59:34.793862+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -33,8 +33,8 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "N. Jackson",
-     "N. Jackson",
+     "Nicolas Jackson",
+     "Nicolas Jackson",
      "E. Buendía",
      "D. Calvert-Lewin",
      "H. Wilson"
@@ -46,11 +46,21 @@
      "H. Wilson",
      "J. Justin"
     ],
-    "motm": "N. Jackson"
+    "motm": "Nicolas Jackson"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "14408",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "168",
