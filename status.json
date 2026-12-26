@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:51:13.826577+00:00",
+ "updated": "2026-12-26T11:54:24.864720+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -9,28 +9,44 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-26T12:30:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_xi",
+   "sent_at": "2026-12-26T11:54:20.379555+00:00",
    "pick": {
-    "score": "2-1",
+    "score": "3-2",
     "scorers": [
-     "Alysson Edward",
      "N. Jackson",
-     "D. Calvert-Lewin"
-    ],
-    "assists": [
-     "J. Manzambi",
-     "J.  McGinn",
+     "N. Jackson",
+     "E. Buendía",
+     "D. Calvert-Lewin",
      "H. Wilson"
     ],
-    "motm": "Alysson Edward",
-    "xi": false
+    "assists": [
+     "E. Buendía",
+     "I. Maatsen",
+     "J.  McGinn",
+     "H. Wilson",
+     "J. Justin"
+    ],
+    "motm": "N. Jackson",
+    "xi": true
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "3-2",
+    "scorers": [
+     "N. Jackson",
+     "N. Jackson",
+     "E. Buendía",
+     "D. Calvert-Lewin",
+     "H. Wilson"
+    ],
+    "assists": [
+     "E. Buendía",
+     "I. Maatsen",
+     "J.  McGinn",
+     "H. Wilson",
+     "J. Justin"
+    ],
+    "motm": "N. Jackson"
    },
    "result": null,
    "real_motm": null,
