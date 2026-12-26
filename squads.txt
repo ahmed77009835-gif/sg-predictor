@@ -1,16 +1,16 @@
-# updated 2026-12-26 22:15 (local time)
+# updated 2026-12-26 22:31 (local time)
 
 ### Newcastle v Manchester City  [Premier League]  Sun 27/12 00:00
 Newcastle
   Attacker: A. Ca, A. Elanga, K. Thompson, M. Fernandez-Pardo, M. Mills, T. Sanusi, V. Salia, W. Osula
   Midfielder: A. Bamba, B. Touré, H. Barnes, J. Murphy, J. Ramsey, J. Willock, Joelinton, M. Miley, Miodrag Pivaš, Nico González, Park Seung-Soo, Sean Steur
   Defender: F. Schär, L. Hall, L. Miley, M. Thiaw, S. Botman
-  OUT: E. Jaouen (Muscle Injury), A. Dedić (Muscle Injury), D. Burn (Ankle Injury), T. Livramento (Hamstring Injury), Y. Wissa (Yellow Cards)
+  OUT: E. Jaouen (Muscle Injury), A. Dedic (Muscle Injury), D. Burn (Ankle Injury), V. Livramento (Hamstring Injury), Y. Wissa (Yellow Cards)
 Manchester City
   Attacker: A. Semenyo, Allan, E. Haaland, R. McAidoo
   Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
   Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovačić (Inactive)
+  OUT: M. Kovacic (Inactive)
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
 Coventry
