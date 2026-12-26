@@ -1,4 +1,4 @@
-# updated 2026-12-26 04:21 (local time)
+# updated 2026-12-26 05:22 (local time)
 
 ### Aston Villa v Leeds  [Premier League]  Sat 26/12 16:30
 Aston Villa
@@ -62,10 +62,10 @@ Nottingham Forest
 
 ### Crystal Palace v Arsenal  [Premier League]  Sun 27/12 23:00
 Crystal Palace
-  Attacker: Adler Nascimento, Z. Gozo
-  Midfielder: A. Khalaili, A. Wharton, C. Kporha, C. Okoli, D. Kamada, D. McNeil, D. Osorio, E. Guessand, E. Nketiah, J. Drakes-Thomas, N. Kalembo, S. Williams, W. Hughes, Yeremy Pino
-  Defender: A. Disasi, C. Richards, C. Smith, D. Benamar, G. King, J. Canvot, J. Lerma, T. Tomiyasu, Óscar Mingueza
-  OUT: B. Chilwell (Calf Injury), C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), C. Doucouré (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Mateta (Muscle Injury), J. Strand Larsen (Ankle Injury)
+  Attacker: Adler Nascimento, D. McNeil, E. Guessand, E. Nketiah, Z. Gozo
+  Midfielder: A. Wharton, C. Kporha, C. Okoli, D. Kamada, D. Osorio, J. Drakes-Thomas, N. Kalembo, S. Williams, W. Hughes, Yeremy Pino, Óscar Mingueza
+  Defender: A. Disasi, A. Khalaili, C. Richards, C. Smith, D. Benamar, G. King, J. Canvot, J. Lerma, T. Tomiyasu
+  OUT: C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), B. Chilwell (Calf Injury), C. Doucouré (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Mateta (Muscle Injury), J. Strand Larsen (Ankle Injury)
 Arsenal
   Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
   Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
