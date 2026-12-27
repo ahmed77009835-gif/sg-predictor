@@ -1,16 +1,16 @@
-# updated 2026-12-27 17:42 (local time)
+# updated 2026-12-27 17:45 (local time)
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00  (you predicted)
-Coventry
-  Attacker: B. Thomas-Asante, Caleb Marfo Yirenkyi, E. Simms, L. Tchaouna, S. Cherif, Y. Gboho
-  Midfielder: E. Mason-Clark, F. Onyeka, G. Hamer, M. Grimes, M. van Ewijk, S. Mfuni, T. Sakamoto, V. Torp
-  Defender: A. Amenda, B. Thomas, E. Pinnock, J. Bidwell, J. Dasilva, J. Latibeaudiere, K. Kesler-Hayden
-  OUT: J. Eccles (Ankle Injury), J. Rudoni (Shoulder Injury), T. Awoniyi (Ankle Injury)
-Chelsea
-  Attacker: D. Welbeck, João Pedro
-  Midfielder: C. Palmer, Estêvão, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
-  Defender: Denner, Joshua Kofi Acheampong, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
-  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), L. Colwill (Yellow Cards), R. James (Knee Injury), E. Emegha (Hamstring Injury), J. Gittens (Ankle Injury)
+Coventry  (OFFICIAL LINEUP OUT)
+  Attacker: B. Thomas-Asante, S. Cherif *XI
+  Midfielder: Caleb Marfo Yirenkyi, E. Mason-Clark, F. Onyeka, G. Hamer *XI, J. Rudoni, M. Grimes, M. van Ewijk *XI, S. Mfuni *XI, T. Sakamoto *XI, V. Torp *XI, Y. Gboho *XI
+  Defender: A. Amenda *XI, B. Thomas *XI, E. Pinnock *XI, J. Dasilva, J. Latibeaudiere
+  OUT: B. Wilson (Not in official match squad), J. Bidwell (Not in official match squad), K. Kesler-Hayden (Not in official match squad), J. Eccles (Ankle Injury), E. Simms (Not in official match squad), L. Tchaouna (Not in official match squad), T. Awoniyi (Ankle Injury)
+Chelsea  (OFFICIAL LINEUP OUT)
+  Attacker: D. Welbeck, Estêvão, J. Bynoe-Gittens, João Pedro *XI
+  Midfielder: C. Palmer *XI, Geovany Tcherno Quenda, J. Henderson *XI, M. Caicedo *XI, M. Rogers *XI, Pedro Neto *XI, R. Lavia, R. Watson, V. Barco
+  Defender: Joshua Kofi Acheampong *XI, M. Gusto *XI, M. Lacroix *XI, Pep Chavarría *XI, W. Fofana
+  OUT: G. Słonina (Not in official match squad), T. Sharman-Lowe (Not in official match squad), A. Anselmino (Thigh Injury), Denner (Not in official match squad), J. Hato (Back Injury), L. Colwill (Yellow Cards), M. Palestra (Not in official match squad), O. Subuloye (Not in official match squad), R. James (Knee Injury), Harrison Bettoni (Not in official match squad), M. Nicoll-Jazuli (Not in official match squad), E. Emegha (Hamstring Injury), K. Páez (Not in official match squad), Ronnie Stutter (Not in official match squad)
 
 ### Manchester United v Nottingham Forest  [Premier League]  Sun 27/12 20:30
 Manchester United
