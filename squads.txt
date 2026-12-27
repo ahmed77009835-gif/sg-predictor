@@ -1,4 +1,4 @@
-# updated 2026-12-27 23:37 (local time)
+# updated 2026-12-28 00:37 (local time)
 
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
 Everton
@@ -31,7 +31,31 @@ Fulham
   Defender: A. Robinson, C. Bassey, D. Affengruber, J. Andersen, Jorge Cuenca, K. Tete
   OUT: -
 Arsenal
-  Attacker: A. Annous, B. Saka, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, N. Madueke, V. Gyökeres
-  Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
+  Attacker: A. Annous, B. Saka, C. O’Neill, Christos Tzolis, Kai Havertz, Max Dowman, Noni Madueke, V. Gyökeres
+  Midfielder: Bruno Guimarães, D. Rice, Eberechi Eze, I. Ibrahim, Louie George Copley, M. Hashi, Martin Odegaard, Martín Zubimendi, Mikel Merino, T. Julienne
+  Defender: B. Clarke, Ben White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, Jurriën Timber, M. Lewis-Skelly, M. Salmon, M. Washington, Piero Hincapié, Riccardo Calafiori, W. Saliba
   OUT: -
+
+### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
+Ipswich
+  Attacker: C. Akpom, D. Maeda, Emersonn, J. Clarke, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
+  Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, A. Ouattara, C. Compton, E. Palacios, Florentino, L. Davis, M. Núñez, S. Lukić
+  Defender: C. Kipré, D. Furlong, D. O&apos;Shea, I. Diop, J. Greaves
+  OUT: -
+Chelsea
+  Attacker: Danny Welbeck, E. Emegha, Estêvão, J. Bynoe-Gittens, João Pedro
+  Midfielder: Cole Palmer, Geovany Quenda, Harrison Bettoni, Jordan Henderson, M. Nicoll-Jazuli, Moises Caicedo, Morgan Rogers, Pedro Neto, R. Watson, Romeo Lavia, Valentin Barco
+  Defender: A. Anselmino, Denner, J. Hato, Joshua Kofi Acheampong, L. Colwill, M. Palestra, Malo Gusto, Maxence Lacroix, O. Subuloye, Pep Chavarría, R. James, Wesley Fofana
+  OUT: -
+
+### Aston Villa v Liverpool  [Premier League]  Thu 31/12 00:15
+Aston Villa
+  Attacker: A. Garnacho, Brian Madjo, George Hemmings, Ibrahim Mbaye, Nicolas Jackson, T. Abraham, T. Mulley
+  Midfielder: Alysson Edward, Boubacar Kamara, Emiliano Buendía, J. Jimoh, J. Manzambi, John McGinn, João Gomes, L. Goretzka, R. Fortes, Ross Barkley
+  Defender: Aaron Wan-Bissaka, Ian Maatsen, L. Bogarde, M. Cissé, Matteo Ruggeri, Matty Cash, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings, V. Lindelöf
+  OUT: -
+Liverpool
+  Attacker: A. Isak, Federico Chiesa, J. Danns, J. Lambie, Joshua Abe, Lewis Koumas, Rio Ngumoha, Víctor Muñoz, W. Wright
+  Midfielder: Alexis Mac Allister, B. Barcola, C. Gakpo, Florian Wirtz, J. McConnell, M. Laffey, R. Gravenberch, T. Nyoni, W. Endo
+  Defender: Dominik Szoboszlai, J. Gomez, J. Jacquet, Jeremie Frimpong, Konstantinos Tsimikas, L. Chambers, Milos Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
+  OUT: G. Leoni (Jumpers Knee)

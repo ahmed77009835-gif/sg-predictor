@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:22:44.899837+00:00",
+ "updated": "2026-12-27T20:37:51.600555+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -229,19 +229,29 @@
     "score": "1-2",
     "scorers": [
      "Yeremy Pino",
-     "C. Tzolis",
-     "K. Havertz"
+     "Christos Tzolis",
+     "Kai Havertz"
     ],
     "assists": [
      "Dario Osorio",
-     "C. Tzolis",
-     "K. Havertz"
+     "Christos Tzolis",
+     "Kai Havertz"
     ],
-    "motm": "K. Havertz"
+    "motm": "Kai Havertz"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "31",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "174",
