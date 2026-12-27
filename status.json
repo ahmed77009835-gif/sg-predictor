@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:10:20.954922+00:00",
+ "updated": "2026-12-27T06:25:28.170333+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -33,20 +33,20 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "N. Jackson",
-     "N. Jackson",
-     "E. Buendía",
+     "Nicolas Jackson",
+     "Nicolas Jackson",
+     "Emiliano Buendía",
      "D. Calvert-Lewin",
-     "H. Wilson"
+     "Harry Wilson"
     ],
     "assists": [
-     "E. Buendía",
-     "I. Maatsen",
-     "J.  McGinn",
-     "H. Wilson",
+     "Emiliano Buendía",
+     "Ian Maatsen",
+     "John McGinn",
+     "Harry Wilson",
      "J. Justin"
     ],
-    "motm": "N. Jackson"
+    "motm": "Nicolas Jackson"
    },
    "result": "2-0",
    "real_motm": "J. Manzambi",
@@ -82,16 +82,16 @@
    "site": {
     "score": "1-3",
     "scorers": [
-     "M. Belloumi",
+     "Mohamed Belloumi",
      "A. Isak",
      "A. Isak",
      "Víctor Muñoz"
     ],
     "assists": [
-     "S. Thomas",
-     "D. Szoboszlai",
-     "J. Frimpong",
-     "M. Kerkez"
+     "Sorba Thomas",
+     "Dominik Szoboszlai",
+     "Jeremie Frimpong",
+     "Milos Kerkez"
     ],
     "motm": "A. Isak"
    },
@@ -131,17 +131,17 @@
    "site": {
     "score": "2-3",
     "scorers": [
-     "H. Barnes",
+     "Harvey Barnes",
      "M. Fernandez-Pardo",
      "E. Haaland",
      "E. Haaland",
-     "A. Semenyo"
+     "Antoine Semenyo"
     ],
     "assists": [
-     "J. Murphy",
+     "Jacob Murphy",
      "Joelinton",
-     "J. Doku",
-     "A. Semenyo",
+     "Jeremy Doku",
+     "Antoine Semenyo",
      "E. Anderson"
     ],
     "motm": "E. Haaland"
