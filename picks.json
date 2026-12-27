@@ -1,5 +1,5 @@
 [
- {"match": "Coventry v Chelsea", "score": "1-2", "scorers": ["B. Thomas-Asante", "João Pedro", "C. Palmer"], "assists": ["G. Hamer", "C. Palmer", "Pedro Neto"], "motm": "C. Palmer", "xi": false},
+ {"match": "Coventry v Chelsea", "score": "1-3", "scorers": ["S. Cherif", "João Pedro", "C. Palmer", "M. Rogers"], "assists": ["G. Hamer", "Pedro Neto", "C. Palmer", "M. Rogers"], "motm": "C. Palmer", "xi": true},
  {"match": "Manchester United v Nottingham Forest", "score": "2-1", "scorers": ["J. Zirkzee", "Bruno Fernandes", "L. Delap"], "assists": ["Bruno Fernandes", "M. Mount", "M. Gibbs-White"], "motm": "Bruno Fernandes", "xi": false},
  {"match": "Crystal Palace v Arsenal", "score": "1-3", "scorers": ["E. Nketiah", "K. Havertz", "V. Gyökeres", "N. Madueke"], "assists": ["D. Kamada", "M. Ødegaard", "D. Rice", "M. Ødegaard"], "motm": "M. Ødegaard", "xi": false},
  {"match": "Everton v Manchester City", "score": "1-2", "scorers": ["T. Barry", "E. Haaland", "A. Semenyo"], "assists": ["J. Grealish", "J. Doku", "R. Cherki"], "motm": "E. Haaland", "xi": false}
