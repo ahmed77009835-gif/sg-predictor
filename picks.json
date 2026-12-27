@@ -1,6 +1,6 @@
 [
  {"match": "Coventry v Chelsea", "score": "1-3", "scorers": ["S. Cherif", "João Pedro", "C. Palmer", "M. Rogers"], "assists": ["G. Hamer", "Pedro Neto", "C. Palmer", "M. Rogers"], "motm": "C. Palmer", "xi": true},
  {"match": "Manchester United v Nottingham Forest", "score": "3-2", "scorers": ["B. Mbeumo", "B. Mbeumo", "Bruno Fernandes", "L. Delap", "D. Ndoye"], "assists": ["Bruno Fernandes", "M. Rashford", "M. Mount", "M. Gibbs-White", "L. Netz"], "motm": "Bruno Fernandes", "xi": true},
- {"match": "Crystal Palace v Arsenal", "score": "1-3", "scorers": ["E. Nketiah", "K. Havertz", "V. Gyökeres", "N. Madueke"], "assists": ["D. Kamada", "M. Ødegaard", "D. Rice", "M. Ødegaard"], "motm": "M. Ødegaard", "xi": false},
+ {"match": "Crystal Palace v Arsenal", "score": "1-3", "scorers": ["E. Nketiah", "K. Havertz", "K. Havertz", "C. Tzolis"], "assists": ["D. Kamada", "M. Ødegaard", "D. Rice", "M. Ødegaard"], "motm": "M. Ødegaard", "xi": true},
  {"match": "Everton v Manchester City", "score": "1-2", "scorers": ["T. Barry", "E. Haaland", "A. Semenyo"], "assists": ["J. Grealish", "J. Doku", "R. Cherki"], "motm": "E. Haaland", "xi": false}
 ]
