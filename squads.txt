@@ -1,4 +1,4 @@
-# updated 2026-12-27 04:04 (local time)
+# updated 2026-12-27 05:05 (local time)
 
 ### Coventry v Chelsea  [Premier League]  Sun 27/12 18:00
 Coventry
@@ -17,7 +17,7 @@ Manchester United
   Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
   Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), C. Baleba (Thigh Injury), B. Šeško (Leg Injury)
+  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), C. Baleba (Hamstring Injury), B. Šeško (Leg Injury)
 Nottingham Forest
   Attacker: A. Kalimuendo, C. Hudson-Odoi, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
   Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
@@ -29,7 +29,7 @@ Crystal Palace
   Attacker: Adler Nascimento, D. McNeil, E. Guessand, E. Nketiah, Z. Gozo
   Midfielder: A. Wharton, C. Kporha, C. Okoli, D. Kamada, D. Osorio, J. Drakes-Thomas, N. Kalembo, S. Williams, W. Hughes, Yeremy Pino, Óscar Mingueza
   Defender: A. Disasi, A. Khalaili, C. Richards, C. Smith, D. Benamar, G. King, J. Canvot, J. Lerma, T. Tomiyasu
-  OUT: C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), B. Chilwell (Calf Injury), C. Doucouré (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Mateta (Muscle Injury), J. Strand Larsen (Ankle Injury)
+  OUT: C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), B. Chilwell (Calf Injury), C. Doucouré (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Mateta (Hamstring Injury), J. Strand Larsen (Ankle Injury)
 Arsenal
   Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
   Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
@@ -39,11 +39,11 @@ Arsenal
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
 Everton
   Attacker: B. Graham, B. Johnson, T. Barry
-  Midfielder: A. Maitland-Niles, C. Alcaraz, C. Nørgaard, H. Armstrong, H. Foster, H. Hackney, J. Garner, J. Grealish, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
+  Midfielder: A. Maitland-Niles, C. Alcaraz, H. Armstrong, H. Foster, H. Hackney, J. Garner, J. Grealish, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
   Defender: G. Finney, J. Branthwaite, J. O&apos;Brien, J. Tarkowski, M. Keane, M. Röhl, V. Mykolenko, W. Tamen
-  OUT: -
+  OUT: C. Nørgaard (Achilles Tendon Injury)
 Manchester City
-  Attacker: Allan, E. Haaland, Iliman Ndiaye, R. McAidoo
-  Midfielder: A. Bouaddi, Antoine Semenyo, D. Oliver, E. Anderson, Enzo Fernández, F. Samba, Jeremy Doku, M. Kovacic, Matheus Nunes, P. Foden, Rayan Cherki
-  Defender: A. Khusanov, Josko Gvardiol, K. Braithwaite, M. Guéhi, Nico O'Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: -
+  Attacker: A. Semenyo, Allan, E. Haaland, R. McAidoo
+  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  OUT: M. Kovačić (Inactive)
