@@ -1,28 +1,4 @@
-# updated 2026-12-27 18:47 (local time)
-
-### Manchester United v Nottingham Forest  [Premier League]  Sun 27/12 20:30
-Manchester United
-  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Martinez (Injury), L. Yoro (Hamstring Injury), M. de Ligt (Injury), C. Baleba (Hamstring Injury), B. Sesko (Leg Injury)
-Nottingham Forest
-  Attacker: A. Kalimuendo, C. Hudson-Odoi, D. Ndoye, Igor Jesus, L. Delap, M. Gibbs-White
-  Midfielder: D. Muñoz, Grady Mcdonnell, I. Sangaré, J. Sinclair, L. Netz, N. Domínguez, R. Yates, X. Schlager
-  Defender: Jair, Murillo, N. Milenković, N. Williams, O. Aina, O. Diomande
-  OUT: J. McAtee (Muscle Injury), C. Wood (Muscle Injury)
-
-### Crystal Palace v Arsenal  [Premier League]  Sun 27/12 23:00
-Crystal Palace
-  Attacker: Adler Nascimento, D. McNeil, E. Guessand, E. Nketiah, Z. Gozo
-  Midfielder: A. Wharton, C. Kporha, C. Okoli, D. Kamada, D. Osorio, J. Drakes-Thomas, N. Kalembo, S. Williams, W. Hughes, Yeremy Pino, Óscar Mingueza
-  Defender: A. Disasi, A. Khalaili, C. Richards, C. Smith, D. Benamar, G. King, J. Canvot, J. Lerma, T. Tomiyasu
-  OUT: C. Riad (Knee Injury - ACL), H. Ahanor (Hamstring Injury), T. Mitchell (Knee Injury), B. Chilwell (Calf Injury), C. Doucoure (Injury), Q. Timber (Ankle Injury), I. Sarr (Groin Injury), J. Larsen (Ankle Injury), J. Mateta (Hamstring Injury)
-Arsenal
-  Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: J. Porter (Injury), B. Saka (Thigh Injury)
+# updated 2026-12-27 23:37 (local time)
 
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
 Everton
@@ -35,3 +11,27 @@ Manchester City
   Midfielder: A. Bouaddi, D. Oliver, E. Anderson, Enzo Fernández, F. Samba, Iliman Ndiaye, Jeremy Doku, Matheus Nunes, P. Foden, Rayan Cherki
   Defender: A. Khusanov, Josko Gvardiol, K. Braithwaite, M. Guéhi, Nico O'Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovacic (Inactive)
+
+### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30
+Manchester United
+  Attacker: A. Diallo, B. Sesko, J. Gabriel, Joshua Zirkzee, M. Rashford, Matheus Cunha, Shea Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Youri Tielemans
+  Defender: Ayden Heaven, Daniel Armer, Diogo Dalot, H. Amass, Harry Maguire, J. Kamason, L. Martinez, L. Shaw, L. Yoro, M. de Ligt, Noussair Mazraoui, Patrick Dorgu, R. Munro
+  OUT: -
+Sunderland
+  Attacker: B. Brobbey, C. Talbi, F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, R. Mundle, T. Ogunsuyi, Timur Tuterov, W. Isidor
+  Midfielder: A. Browne, C. Dinsdale, C. Rigg, D. Methalie, E. Le Fée, G. Xhaka, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Angulo, N. Sadiki, Reinildo, T. Hume, T. Meunier, T. Proctor
+  Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele, O. Alderete
+  OUT: -
+
+### Fulham v Arsenal  [Premier League]  Wed 30/12 23:30
+Fulham
+  Attacker: Gonzalo García, J. Kusi-Asare, Kevin, M. Zepa, Rodrigo Muniz
+  Midfielder: A. Iwobi, C. Nwoko, César Palacios, D. Casey, E. Smith Rowe, H. Larsson, H. Reed, Joshua King, Manuel Ángel, Oscar Bobb, R. Sessegnon, S. Berge, S. Charles, T. Cairney, T. Castagne
+  Defender: A. Robinson, C. Bassey, D. Affengruber, J. Andersen, Jorge Cuenca, K. Tete
+  OUT: -
+Arsenal
+  Attacker: A. Annous, B. Saka, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, N. Madueke, V. Gyökeres
+  Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, T. Julienne
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
+  OUT: -
