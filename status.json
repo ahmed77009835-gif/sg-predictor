@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:32:53.642194+00:00",
+ "updated": "2026-12-28T08:48:01.711551+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -11,7 +11,21 @@
    "kickoff": "2026-12-26T12:30:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-26T11:54:20.379555+00:00",
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "N. Jackson",
+     "J.  McGinn",
+     "A. Isak"
+    ],
+    "assists": [
+     "J. Manzambi",
+     "J.  McGinn",
+     "F. Wirtz"
+    ],
+    "motm": "J. Manzambi",
+    "xi": false
+   },
    "site": {
     "score": "3-2",
     "scorers": [
@@ -76,14 +90,16 @@
    "state": "finished",
    "sent_at": "2026-12-26T19:24:30.292049+00:00",
    "pick": {
-    "score": "1-2",
+    "score": "1-3",
     "scorers": [
      "T. Barry",
      "E. Haaland",
-     "A. Semenyo"
+     "E. Haaland",
+     "R. Cherki"
     ],
     "assists": [
      "J. Grealish",
+     "J. Gvardiol",
      "J. Doku",
      "R. Cherki"
     ],
@@ -122,23 +138,7 @@
    "kickoff": "2026-12-27T14:00:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-27T13:23:28.331984+00:00",
-   "pick": {
-    "score": "1-3",
-    "scorers": [
-     "S. Cherif",
-     "João Pedro",
-     "C. Palmer",
-     "M. Rogers"
-    ],
-    "assists": [
-     "G. Hamer",
-     "Pedro Neto",
-     "C. Palmer",
-     "M. Rogers"
-    ],
-    "motm": "C. Palmer",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "1-3",
     "scorers": [
@@ -169,25 +169,7 @@
    "kickoff": "2026-12-27T16:30:00.000Z",
    "state": "finished",
    "sent_at": null,
-   "pick": {
-    "score": "3-2",
-    "scorers": [
-     "B. Mbeumo",
-     "B. Mbeumo",
-     "Bruno Fernandes",
-     "L. Delap",
-     "D. Ndoye"
-    ],
-    "assists": [
-     "Bruno Fernandes",
-     "M. Rashford",
-     "M. Mount",
-     "M. Gibbs-White",
-     "L. Netz"
-    ],
-    "motm": "Bruno Fernandes",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": null,
     "scorers": [],
@@ -208,23 +190,7 @@
    "kickoff": "2026-12-27T19:00:00.000Z",
    "state": "finished",
    "sent_at": null,
-   "pick": {
-    "score": "1-3",
-    "scorers": [
-     "E. Nketiah",
-     "K. Havertz",
-     "K. Havertz",
-     "C. Tzolis"
-    ],
-    "assists": [
-     "D. Kamada",
-     "M. Ødegaard",
-     "D. Rice",
-     "M. Ødegaard"
-    ],
-    "motm": "M. Ødegaard",
-    "xi": true
-   },
+   "pick": null,
    "site": {
     "score": "1-2",
     "scorers": [
@@ -254,14 +220,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-2",
+    "score": "1-3",
     "scorers": [
      "T. Barry",
      "E. Haaland",
-     "A. Semenyo"
+     "E. Haaland",
+     "R. Cherki"
     ],
     "assists": [
      "J. Grealish",
+     "J. Gvardiol",
      "J. Doku",
      "R. Cherki"
     ],
@@ -286,9 +254,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T19:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "Bruno Fernandes",
+     "B. Mbeumo",
+     "W. Isidor"
+    ],
+    "assists": [
+     "Bruno Fernandes",
+     "M. Rashford",
+     "N. Sadiki"
+    ],
+    "motm": "Bruno Fernandes",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -307,9 +289,23 @@
    "away_ar": "أرسنال",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T19:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "Rodrigo Muniz",
+     "K. Havertz",
+     "V. Gyökeres"
+    ],
+    "assists": [
+     "A. Iwobi",
+     "D. Rice",
+     "M. Ødegaard"
+    ],
+    "motm": "K. Havertz",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -328,9 +324,23 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T20:15:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "C. Akpom",
+     "C. Palmer",
+     "M. Rogers"
+    ],
+    "assists": [
+     "J. Enciso",
+     "Pedro Neto",
+     "C. Palmer"
+    ],
+    "motm": "C. Palmer",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -349,9 +359,23 @@
    "away_ar": "ليفربول",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T20:15:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "N. Jackson",
+     "J.  McGinn",
+     "A. Isak"
+    ],
+    "assists": [
+     "J. Manzambi",
+     "J.  McGinn",
+     "F. Wirtz"
+    ],
+    "motm": "J. Manzambi",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
