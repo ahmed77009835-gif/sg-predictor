@@ -1,11 +1,11 @@
-# updated 2026-12-28 23:57 (local time)
+# updated 2026-12-29 00:58 (local time)
 
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
 Everton
   Attacker: B. Graham, B. Johnson, T. Barry
-  Midfielder: A. Maitland-Niles, C. Alcaraz, H. Armstrong, H. Foster, H. Hackney, J. Garner, J. Grealish, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
+  Midfielder: A. Maitland-Niles, C. Alcaraz, H. Armstrong, H. Foster, H. Hackney, J. Garner, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
   Defender: G. Finney, J. Branthwaite, J. O&apos;Brien, J. Tarkowski, M. Keane, M. Röhl, V. Mykolenko, W. Tamen
-  OUT: C. Nørgaard (Achilles Tendon Injury)
+  OUT: C. Nørgaard (Achilles Tendon Injury), J. Grealish (Loan Agreement)
 Manchester City
   Attacker: Allan, E. Haaland, I. Ndiaye, R. McAidoo
   Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, Matheus Nunes, P. Foden, R. Cherki
@@ -19,10 +19,10 @@ Manchester United
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, R. Munro
   OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), P. Dorgu (Injury), C. Baleba (Hamstring Injury), B. Šeško (Leg Injury), Matheus Cunha (Illness)
 Sunderland
-  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, T. Ogunsuyi, Timur Tuterov, W. Isidor
+  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, R. Mundle, T. Ogunsuyi, Timur Tuterov, W. Isidor
   Midfielder: C. Dinsdale, D. Methalie, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Sadiki, T. Proctor
   Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele, Reinildo, T. Hume
-  OUT: O. Alderete (Personal Reasons), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fée (Muscle Injury), G. Xhaka (Calf Injury), T. Meunier (Muscle Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), N. Angulo (Yellow Cards), R. Mundle (Knee Injury)
+  OUT: O. Alderete (Personal Reasons), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fée (Muscle Injury), G. Xhaka (Calf Injury), T. Meunier (Muscle Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), N. Angulo (Yellow Cards)
 
 ### Fulham v Arsenal  [Premier League]  Wed 30/12 23:30
 Fulham
@@ -33,8 +33,8 @@ Fulham
 Arsenal
   Attacker: A. Annous, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
   Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: Kepa (Personal Reasons), B. Saka (Thigh Injury)
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
+  OUT: Kepa (Personal Reasons), J. Timber (Injury), B. Saka (Thigh Injury)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
