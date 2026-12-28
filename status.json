@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:25:44.787482+00:00",
+ "updated": "2026-12-28T00:40:51.305738+00:00",
  "matches": [
   {
    "id": "1088009",
@@ -15,20 +15,20 @@
    "site": {
     "score": "3-2",
     "scorers": [
-     "Nicolas Jackson",
-     "Nicolas Jackson",
-     "Emiliano Buendía",
+     "N. Jackson",
+     "N. Jackson",
+     "E. Buendía",
      "D. Calvert-Lewin",
-     "Harry Wilson"
+     "H. Wilson"
     ],
     "assists": [
-     "Emiliano Buendía",
-     "Ian Maatsen",
-     "John McGinn",
-     "Harry Wilson",
+     "E. Buendía",
+     "I. Maatsen",
+     "J.  McGinn",
+     "H. Wilson",
      "J. Justin"
     ],
-    "motm": "Nicolas Jackson"
+    "motm": "N. Jackson"
    },
    "result": "2-0",
    "real_motm": "J. Manzambi",
@@ -48,16 +48,16 @@
    "site": {
     "score": "1-3",
     "scorers": [
-     "Mohamed Belloumi",
+     "M. Belloumi",
      "A. Isak",
      "A. Isak",
      "Víctor Muñoz"
     ],
     "assists": [
-     "Sorba Thomas",
-     "Dominik Szoboszlai",
-     "Jeremie Frimpong",
-     "Milos Kerkez"
+     "S. Thomas",
+     "D. Szoboszlai",
+     "J. Frimpong",
+     "M. Kerkez"
     ],
     "motm": "A. Isak"
    },
@@ -93,17 +93,17 @@
    "site": {
     "score": "2-3",
     "scorers": [
-     "Harvey Barnes",
+     "H. Barnes",
      "M. Fernandez-Pardo",
      "E. Haaland",
      "E. Haaland",
-     "Antoine Semenyo"
+     "A. Semenyo"
     ],
     "assists": [
-     "Jacob Murphy",
+     "J. Murphy",
      "Joelinton",
-     "Jeremy Doku",
-     "Antoine Semenyo",
+     "J. Doku",
+     "A. Semenyo",
      "E. Anderson"
     ],
     "motm": "E. Haaland"
@@ -142,18 +142,18 @@
    "site": {
     "score": "1-3",
     "scorers": [
-     "Sidiki Cherif",
+     "S. Cherif",
      "João Pedro",
-     "Cole Palmer",
-     "Morgan Rogers"
+     "C. Palmer",
+     "M. Rogers"
     ],
     "assists": [
-     "Gustavo Hamer",
+     "G. Hamer",
      "Pedro Neto",
-     "Cole Palmer",
-     "Morgan Rogers"
+     "C. Palmer",
+     "M. Rogers"
     ],
-    "motm": "Cole Palmer"
+    "motm": "C. Palmer"
    },
    "result": "1-3",
    "real_motm": "João Pedro",
@@ -229,12 +229,12 @@
     "score": "1-2",
     "scorers": [
      "Yeremy Pino",
-     "Christos Tzolis",
+     "C. Tzolis",
      "K. Havertz"
     ],
     "assists": [
-     "Dario Osorio",
-     "Christos Tzolis",
+     "D. Osorio",
+     "C. Tzolis",
      "K. Havertz"
     ],
     "motm": "K. Havertz"

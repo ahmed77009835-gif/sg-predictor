@@ -1,61 +1,61 @@
-# updated 2026-12-28 03:40 (local time)
+# updated 2026-12-28 04:40 (local time)
 
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
 Everton
   Attacker: B. Graham, B. Johnson, T. Barry
   Midfielder: A. Maitland-Niles, C. Alcaraz, H. Armstrong, H. Foster, H. Hackney, J. Garner, J. Grealish, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
   Defender: G. Finney, J. Branthwaite, J. O&apos;Brien, J. Tarkowski, M. Keane, M. Röhl, V. Mykolenko, W. Tamen
-  OUT: C. Norgaard (Achilles Tendon Injury)
+  OUT: C. Nørgaard (Achilles Tendon Injury)
 Manchester City
-  Attacker: Allan, Antoine Semenyo, E. Haaland, R. McAidoo
-  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, Enzo Fernández, F. Samba, Iliman Ndiaye, Jeremy Doku, Matheus Nunes, P. Foden, Rayan Cherki
-  Defender: A. Khusanov, Josko Gvardiol, K. Braithwaite, M. Guéhi, Nico O'Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovacic (Inactive)
+  Attacker: A. Semenyo, Allan, E. Haaland, R. McAidoo
+  Midfielder: A. Bouaddi, D. Oliver, E. Anderson, E. Fernández, F. Samba, I. Ndiaye, J. Doku, Matheus Nunes, P. Foden, R. Cherki
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  OUT: M. Kovačić (Inactive)
 
 ### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30
 Manchester United
-  Attacker: A. Diallo, B. Sesko, J. Gabriel, Joshua Zirkzee, M. Rashford, Matheus Cunha, Shea Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Youri Tielemans
-  Defender: Ayden Heaven, Daniel Armer, Diogo Dalot, H. Amass, Harry Maguire, J. Kamason, L. Martinez, L. Shaw, L. Yoro, M. de Ligt, Noussair Mazraoui, Patrick Dorgu, R. Munro
-  OUT: -
+  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, R. Munro
+  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), P. Dorgu (Injury), C. Baleba (Hamstring Injury), B. Šeško (Leg Injury), Matheus Cunha (Illness)
 Sunderland
-  Attacker: B. Brobbey, C. Talbi, F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, R. Mundle, T. Ogunsuyi, Timur Tuterov, W. Isidor
-  Midfielder: A. Browne, C. Dinsdale, C. Rigg, D. Methalie, E. Le Fée, G. Xhaka, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Angulo, N. Sadiki, Reinildo, T. Hume, T. Meunier, T. Proctor
-  Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele, O. Alderete
-  OUT: -
+  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, T. Ogunsuyi, Timur Tuterov, W. Isidor
+  Midfielder: C. Dinsdale, D. Methalie, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Sadiki, Reinildo, T. Hume, T. Proctor
+  Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele
+  OUT: O. Alderete (Personal Reasons), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fée (Muscle Injury), G. Xhaka (Calf Injury), N. Angulo (Yellow Cards), T. Meunier (Muscle Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), R. Mundle (Knee Injury)
 
 ### Fulham v Arsenal  [Premier League]  Wed 30/12 23:30
 Fulham
   Attacker: Gonzalo García, J. Kusi-Asare, Kevin, M. Zepa, Rodrigo Muniz
-  Midfielder: A. Iwobi, C. Nwoko, César Palacios, D. Casey, E. Smith Rowe, H. Larsson, H. Reed, Joshua King, Manuel Ángel, Oscar Bobb, R. Sessegnon, S. Berge, S. Charles, T. Cairney, T. Castagne
+  Midfielder: A. Iwobi, C. Nwoko, César Palacios, D. Casey, E. Smith Rowe, H. Larsson, H. Reed, Manuel Ángel, S. Berge, S. Charles, T. Cairney, T. Castagne
   Defender: A. Robinson, C. Bassey, D. Affengruber, J. Andersen, Jorge Cuenca, K. Tete
-  OUT: -
+  OUT: B. Lecomte (Achilles Tendon Injury), Joshua King (Ankle Injury), Oscar Bobb (Groin Injury), R. Sessegnon (Hamstring Injury)
 Arsenal
-  Attacker: A. Annous, B. Saka, C. O’Neill, Christos Tzolis, K. Havertz, Max Dowman, Noni Madueke, Viktor Gyökeres
-  Midfielder: Bruno Guimarães, D. Rice, Eberechi Eze, I. Ibrahim, Louie George Copley, M. Hashi, Martin Odegaard, Martín Zubimendi, Mikel Merino, T. Julienne
-  Defender: B. Clarke, Ben White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, Jurriën Timber, M. Lewis-Skelly, M. Salmon, M. Washington, Piero Hincapié, Riccardo Calafiori, W. Saliba
+  Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
   OUT: -
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
-  Attacker: C. Akpom, D. Maeda, Emersonn, J. Clarke, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
-  Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, A. Ouattara, C. Compton, E. Palacios, Florentino, L. Davis, M. Núñez, S. Lukić
-  Defender: C. Kipré, D. Furlong, D. O&apos;Shea, I. Diop, J. Greaves
-  OUT: -
+  Attacker: C. Akpom, D. Maeda, J. Clarke, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
+  Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, C. Compton, Florentino, M. Núñez, S. Lukić
+  Defender: A. Ouattara, C. Kipré, D. O&apos;Shea, I. Diop, J. Greaves, L. Davis
+  OUT: D. Furlong (Knee Injury), E. Palacios (Hamstring Injury), Emersonn (Knee Injury)
 Chelsea
-  Attacker: Danny Welbeck, E. Emegha, Estêvão, J. Bynoe-Gittens, João Pedro
-  Midfielder: Cole Palmer, Geovany Quenda, Harrison Bettoni, Jordan Henderson, M. Nicoll-Jazuli, Moises Caicedo, Morgan Rogers, Pedro Neto, R. Watson, Romeo Lavia, Valentin Barco
-  Defender: A. Anselmino, Denner, J. Hato, Joshua Kofi Acheampong, L. Colwill, M. Palestra, Malo Gusto, Maxence Lacroix, O. Subuloye, Pep Chavarría, R. James, Wesley Fofana
-  OUT: -
+  Attacker: D. Welbeck, J. Bynoe-Gittens
+  Midfielder: C. Palmer, Estêvão, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
+  Defender: Denner, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, M. Palestra, O. Subuloye, Pep Chavarría, W. Fofana
+  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), R. James (Knee Injury), E. Emegha (Hamstring Injury), João Pedro (Injury)
 
 ### Aston Villa v Liverpool  [Premier League]  Thu 31/12 00:15
 Aston Villa
-  Attacker: A. Garnacho, Brian Madjo, George Hemmings, Ibrahim Mbaye, Nicolas Jackson, T. Abraham, T. Mulley
-  Midfielder: Alysson Edward, Boubacar Kamara, Emiliano Buendía, J. Jimoh, J. Manzambi, John McGinn, João Gomes, L. Goretzka, R. Fortes, Ross Barkley
-  Defender: Aaron Wan-Bissaka, Ian Maatsen, L. Bogarde, M. Cissé, Matteo Ruggeri, Matty Cash, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings, V. Lindelöf
-  OUT: -
+  Attacker: A. Garnacho, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
+  Midfielder: B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, L. Bogarde, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
+  OUT: V. Lindelöf (Hamstring Injury), Alysson Edward (Personal Reasons), João Gomes (Red Card), L. Goretzka (Muscle Injury)
 Liverpool
-  Attacker: A. Isak, Federico Chiesa, J. Danns, J. Lambie, Joshua Abe, Lewis Koumas, Rio Ngumoha, Víctor Muñoz, W. Wright
-  Midfielder: Alexis Mac Allister, B. Barcola, C. Gakpo, Florian Wirtz, J. McConnell, M. Laffey, R. Gravenberch, T. Nyoni, W. Endo
-  Defender: Dominik Szoboszlai, J. Gomez, J. Jacquet, Jeremie Frimpong, Konstantinos Tsimikas, L. Chambers, Milos Kerkez, R. Araújo, T. Ndiaye, V. van Dijk, W. Omoruyi
-  OUT: G. Leoni (Jumpers Knee)
+  Attacker: A. Isak, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz, W. Wright
+  Midfielder: A. Mac Allister, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
+  Defender: D. Szoboszlai, G. Leoni, J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, R. Araújo, T. Ndiaye, W. Omoruyi
+  OUT: M. Kerkez (Yellow Cards), V. van Dijk (Knee Injury), B. Barcola (Injury), C. Gakpo (Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), A. Nallo (Leg Injury)
