@@ -1,55 +1,6 @@
 {
- "updated": "2026-12-28T19:58:03.096404+00:00",
+ "updated": "2026-12-28T20:13:09.302416+00:00",
  "matches": [
-  {
-   "id": "162",
-   "home": "Newcastle",
-   "away": "Manchester City",
-   "home_ar": null,
-   "away_ar": "مانشستر سيتي",
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-26T20:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-26T19:24:30.292049+00:00",
-   "pick": {
-    "score": "1-3",
-    "scorers": [
-     "T. Barry",
-     "E. Haaland",
-     "E. Haaland",
-     "R. Cherki"
-    ],
-    "assists": [
-     "J. Grealish",
-     "J. Gvardiol",
-     "J. Doku",
-     "R. Cherki"
-    ],
-    "motm": "E. Haaland",
-    "xi": false
-   },
-   "site": {
-    "score": "2-3",
-    "scorers": [
-     "H. Barnes",
-     "M. Fernandez-Pardo",
-     "E. Haaland",
-     "E. Haaland",
-     "A. Semenyo"
-    ],
-    "assists": [
-     "J. Murphy",
-     "Joelinton",
-     "J. Doku",
-     "A. Semenyo",
-     "E. Anderson"
-    ],
-    "motm": "E. Haaland"
-   },
-   "result": "1-2",
-   "real_motm": "E. Haaland",
-   "points": null
-  },
   {
    "id": "170",
    "home": "Coventry",
