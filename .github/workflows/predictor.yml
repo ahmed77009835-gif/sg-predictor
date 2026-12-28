@@ -5,8 +5,13 @@ name: predictor
 # The timer below is only a backup that restarts the chain if it ever stops.
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
+  # A new pick pushed by the line-up checks also starts a run (if none is running),
+  # so a broken chain can no longer make a prediction miss its kickoff.
+  push:
+    branches: [main]
+    paths: [picks.json]
 
 permissions:
   contents: write
