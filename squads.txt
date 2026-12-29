@@ -1,16 +1,16 @@
-# updated 2026-12-29 23:46 (local time)
+# updated 2026-12-29 23:49 (local time)
 
 ### Everton v Manchester City  [Premier League]  Wed 30/12 00:15
-Everton
-  Attacker: B. Graham, B. Johnson, T. Barry
-  Midfielder: A. Maitland-Niles, C. Alcaraz, H. Armstrong, H. Foster, H. Hackney, J. Garner, K. Dewsbury-Hall, Malik Olayiwola, T. Dibling, Tyrique George
-  Defender: G. Finney, J. Branthwaite, J. O&apos;Brien, J. Tarkowski, M. Keane, M. Röhl, V. Mykolenko, W. Tamen
-  OUT: C. Nørgaard (Achilles Tendon Injury), J. Grealish (Loan Agreement)
-Manchester City
-  Attacker: Allan, E. Haaland, I. Ndiaye, R. McAidoo
-  Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, Matheus Nunes, P. Foden, R. Cherki
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
-  OUT: M. Kovačić (Inactive)
+Everton  (OFFICIAL LINEUP OUT)
+  Attacker: B. Graham, C. Alcaraz *XI, T. Barry, T. Dibling
+  Midfielder: A. Maitland-Niles, B. Johnson *XI, H. Armstrong *XI, H. Hackney, J. Garner *XI, K. Dewsbury-Hall *XI, M. Röhl, Tyrique George *XI
+  Defender: J. Branthwaite *XI, J. O&apos;Brien *XI, J. Tarkowski *XI, M. Keane, V. Mykolenko *XI
+  OUT: G. Finney (Not in official match squad), W. Tamen (Not in official match squad), C. Nørgaard (Achilles Tendon Injury), H. Foster (Not in official match squad), J. Grealish (Loan Agreement), Malik Olayiwola (Not in official match squad)
+Manchester City  (OFFICIAL LINEUP OUT)
+  Attacker: Allan, E. Haaland *XI, I. Ndiaye
+  Midfielder: A. Bouaddi *XI, A. Semenyo *XI, E. Anderson *XI, E. Fernández, J. Doku *XI, P. Foden, R. Cherki *XI
+  Defender: A. Khusanov, J. Gvardiol, M. Guéhi *XI, Matheus Nunes *XI, N. O&apos;Reilly *XI, R. Lewis, Rúben Dias *XI, Vitor Nunes
+  OUT: M. Bettinelli (Not in official match squad), K. Braithwaite (Not in official match squad), R. Aït-Nouri (Not in official match squad), D. Oliver (Not in official match squad), F. Samba (Not in official match squad), M. Kovačić (Inactive), R. McAidoo (Not in official match squad), J. Wilson-Esbrand (Not in official match squad)
 
 ### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30
 Manchester United
