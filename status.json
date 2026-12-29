@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:38:03.074508+00:00",
+ "updated": "2026-12-29T08:53:07.263543+00:00",
  "matches": [
   {
    "id": "170",
@@ -93,18 +93,16 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-3",
+    "score": "1-2",
     "scorers": [
      "T. Barry",
      "E. Haaland",
-     "E. Haaland",
-     "R. Cherki"
+     "A. Semenyo"
     ],
     "assists": [
-     "J. Grealish",
-     "J. Gvardiol",
+     "K. Dewsbury-Hall",
      "J. Doku",
-     "R. Cherki"
+     "J. Gvardiol"
     ],
     "motm": "E. Haaland",
     "xi": false
@@ -202,12 +200,12 @@
    "pick": {
     "score": "1-2",
     "scorers": [
-     "C. Akpom",
+     "Z. Flemming",
      "C. Palmer",
      "M. Rogers"
     ],
     "assists": [
-     "J. Enciso",
+     "J. Clarke",
      "Pedro Neto",
      "C. Palmer"
     ],
@@ -244,7 +242,7 @@
     "assists": [
      "J. Manzambi",
      "J.  McGinn",
-     "F. Wirtz"
+     "D. Szoboszlai"
     ],
     "motm": "J. Manzambi",
     "xi": false
