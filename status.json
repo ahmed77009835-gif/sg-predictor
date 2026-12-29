@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-29T13:57:31.242770+00:00",
+ "updated": "2026-12-29T14:12:38.942785+00:00",
  "matches": [
-  {
-   "id": "170",
-   "home": "Coventry",
-   "away": "Chelsea",
-   "home_ar": null,
-   "away_ar": "تشيلسي",
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-27T14:00:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-27T13:23:28.331984+00:00",
-   "pick": null,
-   "site": {
-    "score": "1-3",
-    "scorers": [
-     "S. Cherif",
-     "João Pedro",
-     "C. Palmer",
-     "M. Rogers"
-    ],
-    "assists": [
-     "G. Hamer",
-     "Pedro Neto",
-     "C. Palmer",
-     "M. Rogers"
-    ],
-    "motm": "C. Palmer"
-   },
-   "result": "1-3",
-   "real_motm": "João Pedro",
-   "points": null
-  },
   {
    "id": "161",
    "home": "Manchester United",
