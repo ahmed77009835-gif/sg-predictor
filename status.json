@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-29T18:59:45.684294+00:00",
+ "updated": "2026-12-29T19:02:51.544450+00:00",
  "matches": [
-  {
-   "id": "166",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "home_ar": null,
-   "away_ar": "أرسنال",
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-27T19:00:00.000Z",
-   "state": "finished",
-   "sent_at": null,
-   "pick": null,
-   "site": {
-    "score": "1-2",
-    "scorers": [
-     "Yeremy Pino",
-     "C. Tzolis",
-     "K. Havertz"
-    ],
-    "assists": [
-     "D. Osorio",
-     "C. Tzolis",
-     "K. Havertz"
-    ],
-    "motm": "K. Havertz"
-   },
-   "result": "1-1",
-   "real_motm": "K. Havertz",
-   "points": null
-  },
   {
    "id": "174",
    "home": "Everton",
