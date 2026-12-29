@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:01:14.885108+00:00",
+ "updated": "2026-12-29T22:16:22.925212+00:00",
  "matches": [
   {
    "id": "174",
@@ -9,7 +9,7 @@
    "away_ar": "مانشستر سيتي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-29T20:15:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-29T20:02:15.432501+00:00",
    "pick": {
     "score": "1-2",
@@ -40,8 +40,8 @@
     ],
     "motm": "E. Haaland"
    },
-   "result": null,
-   "real_motm": null,
+   "result": "0-0",
+   "real_motm": "G. Rulli",
    "points": null
   },
   {
