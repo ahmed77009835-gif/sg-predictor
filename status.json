@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:59:09.650717+00:00",
+ "updated": "2026-12-29T20:02:19.386975+00:00",
  "matches": [
   {
    "id": "174",
@@ -9,8 +9,8 @@
    "away_ar": "مانشستر سيتي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-29T20:15:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2026-12-29T20:02:15.432501+00:00",
    "pick": {
     "score": "1-2",
     "scorers": [
@@ -27,10 +27,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-2",
+    "scorers": [
+     "T. Barry",
+     "E. Haaland",
+     "A. Semenyo"
+    ],
+    "assists": [
+     "K. Dewsbury-Hall",
+     "J. Doku",
+     "J. Gvardiol"
+    ],
+    "motm": "E. Haaland"
    },
    "result": null,
    "real_motm": null,
