@@ -1,4 +1,4 @@
-# updated 2026-12-30 23:48 (local time)
+# updated 2026-12-30 23:51 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
@@ -31,8 +31,8 @@ Brighton
   Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Dunk, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
   OUT: E. Ferguson (Sprained Ankle)
 Manchester United
-  Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, Marcus Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
 

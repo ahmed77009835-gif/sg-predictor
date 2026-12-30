@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:48:27.922846+00:00",
+ "updated": "2026-12-30T19:51:39.799543+00:00",
  "matches": [
   {
    "id": "174",
@@ -58,8 +58,8 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "M. Rashford",
-     "B. Mbeumo",
+     "Marcus Rashford",
+     "Bryan Mbeumo",
      "W. Isidor"
     ],
     "assists": [
@@ -71,7 +71,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "39348",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "173",
