@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:14:31.340008+00:00",
+ "updated": "2026-12-30T20:29:36.067160+00:00",
  "matches": [
   {
    "id": "174",
@@ -58,8 +58,8 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "M. Rashford",
-     "B. Mbeumo",
+     "Marcus Rashford",
+     "Bryan Mbeumo",
      "W. Isidor"
     ],
     "assists": [
@@ -114,9 +114,9 @@
     "score": "1-3",
     "scorers": [
      "Rodrigo Muniz",
-     "K. Havertz",
-     "K. Havertz",
-     "N. Madueke"
+     "Kai Havertz",
+     "Kai Havertz",
+     "Noni Madueke"
     ],
     "assists": [
      "A. Iwobi",
@@ -124,7 +124,7 @@
      "D. Rice",
      "M. Ødegaard"
     ],
-    "motm": "K. Havertz"
+    "motm": "Kai Havertz"
    },
    "result": null,
    "real_motm": null,
