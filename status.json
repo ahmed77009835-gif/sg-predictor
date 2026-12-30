@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:11:21.208699+00:00",
+ "updated": "2026-12-30T20:14:31.340008+00:00",
  "matches": [
   {
    "id": "174",
@@ -58,8 +58,8 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "Marcus Rashford",
-     "Bryan Mbeumo",
+     "M. Rashford",
+     "B. Mbeumo",
      "W. Isidor"
     ],
     "assists": [
@@ -116,7 +116,7 @@
      "Rodrigo Muniz",
      "K. Havertz",
      "K. Havertz",
-     "Noni Madueke"
+     "N. Madueke"
     ],
     "assists": [
      "A. Iwobi",
@@ -138,7 +138,7 @@
    "away_ar": "تشيلسي",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T20:15:00.000Z",
-   "state": "sent_early",
+   "state": "locked",
    "sent_at": "2026-12-30T20:01:13.218381+00:00",
    "pick": {
     "score": "1-2",
@@ -181,7 +181,7 @@
    "away_ar": "ليفربول",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T20:15:00.000Z",
-   "state": "sent_early",
+   "state": "locked",
    "sent_at": "2026-12-30T20:01:13.218414+00:00",
    "pick": {
     "score": "3-2",

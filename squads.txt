@@ -1,4 +1,4 @@
-# updated 2026-12-31 00:11 (local time)
+# updated 2026-12-31 00:14 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15  (you predicted)
 Ipswich  (OFFICIAL LINEUP OUT)
@@ -31,9 +31,9 @@ Brighton
   Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Dunk, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
   OUT: E. Ferguson (Sprained Ankle)
 Manchester United
-  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, Marcus Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Yoro, Lisandro Martínez, Luke Shaw, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
+  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, M. Rashford, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
 
 ### Rayo Vallecano v Atletico Madrid  [La Liga]  Sat 02/01 17:00
@@ -74,8 +74,8 @@ Coventry
 
 ### Arsenal v Ipswich  [Premier League]  Sat 02/01 19:00
 Arsenal
-  Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, Noni Madueke, T. Julienne
+  Attacker: A. Annous, B. Saka, C. O’Neill, Kai Havertz, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães, Christos Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, Noni Madueke, T. Julienne
   Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, Piero Hincapié, R. Calafiori, W. Saliba
   OUT: -
 Ipswich
