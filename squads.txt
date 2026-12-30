@@ -1,28 +1,4 @@
-# updated 2026-12-30 23:29 (local time)
-
-### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30  (you predicted)
-Manchester United
-  Attacker: A. Diallo, J. Gabriel, M. Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, Lisandro Martínez, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Yoro (Hamstring Injury), M. de Ligt (Injury), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Šeško (Leg Injury), J. Zirkzee (Illness), Matheus Cunha (Illness)
-Sunderland
-  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, T. Ogunsuyi, Timur Tuterov, W. Isidor
-  Midfielder: C. Dinsdale, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Sadiki, T. Proctor
-  Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, D. Methalie, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele, Reinildo, T. Hume
-  OUT: O. Alderete (Personal Reasons), T. Meunier (Muscle Injury), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fée (Muscle Injury), G. Xhaka (Calf Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), N. Angulo (Yellow Cards), R. Mundle (Knee Injury)
-
-### Fulham v Arsenal  [Premier League]  Wed 30/12 23:30  (you predicted)
-Fulham
-  Attacker: A. Iwobi, Gonzalo García, J. Kusi-Asare, Kevin, M. Zepa, Rodrigo Muniz
-  Midfielder: C. Nwoko, César Palacios, D. Casey, E. Smith Rowe, H. Larsson, H. Reed, Manuel Ángel, S. Berge, S. Charles, T. Cairney
-  Defender: A. Robinson, C. Bassey, D. Affengruber, J. Andersen, Jorge Cuenca, K. Tete, T. Castagne
-  OUT: B. Lecomte (Achilles Tendon Injury), Joshua King (Ankle Injury), Oscar Bobb (Groin Injury), R. Sessegnon (Hamstring Injury)
-Arsenal
-  Attacker: A. Annous, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, N. Madueke, V. Gyökeres
-  Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: Kepa (Personal Reasons), B. Saka (Thigh Injury)
+# updated 2026-12-30 23:32 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
