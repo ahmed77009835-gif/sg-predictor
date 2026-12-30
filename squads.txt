@@ -1,4 +1,4 @@
-# updated 2026-12-30 23:57 (local time)
+# updated 2026-12-31 00:01 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich  (OFFICIAL LINEUP OUT)
@@ -14,7 +14,7 @@ Chelsea  (OFFICIAL LINEUP OUT)
 
 ### Aston Villa v Liverpool  [Premier League]  Thu 31/12 00:15
 Aston Villa  (OFFICIAL LINEUP OUT)
-  Attacker: A. da Rocha, Brian Madjo, N. Jackson *XI
+  Attacker: Alysson Edward, Brian Madjo, N. Jackson *XI
   Midfielder: B. Kamara *XI, E. Buendía, George Hemmings, I. Mbaye *XI, J.  McGinn *XI, J. Manzambi *XI, R. Barkley, T. Harwood-Bellis *XI
   Defender: A. Wan-Bissaka, I. Maatsen *XI, M. Cash *XI, M. Cissé, M. Ruggeri, Pau Torres *XI, T. Mings *XI
   OUT: J. Wright (Not in official match squad), T. Bloomfield (Not in official match squad), T. Carroll (Not in official match squad), V. Lindelof (Hamstring Injury), J. Jimoh (Not in official match squad), Joao Gomes (Red Card), L. Bogarde (Not in official match squad), L. Goretzka (Muscle Injury), R. Fortes (Not in official match squad), A. Garnacho (Not in official match squad), T. Abraham (Not in official match squad), T. Mulley (Not in official match squad), T. Katsukunya (Not in official match squad), T. Patterson (Not in official match squad), Y. Ozcan (Not in official match squad), Y. Ozcan (Not in official match squad)
@@ -31,8 +31,8 @@ Brighton
   Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Dunk, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
   OUT: E. Ferguson (Sprained Ankle)
 Manchester United
-  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, M. Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, Marcus Rashford, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
 
@@ -75,8 +75,8 @@ Coventry
 ### Arsenal v Ipswich  [Premier League]  Sat 02/01 19:00
 Arsenal
   Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
-  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
+  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, Noni Madueke, T. Julienne
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, Piero Hincapié, R. Calafiori, W. Saliba
   OUT: -
 Ipswich
   Attacker: A. Fatawu, C. Akpom, Emersonn, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
@@ -118,4 +118,16 @@ AC Milan
   Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson, S. Chukwueze
   Midfielder: A. Cissè, A. Jashari, A. Rabiot, A. Saelemaekers, C. Comotto, Diego Moreira, F. Pandolfi, L. Modrić, L. Ossola, R. Loftus-Cheek, S. Vos, Y. Musah
   Defender: D. Bartesaghi, E. Cisse, F. Terracciano, F. Tomori, K. De Winter, M. Gabbia, Mario Gila, N. Perera, P. Estupiñán, S. Bocoum, S. Pavlović, V. Vladimirov
+  OUT: -
+
+### Espanyol v Barcelona  [La Liga]  Sun 03/01 00:00
+Espanyol
+  Attacker: J. Peries, Javi Puado, Jofre Carreras, Kike García, Makar Kotovshchikov, Marcos Fernández, Roberto Fernández, T. Dolan, V. Mullerat
+  Midfielder: A. Santiago, Bryan Zaragoza, Edu Expósito, Gabriel Moscardo, Javier Hernandez, O. El Hilali, Pere Milla, Pol Lozano, Rafel Bauzà, Roger Hinojo, Urko González, Álex Calatrava
+  Defender: Adama Timera, C. Riedel, Gorosabel, J. A. Lopez, L. Cabrera, Q. Hartman, Unai Núñez, V. Drkušić
+  OUT: -
+Barcelona
+  Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Lamine Yamal, R. Bardghji, Raphinha, Òscar Gistau
+  Midfielder: B. Farinas, Dani Olmo, E. Tunkara, F. de Jong, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
+  Defender: A. Campos, A. Christensen, Alejandro Balde, Eric García, Gerard Martín, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
   OUT: -
