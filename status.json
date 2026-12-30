@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:16:05.342903+00:00",
+ "updated": "2026-12-30T22:31:09.106256+00:00",
  "matches": [
   {
    "id": "174",
@@ -171,7 +171,7 @@
    "away_ar": "ليفربول",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2026-12-30T20:15:00.000Z",
-   "state": "locked",
+   "state": "finished",
    "sent_at": "2026-12-30T20:01:13.218414+00:00",
    "pick": {
     "score": "3-2",
@@ -210,19 +210,9 @@
     ],
     "motm": "Johan Manzambi"
    },
-   "result": null,
-   "real_motm": null,
-   "points": {
-    "total": 1,
-    "scorers": [
-     {
-      "player_id": "513",
-      "goals": 1,
-      "points": 1
-     }
-    ],
-    "assists": []
-   }
+   "result": "2-5",
+   "real_motm": "F. Wirtz",
+   "points": null
   },
   {
    "id": "186",
@@ -419,67 +409,67 @@
   {
    "rank": 1,
    "name": "عبيدة",
-   "points": 1267,
+   "points": 1271,
    "me": false
   },
   {
    "rank": 2,
    "name": "نضال",
-   "points": 1175,
+   "points": 1176,
    "me": false
   },
   {
    "rank": 3,
    "name": "مصطفى",
-   "points": 1164,
+   "points": 1165,
    "me": false
   },
   {
    "rank": 4,
    "name": "أدهم جاسم",
-   "points": 1152,
+   "points": 1153,
    "me": false
   },
   {
    "rank": 5,
    "name": "طارق",
-   "points": 1146,
+   "points": 1149,
    "me": false
   },
   {
    "rank": 6,
    "name": "محمد ملا",
-   "points": 1143,
+   "points": 1146,
    "me": false
   },
   {
    "rank": 7,
-   "name": "محمد أبو روميه",
-   "points": 1126,
+   "name": "مفيد",
+   "points": 1128,
    "me": false
   },
   {
    "rank": 8,
-   "name": "مفيد",
-   "points": 1126,
+   "name": "محمد أبو روميه",
+   "points": 1127,
    "me": false
   },
   {
    "rank": 9,
    "name": "بشير",
-   "points": 1096,
+   "points": 1100,
    "me": false
   },
   {
    "rank": 10,
    "name": "أحمد جاسم",
-   "points": 1059,
+   "points": 1060,
    "me": true
   },
   {
    "rank": 11,
    "name": "أبو نضال",
-   "points": 1033,
+   "points": 1034,
    "me": false
   },
   {
