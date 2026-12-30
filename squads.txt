@@ -1,4 +1,4 @@
-# updated 2026-12-31 02:16 (local time)
+# updated 2026-12-31 03:16 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -39,7 +39,7 @@ Lazio
 ### Liverpool v Coventry  [Premier League]  Sat 02/01 19:00
 Liverpool
   Attacker: Alexander Isak, C. Gakpo, Federico Chiesa, J. Danns, J. Lambie, Joshua Abe, Lewis Koumas, Rio Ngumoha, Víctor Muñoz, W. Wright
-  Midfielder: Alexis Mac Allister, Bradley Barcola, Florian Wirtz, J. McConnell, Jeremie Frimpong, M. Laffey, R. Gravenberch, Treymaurice Nyoni, W. Endo
+  Midfielder: Alexis Mac Allister, Bradley Barcola, F. Wirtz, J. McConnell, Jeremie Frimpong, M. Laffey, R. Gravenberch, Treymaurice Nyoni, W. Endo
   Defender: Dominik Szoboszlai, J. Jacquet, Joe Gomez, Konstantinos Tsimikas, L. Chambers, M. Kerkez, Ronald Araujo, T. Ndiaye, V. van Dijk, W. Omoruyi
   OUT: Giovanni Leoni (Jumpers Knee)
 Coventry
