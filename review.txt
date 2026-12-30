@@ -1,26 +1,28 @@
-# prediction review - 2026-12-31 00:29 (last 45 days, 100 of your predictions)
+# prediction review - 2026-12-31 01:30 (last 45 days, 102 of your predictions)
 
-outcome correct: 49/100 = 49%   exact: 5/100 = 5%   man of match: 17/100 = 17%
-draws: predicted 4/100 (4%), real 31/100 (31%)
+outcome correct: 51/102 = 50%   exact: 5/102 = 5%   man of match: 17/102 = 17%
+draws: predicted 4/102 (4%), real 31/102 (30%)
   when we predicted a draw it was right 0/4
-avg goals: predicted 2.20-1.87 (total 4.07), real 1.81-1.67 (total 3.48)
+avg goals: predicted 2.19-1.87 (total 4.06), real 1.80-1.66 (total 3.46)
 picked winner but it went the other way / draw: 47 (of these ended in a draw: 31)
-when we predicted a 1-goal win, the match was a draw 18/44 (41%)
+when we predicted a 1-goal win, the match was a draw 18/45 (40%)
 (the site does not show real scorers per player here - scorer hit rate not available)
-outcome by competition: Premier League 13/31, Serie A 10/22, La Liga 18/24, UEFA Champions League 8/23
-teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, Arsenal 2/9, AS Roma 2/7, Chelsea 2/7, Crystal Palace 1/3, Manchester City 4/10, Inter 3/7
+outcome by competition: Premier League 15/33, Serie A 10/22, La Liga 18/24, UEFA Champions League 8/23
+teams we read worst (outcome right / games): Brentford 0/3, Napoli 1/7, AS Roma 2/7, Chelsea 2/7, Arsenal 3/10, Crystal Palace 1/3, Manchester City 4/10, Inter 3/7
 
 # who wins man of the match (all finished games)
-position: Midfielder 52%, Attacker 33%, Defender 12%, Goalkeeper 4%
-team: winner 68%, draw 30%, loser 2%
+position: Midfielder 52%, Attacker 33%, Defender 11%, Goalkeeper 4%
+team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
+2026-12-30 Fulham v Arsenal: 1-3 -> 1-2 ok | Kai Havertz / C. Tzolis
+2026-12-30 Manchester United v Sunderland: 2-1 -> 2-0 ok | Bruno Fernandes / M. Rashford
 2026-12-29 Everton v Manchester City: 1-2 -> 0-0 WRONG | E. Haaland / E. Anderson
 2026-12-27 Crystal Palace v Arsenal: 1-2 -> 1-1 WRONG | Kai Havertz / Kai Havertz
 2026-12-27 Coventry v Chelsea: 1-3 -> 1-3 EXACT | C. Palmer / João Pedro
 2026-12-26 Newcastle v Manchester City: 2-3 -> 1-2 ok | E. Haaland / E. Haaland
 2026-12-26 Hull City v Liverpool: 1-3 -> 1-1 WRONG | A. Isak / K. Tzolakis
-2026-12-26 Aston Villa v Leeds: 3-2 -> 2-0 ok | N. Jackson / J. Manzambi
+2026-12-26 Aston Villa v Leeds: 3-2 -> 2-0 ok | N. Jackson / Johan Manzambi
 2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Robert Navarro
 2026-12-21 Chelsea v Aston Villa: 3-2 -> 0-2 WRONG | C. Palmer / Alysson Edward
 2026-12-20 Deportivo La Coruna v Real Madrid: 1-3 -> 0-3 ok | Kylian Mbappé / Kylian Mbappé
@@ -30,7 +32,7 @@ team: winner 68%, draw 30%, loser 2%
 2026-12-19 Barcelona v Real Sociedad: 3-1 -> 3-0 ok | Raphinha / Raphinha
 2026-12-19 AS Roma v Juventus: 2-1 -> 0-3 WRONG | D. Malen / R. Kolo Muani
 2026-12-19 Osasuna v Villarreal: 1-2 -> 1-3 ok | G. Mikautadze / G. Mikautadze
-2026-12-19 Liverpool v Tottenham: 2-1 -> 2-1 EXACT | F. Wirtz / C. Gakpo
+2026-12-19 Liverpool v Tottenham: 2-1 -> 2-1 EXACT | Florian Wirtz / C. Gakpo
 2026-12-19 AC Milan v Como: 2-1 -> 1-1 WRONG | C. Pulišić / C. Pulišić
 2026-12-19 Manchester City v Hull City: 3-1 -> 2-1 ok | E. Haaland / E. Haaland
 2026-12-18 Lecce v Inter: 1-3 -> 1-5 ok | Lautaro Martínez / N. Barella
@@ -38,5 +40,3 @@ team: winner 68%, draw 30%, loser 2%
 2026-12-13 Real Madrid v Osasuna: 4-1 -> 5-0 ok | Kylian Mbappé / A. Güler
 2026-12-13 Napoli v AC Milan: 3-2 -> 1-1 WRONG | R. Højlund / S. McTominay
 2026-12-13 Crystal Palace v Manchester United: 2-3 -> 2-1 WRONG | Bruno Fernandes / J. Mateta
-2026-12-13 Deportivo La Coruna v Athletic Club: 2-3 -> 1-1 WRONG | Oihan Sancet / B. Nsongo
-2026-12-13 Inter v Torino: 3-1 -> 3-3 WRONG | Lautaro Martínez / Lautaro Martínez
