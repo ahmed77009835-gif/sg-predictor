@@ -1,4 +1,4 @@
-# updated 2026-12-30 20:30 (local time)
+# updated 2026-12-30 21:31 (local time)
 
 ### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30
 Manchester United
@@ -106,4 +106,28 @@ Ipswich
   Attacker: C. Akpom, D. Maeda, Emersonn, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
   Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, C. Compton, E. Palacios, Florentino, J. Clarke, M. Núñez, S. Lukić
   Defender: A. Ouattara, C. Kipré, D. Furlong, D. O&apos;Shea, I. Diop, J. Greaves, L. Davis
+  OUT: -
+
+### AS Roma v Frosinone  [Serie A]  Sat 02/01 21:00
+AS Roma
+  Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, Rodrigo Mora, S. Castro
+  Midfielder: B. Cristante, D. Rensch, E. Lulli, G. Giammattei, L. Pellegrini, M. Bah, M. Koné, M. Soulé, M. de Roon, N. Molina, N. Pisilli, P. Dybala, Wesley
+  Defender: D. Ghilardi, E. Ndicka, G. Mancini, Hermoso, K. Koulierakis, L. Balerdi, M. Seck
+  OUT: -
+Frosinone
+  Attacker: A. Raimondo, A. Zerbin, D. Bîrligea, S. Fini, T. Bobček
+  Midfielder: A. El Azzouzi, B. Kone, F. Gelli, F. Ghedjemis, F. Grillitsch, G. Calò, G. Kvernadze, L. Hasa, Matteo Cichella, P. Masini, R. Schmid
+  Defender: A. Oyono, A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, I. Monterisi, K. Akpoguma, Omar Fayed, W. Amey
+  OUT: -
+
+### Bournemouth v Aston Villa  [Premier League]  Sat 02/01 21:30
+Bournemouth
+  Attacker: A. Adli, B. Doak, D. Jebbison, E. Kroupi, Evanilson, Á. Rodríguez
+  Midfielder: A. Scott, A. Tóth, C. Stevens, D. Brooks, J. Kluivert, L. Cook, M. Tavernier, Malcom Dacosta, R. Christie, Rayan, T. Adams, Z. Christie
+  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, Harold William, J. Aibangbee, J. Araujo, J. Hill, J. Soler, Juanlu Sánchez, M. Aarons, Álex Jiménez
+  OUT: -
+Aston Villa
+  Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
+  Midfielder: B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, L. Goretzka, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings, V. Lindelöf
   OUT: -
