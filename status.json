@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:39:33.728992+00:00",
+ "updated": "2026-12-30T08:54:38.562740+00:00",
  "matches": [
   {
    "id": "174",
@@ -11,21 +11,7 @@
    "kickoff": "2026-12-29T20:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-29T20:02:15.432501+00:00",
-   "pick": {
-    "score": "1-2",
-    "scorers": [
-     "T. Barry",
-     "E. Haaland",
-     "A. Semenyo"
-    ],
-    "assists": [
-     "K. Dewsbury-Hall",
-     "J. Doku",
-     "J. Gvardiol"
-    ],
-    "motm": "E. Haaland",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "1-2",
     "scorers": [
@@ -57,14 +43,14 @@
    "pick": {
     "score": "2-1",
     "scorers": [
-     "Bruno Fernandes",
+     "M. Rashford",
      "B. Mbeumo",
      "W. Isidor"
     ],
     "assists": [
      "Bruno Fernandes",
-     "M. Rashford",
-     "N. Sadiki"
+     "Bruno Fernandes",
+     "Timur Tuterov"
     ],
     "motm": "Bruno Fernandes",
     "xi": false
@@ -90,16 +76,18 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "1-2",
+    "score": "1-3",
     "scorers": [
      "Rodrigo Muniz",
      "K. Havertz",
-     "V. Gyökeres"
+     "K. Havertz",
+     "N. Madueke"
     ],
     "assists": [
      "A. Iwobi",
      "D. Rice",
-     "M. Ødegaard"
+     "M. Ødegaard",
+     "D. Rice"
     ],
     "motm": "K. Havertz",
     "xi": false
@@ -129,7 +117,7 @@
     "scorers": [
      "Z. Flemming",
      "C. Palmer",
-     "M. Rogers"
+     "D. Welbeck"
     ],
     "assists": [
      "J. Clarke",
@@ -160,16 +148,20 @@
    "state": "waiting",
    "sent_at": null,
    "pick": {
-    "score": "2-1",
+    "score": "3-2",
     "scorers": [
      "N. Jackson",
+     "N. Jackson",
      "J.  McGinn",
-     "A. Isak"
+     "A. Isak",
+     "D. Szoboszlai"
     ],
     "assists": [
      "J. Manzambi",
+     "J. Manzambi",
      "J.  McGinn",
-     "D. Szoboszlai"
+     "J. Frimpong",
+     "A. Mac Allister"
     ],
     "motm": "J. Manzambi",
     "xi": false
