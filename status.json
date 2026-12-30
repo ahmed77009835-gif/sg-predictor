@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:29:36.067160+00:00",
+ "updated": "2026-12-30T20:44:39.365926+00:00",
  "matches": [
   {
    "id": "174",
@@ -207,14 +207,14 @@
     "scorers": [
      "N. Jackson",
      "N. Jackson",
-     "J.  McGinn",
+     "John McGinn",
      "A. Isak",
      "D. Szoboszlai"
     ],
     "assists": [
      "J. Manzambi",
      "J. Manzambi",
-     "J.  McGinn",
+     "John McGinn",
      "J. Frimpong",
      "A. Mac Allister"
     ],
@@ -222,7 +222,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "513",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "186",
