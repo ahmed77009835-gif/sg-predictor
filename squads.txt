@@ -1,28 +1,28 @@
-# updated 2026-12-30 17:28 (local time)
+# updated 2026-12-30 18:29 (local time)
 
 ### Manchester United v Sunderland  [Premier League]  Wed 30/12 23:30
 Manchester United
   Attacker: A. Diallo, J. Gabriel, M. Rashford, S. Lacey, T. Thompson, T. Thompson
   Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, Lisandro Martínez, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Yoro (Hamstring Injury), M. de Ligt (Injury), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Šeško (Leg Injury), J. Zirkzee (Illness), Matheus Cunha (Illness)
+  OUT: L. Yoro (Hamstring Injury), M. de Ligt (Injury), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Sesko (Leg Injury), J. Zirkzee (Illness), M. Cunha (Illness)
 Sunderland
-  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, R. Mundle, T. Ogunsuyi, Timur Tuterov, W. Isidor
+  Attacker: F. Geragusian, F. Scott, J. Angulo, J. Bi, M. Fofana, T. Ogunsuyi, Timur Tuterov, W. Isidor
   Midfielder: C. Dinsdale, H. Diarra, J. Whittaker, Jayden Jones, Jules Ahoka, N. Sadiki, T. Proctor
   Defender: A. Alese, A. Lightfoot, B. Kindon, D. Ballard, D. Methalie, Jenson Jones, K. Danso, L. O&apos;Nien, N. Mukiele, Reinildo, T. Hume
-  OUT: O. Alderete (Personal Reasons), T. Meunier (Muscle Injury), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fée (Muscle Injury), G. Xhaka (Calf Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), N. Angulo (Yellow Cards)
+  OUT: O. Alderete (Personal Reasons), T. Meunier (Muscle Injury), A. Browne (Ankle Injury), C. Rigg (Injury), E. Le Fee (Muscle Injury), G. Xhaka (Calf Injury), B. Brobbey (Thigh Injury), C. Talbi (Muscle Injury), N. Angulo (Yellow Cards), R. Mundle (Knee Injury)
 
 ### Fulham v Arsenal  [Premier League]  Wed 30/12 23:30
 Fulham
   Attacker: A. Iwobi, Gonzalo García, J. Kusi-Asare, Kevin, M. Zepa, Rodrigo Muniz
   Midfielder: C. Nwoko, César Palacios, D. Casey, E. Smith Rowe, H. Larsson, H. Reed, Manuel Ángel, S. Berge, S. Charles, T. Cairney
   Defender: A. Robinson, C. Bassey, D. Affengruber, J. Andersen, Jorge Cuenca, K. Tete, T. Castagne
-  OUT: B. Lecomte (Achilles Tendon Injury), Joshua King (Ankle Injury), Oscar Bobb (Groin Injury), R. Sessegnon (Hamstring Injury)
+  OUT: B. Lecomte (Achilles Tendon Injury), J. King (Ankle Injury), O. Bobb (Groin Injury), R. Sessegnon (Hamstring Injury)
 Arsenal
   Attacker: A. Annous, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, N. Madueke, V. Gyökeres
   Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, T. Julienne
-  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
-  OUT: Kepa (Personal Reasons), J. Timber (Injury), B. Saka (Thigh Injury)
+  Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
+  OUT: K. Arrizabalaga (Personal Reasons), B. Saka (Thigh Injury)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
@@ -34,14 +34,14 @@ Chelsea
   Attacker: D. Welbeck, Estêvão, J. Bynoe-Gittens
   Midfielder: C. Palmer, Geovany Tcherno Quenda, Harrison Bettoni, J. Henderson, M. Caicedo, M. Nicoll-Jazuli, M. Rogers, Pedro Neto, R. Lavia, R. Watson, V. Barco
   Defender: Denner, Joshua Kofi Acheampong, L. Colwill, M. Gusto, M. Lacroix, O. Subuloye, Pep Chavarría, W. Fofana
-  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), M. Palestra (Injury), R. James (Knee Injury), E. Emegha (Hamstring Injury), João Pedro (Knee Injury)
+  OUT: A. Anselmino (Thigh Injury), J. Hato (Back Injury), M. Palestra (Injury), R. James (Knee Injury), E. Emegha (Hamstring Injury), Joao Pedro (Knee Injury)
 
 ### Aston Villa v Liverpool  [Premier League]  Thu 31/12 00:15
 Aston Villa
   Attacker: A. Garnacho, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
   Midfielder: B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, L. Bogarde, R. Barkley, R. Fortes
   Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings
-  OUT: V. Lindelöf (Hamstring Injury), João Gomes (Red Card), L. Goretzka (Muscle Injury), Alysson Edward (Personal Reasons)
+  OUT: V. Lindelof (Hamstring Injury), Joao Gomes (Red Card), L. Goretzka (Muscle Injury), A. da Rocha (Personal Reasons)
 Liverpool
   Attacker: A. Isak, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, Víctor Muñoz, W. Wright
   Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
@@ -55,7 +55,7 @@ Brighton
   Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Dunk, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
   OUT: E. Ferguson (Sprained Ankle)
 Manchester United
-  Attacker: A. Diallo, B. Šeško, J. Gabriel, J. Zirkzee, M. Rashford, Matheus Cunha, S. Lacey, T. Thompson, T. Thompson
+  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, M. Rashford, S. Lacey, T. Thompson, T. Thompson
   Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
@@ -70,4 +70,16 @@ Atletico Madrid
   Attacker: Ademola Lookman, Alejandro Baena Rodríguez, Alexander Sørloth, Jonathan David, Julián Álvarez, Lee Kang-In, Marc Domenech, Sergio Esteban
   Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, Morten Hjulmand, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
   Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
+  OUT: -
+
+### Fiorentina v Lazio  [Serie A]  Sat 02/01 18:00
+Fiorentina
+  Attacker: A. Njie, B. Mazzeo, Beto, F. Croci, Franco Mastantuono, Mateo Pellegrino, Pote, W. Gnonto
+  Midfielder: A. Atta, C. Inao OulaÃ¯, C. Ndour, M. Brescianini, N. Fagioli, Pirro, S. Cianciulli
+  Defender: Arnis Ademi, D. Beldenti, Dodô, João Mário, L. Ranieri, M. Pongračić, R. Corduneanu, R. Drăgușin, V. Valdepenas, Valde, Viery, Álex Jiménez
+  OUT: -
+Lazio
+  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Cancellieri, M. Zaccagni, T. Noslin
+  Midfielder: A. Przyborek, B. Galassi, D. Cataldi, D. Frattesi, F. Dele-Bashiru, K. Taylor, M. Lazzari, N. Rovella, R. Belahyane, V. Farcomeni
+  Defender: A. Marušić, D. Doekhi, Diogo Leite, Filipe Bordon, J. Šutalo, L. Pellegrini, M. Morelli, Nuno Tavares, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
   OUT: -
