@@ -1,4 +1,4 @@
-# updated 2026-12-30 23:54 (local time)
+# updated 2026-12-30 23:57 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich  (OFFICIAL LINEUP OUT)
@@ -14,7 +14,7 @@ Chelsea  (OFFICIAL LINEUP OUT)
 
 ### Aston Villa v Liverpool  [Premier League]  Thu 31/12 00:15
 Aston Villa  (OFFICIAL LINEUP OUT)
-  Attacker: Alysson Edward, Brian Madjo, N. Jackson *XI
+  Attacker: A. da Rocha, Brian Madjo, N. Jackson *XI
   Midfielder: B. Kamara *XI, E. Buendía, George Hemmings, I. Mbaye *XI, J.  McGinn *XI, J. Manzambi *XI, R. Barkley, T. Harwood-Bellis *XI
   Defender: A. Wan-Bissaka, I. Maatsen *XI, M. Cash *XI, M. Cissé, M. Ruggeri, Pau Torres *XI, T. Mings *XI
   OUT: J. Wright (Not in official match squad), T. Bloomfield (Not in official match squad), T. Carroll (Not in official match squad), V. Lindelof (Hamstring Injury), J. Jimoh (Not in official match squad), Joao Gomes (Red Card), L. Bogarde (Not in official match squad), L. Goretzka (Muscle Injury), R. Fortes (Not in official match squad), A. Garnacho (Not in official match squad), T. Abraham (Not in official match squad), T. Mulley (Not in official match squad), T. Katsukunya (Not in official match squad), T. Patterson (Not in official match squad), Y. Ozcan (Not in official match squad), Y. Ozcan (Not in official match squad)
@@ -31,8 +31,8 @@ Brighton
   Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Dunk, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
   OUT: E. Ferguson (Sprained Ankle)
 Manchester United
-  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, Marcus Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: Andrey Santos, Bruno Fernandes, Bryan Mbeumo, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
+  Attacker: A. Diallo, B. Sesko, J. Gabriel, J. Zirkzee, M. Cunha, M. Rashford, S. Lacey, T. Thompson, T. Thompson
+  Midfielder: Andrey Santos, B. Mbeumo, Bruno Fernandes, C. Baleba, J. Fletcher, J. Thwaites, K. Mainoo, M. Mount, T. Fletcher, Y. Tielemans
   Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, L. Yoro, Lisandro Martínez, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
   OUT: -
 
@@ -103,7 +103,7 @@ Bournemouth
   Defender: A. Smith, A. Truffert, António Silva, B. Diakité, Harold William, J. Aibangbee, J. Araujo, J. Hill, J. Soler, Juanlu Sánchez, M. Aarons, Álex Jiménez
   OUT: -
 Aston Villa
-  Attacker: A. Garnacho, A. da Rocha, Brian Madjo, N. Jackson, T. Abraham, T. Mulley
+  Attacker: A. Garnacho, Alysson Edward, Brian Madjo, N. Jackson, T. Abraham, T. Mulley
   Midfielder: B. Kamara, E. Buendía, George Hemmings, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, Joao Gomes, L. Bogarde, L. Goretzka, R. Barkley, R. Fortes, T. Harwood-Bellis
   Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Mings, V. Lindelof
   OUT: -
