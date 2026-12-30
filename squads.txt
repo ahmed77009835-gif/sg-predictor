@@ -1,4 +1,4 @@
-# updated 2026-12-30 23:41 (local time)
+# updated 2026-12-30 23:45 (local time)
 
 ### Ipswich v Chelsea  [Premier League]  Thu 31/12 00:15
 Ipswich
@@ -106,4 +106,16 @@ Aston Villa
   Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
   Midfielder: B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, L. Goretzka, R. Barkley, R. Fortes
   Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, T. Mings, V. Lindelöf
+  OUT: -
+
+### Monza v AC Milan  [Serie A]  Sat 02/01 23:45
+Monza
+  Attacker: C. Ngonge, Dany Mota, E. Zeballos, Gustavo Varela, O. Forson, P. Ciurria, P. Cutrone
+  Midfielder: A. Colpani, Christian Mariani, E. Akinsanmiro, I. Touré, Jay Robinson, L. Colombo, M. Folorunsho, M. Mout, M. Ondoa, M. Pessina, N. Ballabio, Ricardo Mangas
+  Defender: A. Bakoune, A. Carboni, E. Kouadio, J. Ziółkowski, L. Lucchesi, S. Birindelli, S. Goglichidze, V. Antov, Y. Maye
+  OUT: -
+AC Milan
+  Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson, S. Chukwueze
+  Midfielder: A. Cissè, A. Jashari, A. Rabiot, A. Saelemaekers, C. Comotto, Diego Moreira, F. Pandolfi, L. Modrić, L. Ossola, R. Loftus-Cheek, S. Vos, Y. Musah
+  Defender: D. Bartesaghi, E. Cisse, F. Terracciano, F. Tomori, K. De Winter, M. Gabbia, Mario Gila, N. Perera, P. Estupiñán, S. Bocoum, S. Pavlović, V. Vladimirov
   OUT: -
