@@ -1,49 +1,6 @@
 {
- "updated": "2026-12-31T20:05:36.030191+00:00",
+ "updated": "2026-12-31T20:20:40.476331+00:00",
  "matches": [
-  {
-   "id": "174",
-   "home": "Everton",
-   "away": "Manchester City",
-   "home_ar": null,
-   "away_ar": "مانشستر سيتي",
-   "comp": "الدوري الإنجليزي",
-   "kickoff": "2026-12-29T20:15:00.000Z",
-   "state": "finished",
-   "sent_at": "2026-12-29T20:02:15.432501+00:00",
-   "pick": {
-    "score": "2-1",
-    "scorers": [
-     "G. Rutter",
-     "Y. Minteh",
-     "B. Mbeumo"
-    ],
-    "assists": [
-     "Y. Minteh",
-     "P. Groß",
-     "Bruno Fernandes"
-    ],
-    "motm": "Y. Minteh",
-    "xi": false
-   },
-   "site": {
-    "score": "1-2",
-    "scorers": [
-     "T. Barry",
-     "E. Haaland",
-     "A. Semenyo"
-    ],
-    "assists": [
-     "K. Dewsbury-Hall",
-     "J. Doku",
-     "J. Gvardiol"
-    ],
-    "motm": "E. Haaland"
-   },
-   "result": "0-0",
-   "real_motm": "E. Anderson",
-   "points": null
-  },
   {
    "id": "171",
    "home": "Manchester United",
