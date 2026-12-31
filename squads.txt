@@ -1,4 +1,4 @@
-# updated 2026-12-31 20:32 (local time)
+# updated 2026-12-31 21:33 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -166,4 +166,28 @@ Tottenham
   Attacker: D. Solanke, M. Mudryk, M. Tel, Omar Marmoush, Richarlison, Sávio
   Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, L. Williams-Barnett, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
   Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro, T. Adarabioyo
+  OUT: -
+
+### Parma v Napoli  [Serie A]  Sun 03/01 21:00
+Parma
+  Attacker: D. Romero, E. Touré, M. Frigan, N. Elphege, Ousmane Diallo, S. Lontani, T. De Martis
+  Midfielder: Abdou Konate, Adrián Bernabé, B. Cremaschi, C. Ordoñez, G. Fabbian, H. Nicolussi, M. Keita, P. Almqvist, V. Sierro
+  Defender: A. N&apos;Diaye, D. Diallo, D. Drobnic, Diego Carlos, E. Del Prato, E. Valeri, F. Carboni, Karlo Pajsar, L. Valenti, M. Troilo, S. Britschgi
+  OUT: -
+Napoli
+  Attacker: Alisson Santos, David Neres, F. Barido, Giovane, L. Lucca, M. Pereyra, M. Politano, N. Lang, R. Højlund
+  Midfielder: A. Chiummariello, A. Vergara, A. Zambo Anguissa, B. Gilmour, K. De Bruyne, S. Lobotka, S. McTominay
+  Defender: Amir Rrahmani, B. Badiashile, C. Favasuli, C. Lieto, G. Di Lorenzo, L. Spinazzola, Luca Marianucci, M. Olivera, Nikita Melnyk, Rafa Marín, S. Beukema
+  OUT: -
+
+### Racing Santander v Athletic Club  [La Liga]  Sun 03/01 21:30
+Racing Santander
+  Attacker: A. Laso, Andrés Martín, Asier Villalibre, G. Guliashvili, G. Jimenez, I. Luque, Iker Luque, Iñigo Vicente, Juan Carlos Arana, M. Zabiri, Pablo García
+  Midfielder: A. Vallecillo, André Almeida, Hugo Martín, Iván Martín, J. Bita, J. Castellanos, M. Gueye, M. Prati, M. Solorzano Diestro, Sergio Canales, Íñigo Sainz-Maza
+  Defender: Aarón Martín, Alvaro Fernandez, Facundo González, H. Mejia, H. Perez, J. Belocian, Jorge Salinas, Manu Hernando, Pablo Ramón, Pedro Felipe, Álvaro Mantilla
+  OUT: -
+Athletic Club
+  Attacker: A. Conde, Asier Hierro, C. Mitogo, Christian Imga, Gorka Guruzeta, I. Williams, Maroan Sannadi, Nico Serrano, Nico Williams, Robert Navarro, T. Vizcay, Álex Berenguer, Álvaro Djaló
+  Midfielder: Alejandro Rego, Beñat Gerenabarrena, Beñat Prados, Mikel Jauregizar, Oihan Sancet, Peio Canales, Ruíz de Galarreta, S. Sanchez
+  Defender: Aitor Paredes, Aymeric Laporte, B. Larrea, Dani Vivian, Hugo Rincón, Iker Monreal, J. Louis-Jean, Jesús Areso, Yeray, Yuri
   OUT: -
