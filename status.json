@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:15:19.211047+00:00",
+ "updated": "2026-12-31T14:30:29.944964+00:00",
  "matches": [
   {
    "id": "174",
@@ -58,19 +58,19 @@
    "site": {
     "score": "2-1",
     "scorers": [
-     "M. Rashford",
+     "Marcus Rashford",
      "B. Mbeumo",
      "W. Isidor"
     ],
     "assists": [
-     "Bruno Fernandes",
-     "Bruno Fernandes",
+     "B. Fernandes",
+     "B. Fernandes",
      "Timur Tuterov"
     ],
-    "motm": "Bruno Fernandes"
+    "motm": "B. Fernandes"
    },
    "result": "2-0",
-   "real_motm": "M. Rashford",
+   "real_motm": "Marcus Rashford",
    "points": null
   },
   {
@@ -96,7 +96,7 @@
      "A. Iwobi",
      "D. Rice",
      "D. Rice",
-     "M. Ødegaard"
+     "M. Odegaard"
     ],
     "motm": "K. Havertz"
    },
@@ -124,7 +124,7 @@
     ],
     "assists": [
      "J. Clarke",
-     "Pedro Neto",
+     "P. Neto",
      "C. Palmer"
     ],
     "motm": "C. Palmer"
@@ -149,21 +149,21 @@
     "scorers": [
      "N. Jackson",
      "N. Jackson",
-     "J.  McGinn",
+     "J. McGinn",
      "A. Isak",
      "D. Szoboszlai"
     ],
     "assists": [
      "J. Manzambi",
      "J. Manzambi",
-     "J.  McGinn",
+     "J. McGinn",
      "J. Frimpong",
-     "A. Mac Allister"
+     "Alexis Mac Allister"
     ],
     "motm": "J. Manzambi"
    },
    "result": "2-5",
-   "real_motm": "F. Wirtz",
+   "real_motm": "Florian Wirtz",
    "points": null
   },
   {
