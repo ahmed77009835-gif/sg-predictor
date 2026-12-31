@@ -1,4 +1,4 @@
-# updated 2026-12-31 16:28 (local time)
+# updated 2026-12-31 17:29 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -119,3 +119,15 @@ Sassuolo
   Midfielder: A. Ghion, A. Laurienté, C. Frangella, C. Volpato, D. Bakola, I. Sulemana, K. Thorstvedt, L. Lipani, N. Matić, Vasilije Adžić
   Defender: C. Odenthal, D. Ćaleta-Car, F. Leysen, G. Vezzosi, I. Van der Brempt, J. Doig, J. Idzes, Rafael Obrador, S. Cinquegrano, S. Cinquegrano, S. Walukiewicz
   OUT: E. Pieragnolo (Jumpers Knee), Fali Candé (Jumpers Knee), Y. Paz (Jumpers Knee)
+
+### Villarreal v Sevilla  [La Liga]  Sun 03/01 17:00
+Villarreal
+  Attacker: A. Garcia, A. Kaares, Alberto Moleiro, Ayoze Pérez, G. Mikautadze, Gerard Moreno, Ilias Akhomach, J. A. Gaitan Diaz, M. Martinez, N. El Jmili, N. Pépé, S. Barrera, T. Buchanan, T. Oluwaseyi
+  Midfielder: A. Diatta, C. Macia, C. Tidiane Thiam, N. Saliba, P. Gueye, Santi Comesaña
+  Defender: A. Freeman, C. Bonafe, Carlos Romero, E. Chukwuma, E. Pujol, J. Foyth, Logan Costa, Pau Navarro, Renato Veiga, S. Mouriño, Sergi Cardona
+  OUT: -
+Sevilla
+  Attacker: Alfon González, C. Ejuke, Félix Correia, Ibrahima Sow, Isaac, L. Stassin, M. Scuri, Miguel Ángel, Peque Fernández, R. Ure, R. Vargas
+  Midfielder: Eduardo Altozano Agudo, G. Kochorashvili, Jesus Cruz, Jon Guridi, L. Agoumé, Manu Bueno, N. Guillen, Y. Fofana
+  Defender: A. Sangante, Adrian Perez, Andrés Castrín, Fábio Cardoso, G. Suazo, I. Munoz, José Ángel Carmona, Juan Iglesias, Julio Díaz del Romo, Kike Salas, M. Castillo, Marcão, T. Kpebane
+  OUT: -
