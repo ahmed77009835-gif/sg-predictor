@@ -1,6 +1,11 @@
 [
- {"match": "Manchester United v Sunderland", "score": "2-1", "scorers": ["M. Rashford", "B. Mbeumo", "W. Isidor"], "assists": ["Bruno Fernandes", "Bruno Fernandes", "Timur Tuterov"], "motm": "Bruno Fernandes", "xi": false},
- {"match": "Fulham v Arsenal", "score": "1-3", "scorers": ["Rodrigo Muniz", "K. Havertz", "K. Havertz", "N. Madueke"], "assists": ["A. Iwobi", "D. Rice", "M. Ødegaard", "D. Rice"], "motm": "K. Havertz", "xi": false},
- {"match": "Ipswich v Chelsea", "score": "1-2", "scorers": ["Z. Flemming", "C. Palmer", "D. Welbeck"], "assists": ["J. Clarke", "Pedro Neto", "C. Palmer"], "motm": "C. Palmer", "xi": false},
- {"match": "Aston Villa v Liverpool", "score": "3-2", "scorers": ["N. Jackson", "N. Jackson", "J.  McGinn", "A. Isak", "D. Szoboszlai"], "assists": ["J. Manzambi", "J. Manzambi", "J.  McGinn", "J. Frimpong", "A. Mac Allister"], "motm": "J. Manzambi", "xi": false}
+ {"match": "Brighton v Manchester United", "score": "2-1", "scorers": ["G. Rutter", "Y. Minteh", "B. Mbeumo"], "assists": ["Y. Minteh", "P. Groß", "Bruno Fernandes"], "motm": "Y. Minteh", "xi": false},
+ {"match": "Rayo Vallecano v Atletico Madrid", "score": "1-2", "scorers": ["Jorge de Frutos", "Julián Álvarez", "Jonathan David"], "assists": ["Isi Palazón", "Alejandro Grimaldo", "Julián Álvarez"], "motm": "Julián Álvarez", "xi": false},
+ {"match": "Fiorentina v Lazio", "score": "1-2", "scorers": ["Mateo Pellegrino", "A. Pinamonti", "M. Zaccagni"], "assists": ["N. Fagioli", "G. Isaksen", "Nuno Tavares"], "motm": "M. Zaccagni", "xi": false},
+ {"match": "Liverpool v Coventry", "score": "3-1", "scorers": ["A. Isak", "A. Isak", "F. Wirtz", "E. Simms"], "assists": ["F. Wirtz", "D. Szoboszlai", "J. Frimpong", "J. Rudoni"], "motm": "F. Wirtz", "xi": false},
+ {"match": "Arsenal v Ipswich", "score": "3-1", "scorers": ["V. Gyökeres", "V. Gyökeres", "B. Saka", "C. Akpom"], "assists": ["D. Rice", "M. Ødegaard", "D. Rice", "A. Fatawu"], "motm": "V. Gyökeres", "xi": false},
+ {"match": "AS Roma v Frosinone", "score": "2-1", "scorers": ["D. Malen", "P. Dybala", "D. Bîrligea"], "assists": ["M. Soulé", "Wesley", "F. Ghedjemis"], "motm": "D. Malen", "xi": false},
+ {"match": "Bournemouth v Aston Villa", "score": "1-2", "scorers": ["Evanilson", "N. Jackson", "J. Manzambi"], "assists": ["M. Tavernier", "J.  McGinn", "E. Buendía"], "motm": "J. Manzambi", "xi": false},
+ {"match": "Monza v AC Milan", "score": "1-2", "scorers": ["P. Cutrone", "C. Pulišić", "Gonçalo Ramos"], "assists": ["A. Colpani", "L. Modrić", "C. Pulišić"], "motm": "C. Pulišić", "xi": false},
+ {"match": "Espanyol v Barcelona", "score": "1-3", "scorers": ["Javi Puado", "Raphinha", "Raphinha", "Gabriel Jesus"], "assists": ["Jofre Carreras", "Pedri", "Dani Olmo", "Raphinha"], "motm": "Raphinha", "xi": false}
 ]
