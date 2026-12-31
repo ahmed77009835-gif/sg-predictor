@@ -1,4 +1,4 @@
-# updated 2026-12-31 19:31 (local time)
+# updated 2026-12-31 20:32 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -154,4 +154,16 @@ Getafe
   Attacker: Borja Mayoral, Christantus Uche, E. Ünal, I. K. Danfakha, Iván Azón, M. Pachon, M. Satriano
   Midfielder: Alberto Risco, Francho Serrano, Mady Macalou, Mario Martín, N. Gudelj, O. Mangala, Ramón Terrats, Óscar López
   Defender: A. Abqar, Andrés García, Bafode Gassama Gassama, D. Dakonam, Dani Carvajal, Davinchi, J. Mojica, J. Valou, Kiko Femenía, S. Boselli, S. Sazonov, Z. Romero
+  OUT: -
+
+### Manchester City v Tottenham  [Premier League]  Sun 03/01 20:30
+Manchester City
+  Attacker: Allan, E. Haaland, I. Ndiaye
+  Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, M. Kovačić, Matheus Nunes, P. Foden, R. Cherki, R. McAidoo
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  OUT: -
+Tottenham
+  Attacker: D. Solanke, M. Mudryk, M. Tel, Omar Marmoush, Richarlison, Sávio
+  Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, L. Williams-Barnett, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
+  Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro, T. Adarabioyo
   OUT: -
