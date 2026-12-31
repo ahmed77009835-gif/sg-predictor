@@ -1,4 +1,4 @@
-# prediction review - 2026-12-31 05:33 (last 45 days, 104 of your predictions)
+# prediction review - 2026-12-31 06:34 (last 45 days, 104 of your predictions)
 
 outcome correct: 52/104 = 50%   exact: 5/104 = 5%   man of match: 17/104 = 16%
 draws: predicted 4/104 (4%), real 31/104 (30%)
@@ -15,21 +15,21 @@ position: Midfielder 53%, Attacker 32%, Defender 11%, Goalkeeper 4%
 team: winner 69%, draw 29%, loser 2%
 
 # last 25 predictions (newest first): prediction -> result | MOTM predicted / real | real scorers
-2026-12-30 Aston Villa v Liverpool: 3-2 -> 2-5 WRONG | Johan Manzambi / F. Wirtz
-2026-12-30 Ipswich v Chelsea: 1-2 -> 0-4 ok | Cole Palmer / M. Caicedo
-2026-12-30 Fulham v Arsenal: 1-3 -> 1-2 ok | Kai Havertz / C. Tzolis
+2026-12-30 Aston Villa v Liverpool: 3-2 -> 2-5 WRONG | J. Manzambi / F. Wirtz
+2026-12-30 Ipswich v Chelsea: 1-2 -> 0-4 ok | C. Palmer / M. Caicedo
+2026-12-30 Fulham v Arsenal: 1-3 -> 1-2 ok | K. Havertz / C. Tzolis
 2026-12-30 Manchester United v Sunderland: 2-1 -> 2-0 ok | Bruno Fernandes / M. Rashford
 2026-12-29 Everton v Manchester City: 1-2 -> 0-0 WRONG | E. Haaland / E. Anderson
-2026-12-27 Crystal Palace v Arsenal: 1-2 -> 1-1 WRONG | Kai Havertz / Kai Havertz
-2026-12-27 Coventry v Chelsea: 1-3 -> 1-3 EXACT | Cole Palmer / João Pedro
+2026-12-27 Crystal Palace v Arsenal: 1-2 -> 1-1 WRONG | K. Havertz / K. Havertz
+2026-12-27 Coventry v Chelsea: 1-3 -> 1-3 EXACT | C. Palmer / João Pedro
 2026-12-26 Newcastle v Manchester City: 2-3 -> 1-2 ok | E. Haaland / E. Haaland
-2026-12-26 Hull City v Liverpool: 1-3 -> 1-1 WRONG | Alexander Isak / K. Tzolakis
-2026-12-26 Aston Villa v Leeds: 3-2 -> 2-0 ok | Nicolas Jackson / Johan Manzambi
+2026-12-26 Hull City v Liverpool: 1-3 -> 1-1 WRONG | A. Isak / K. Tzolakis
+2026-12-26 Aston Villa v Leeds: 3-2 -> 2-0 ok | N. Jackson / J. Manzambi
 2026-12-21 Athletic Club v Real Betis: 2-1 -> 2-1 EXACT | Oihan Sancet / Robert Navarro
-2026-12-21 Chelsea v Aston Villa: 3-2 -> 0-2 WRONG | Cole Palmer /  Alysson Edward Franco da Rocha
+2026-12-21 Chelsea v Aston Villa: 3-2 -> 0-2 WRONG | C. Palmer / Alysson Edward
 2026-12-20 Deportivo La Coruna v Real Madrid: 1-3 -> 0-3 ok | Kylian Mbappé / Kylian Mbappé
 2026-12-20 Atalanta v Napoli: 2-1 -> 2-2 WRONG | C. De Ketelaere / N. Krstović
-2026-12-20 Arsenal v Manchester United: 3-1 -> 3-2 ok | Kai Havertz / Bruno Fernandes
+2026-12-20 Arsenal v Manchester United: 3-1 -> 3-2 ok | K. Havertz / Bruno Fernandes
 2026-12-20 Celta Vigo v Atletico Madrid: 1-2 -> 0-2 ok | Jonathan David / Marcos Llorente
 2026-12-19 Barcelona v Real Sociedad: 3-1 -> 3-0 ok | Raphinha / Raphinha
 2026-12-19 AS Roma v Juventus: 2-1 -> 0-3 WRONG | D. Malen / R. Kolo Muani
