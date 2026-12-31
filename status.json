@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:25:32.348076+00:00",
+ "updated": "2026-12-31T08:40:37.600838+00:00",
  "matches": [
   {
    "id": "174",
@@ -11,7 +11,21 @@
    "kickoff": "2026-12-29T20:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-29T20:02:15.432501+00:00",
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "G. Rutter",
+     "Y. Minteh",
+     "B. Mbeumo"
+    ],
+    "assists": [
+     "Y. Minteh",
+     "P. Groß",
+     "Bruno Fernandes"
+    ],
+    "motm": "Y. Minteh",
+    "xi": false
+   },
    "site": {
     "score": "1-2",
     "scorers": [
@@ -40,21 +54,7 @@
    "kickoff": "2026-12-30T19:30:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-30T19:16:09.782888+00:00",
-   "pick": {
-    "score": "2-1",
-    "scorers": [
-     "M. Rashford",
-     "B. Mbeumo",
-     "W. Isidor"
-    ],
-    "assists": [
-     "Bruno Fernandes",
-     "Bruno Fernandes",
-     "Timur Tuterov"
-    ],
-    "motm": "Bruno Fernandes",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "2-1",
     "scorers": [
@@ -83,23 +83,7 @@
    "kickoff": "2026-12-30T19:30:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-30T19:16:09.782947+00:00",
-   "pick": {
-    "score": "1-3",
-    "scorers": [
-     "Rodrigo Muniz",
-     "K. Havertz",
-     "K. Havertz",
-     "N. Madueke"
-    ],
-    "assists": [
-     "A. Iwobi",
-     "D. Rice",
-     "M. Ødegaard",
-     "D. Rice"
-    ],
-    "motm": "K. Havertz",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "1-3",
     "scorers": [
@@ -130,21 +114,7 @@
    "kickoff": "2026-12-30T20:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-30T20:01:13.218381+00:00",
-   "pick": {
-    "score": "1-2",
-    "scorers": [
-     "Z. Flemming",
-     "C. Palmer",
-     "D. Welbeck"
-    ],
-    "assists": [
-     "J. Clarke",
-     "Pedro Neto",
-     "C. Palmer"
-    ],
-    "motm": "C. Palmer",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "1-2",
     "scorers": [
@@ -173,25 +143,7 @@
    "kickoff": "2026-12-30T20:15:00.000Z",
    "state": "finished",
    "sent_at": "2026-12-30T20:01:13.218414+00:00",
-   "pick": {
-    "score": "3-2",
-    "scorers": [
-     "N. Jackson",
-     "N. Jackson",
-     "J.  McGinn",
-     "A. Isak",
-     "D. Szoboszlai"
-    ],
-    "assists": [
-     "J. Manzambi",
-     "J. Manzambi",
-     "J.  McGinn",
-     "J. Frimpong",
-     "A. Mac Allister"
-    ],
-    "motm": "J. Manzambi",
-    "xi": false
-   },
+   "pick": null,
    "site": {
     "score": "3-2",
     "scorers": [
@@ -222,9 +174,23 @@
    "away_ar": "مانشستر يونايتد",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-02T12:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "G. Rutter",
+     "Y. Minteh",
+     "B. Mbeumo"
+    ],
+    "assists": [
+     "Y. Minteh",
+     "P. Groß",
+     "Bruno Fernandes"
+    ],
+    "motm": "Y. Minteh",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -243,9 +209,23 @@
    "away_ar": "أتلتيكو مدريد",
    "comp": "الدوري الإسباني",
    "kickoff": "2027-01-02T13:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "Jorge de Frutos",
+     "Julián Álvarez",
+     "Jonathan David"
+    ],
+    "assists": [
+     "Isi Palazón",
+     "Alejandro Grimaldo",
+     "Julián Álvarez"
+    ],
+    "motm": "Julián Álvarez",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -264,9 +244,23 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-02T14:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "Mateo Pellegrino",
+     "A. Pinamonti",
+     "M. Zaccagni"
+    ],
+    "assists": [
+     "N. Fagioli",
+     "G. Isaksen",
+     "Nuno Tavares"
+    ],
+    "motm": "M. Zaccagni",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -285,9 +279,25 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-1",
+    "scorers": [
+     "A. Isak",
+     "A. Isak",
+     "F. Wirtz",
+     "E. Simms"
+    ],
+    "assists": [
+     "F. Wirtz",
+     "D. Szoboszlai",
+     "J. Frimpong",
+     "J. Rudoni"
+    ],
+    "motm": "F. Wirtz",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -306,9 +316,25 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-1",
+    "scorers": [
+     "V. Gyökeres",
+     "V. Gyökeres",
+     "B. Saka",
+     "C. Akpom"
+    ],
+    "assists": [
+     "D. Rice",
+     "M. Ødegaard",
+     "D. Rice",
+     "A. Fatawu"
+    ],
+    "motm": "V. Gyökeres",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -327,9 +353,23 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-02T17:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "D. Malen",
+     "P. Dybala",
+     "D. Bîrligea"
+    ],
+    "assists": [
+     "M. Soulé",
+     "Wesley",
+     "F. Ghedjemis"
+    ],
+    "motm": "D. Malen",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -348,9 +388,23 @@
    "away_ar": "أستون فيلا",
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-02T17:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "Evanilson",
+     "N. Jackson",
+     "J. Manzambi"
+    ],
+    "assists": [
+     "M. Tavernier",
+     "J.  McGinn",
+     "E. Buendía"
+    ],
+    "motm": "J. Manzambi",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -369,9 +423,23 @@
    "away_ar": "ميلان",
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-02T19:45:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "P. Cutrone",
+     "C. Pulišić",
+     "Gonçalo Ramos"
+    ],
+    "assists": [
+     "A. Colpani",
+     "L. Modrić",
+     "C. Pulišić"
+    ],
+    "motm": "C. Pulišić",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -390,9 +458,25 @@
    "away_ar": "برشلونة",
    "comp": "الدوري الإسباني",
    "kickoff": "2027-01-02T20:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-3",
+    "scorers": [
+     "Javi Puado",
+     "Raphinha",
+     "Raphinha",
+     "Gabriel Jesus"
+    ],
+    "assists": [
+     "Jofre Carreras",
+     "Pedri",
+     "Dani Olmo",
+     "Raphinha"
+    ],
+    "motm": "Raphinha",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
