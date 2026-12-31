@@ -1,4 +1,4 @@
-# updated 2026-12-31 15:27 (local time)
+# updated 2026-12-31 16:28 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -107,3 +107,15 @@ Barcelona
   Midfielder: B. Farinas, Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
   Defender: A. Campos, Alejandro Balde, Eric García, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
   OUT: A. Christensen (Calf Injury), Gerard Martín (Red Card), F. de Jong (Calf Injury), Lamine Yamal (Hamstring Injury), R. Bardghji (Knee Injury - ACL)
+
+### Inter v Sassuolo  [Serie A]  Sun 03/01 15:30
+Inter
+  Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
+  Midfielder: A. Diouf, A. Stanković, C. Jones, D. Spence, F. Dimarco, H. Mkhitaryan, H. Çalhanoğlu, Leonardo Bovo, N. Barella, P. Sučić, P. Zieliński
+  Defender: A. Bastoni, B. Pavard, Carlos Augusto, F. Stante, J. Stones, L. Bovio, L. Jakirović, Leonardo Bovio, M. Akanji, M. Marello, Y. Bisseck
+  OUT: -
+Sassuolo
+  Attacker: B. Domínguez, D. Berardi, G. Kulla, K. Bowie, L. Skjellerup, N. Pierini, S. Esposito
+  Midfielder: A. Ghion, A. Laurienté, C. Frangella, C. Volpato, D. Bakola, I. Sulemana, K. Thorstvedt, L. Lipani, N. Matić, Vasilije Adžić
+  Defender: C. Odenthal, D. Ćaleta-Car, F. Leysen, G. Vezzosi, I. Van der Brempt, J. Doig, J. Idzes, Rafael Obrador, S. Cinquegrano, S. Cinquegrano, S. Walukiewicz
+  OUT: E. Pieragnolo (Jumpers Knee), Fali Candé (Jumpers Knee), Y. Paz (Jumpers Knee)
