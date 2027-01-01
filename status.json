@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:31:39.405642+00:00",
+ "updated": "2027-01-01T08:46:52.906678+00:00",
  "matches": [
   {
    "id": "171",
@@ -452,9 +452,25 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-03T11:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-1",
+    "scorers": [
+     "Lautaro Martínez",
+     "Lautaro Martínez",
+     "M. Thuram",
+     "A. Laurienté"
+    ],
+    "assists": [
+     "N. Barella",
+     "H. Çalhanoğlu",
+     "M. Thuram",
+     "S. Esposito"
+    ],
+    "motm": "Lautaro Martínez",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -473,9 +489,23 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2027-01-03T13:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "G. Mikautadze",
+     "Ayoze Pérez",
+     "Isaac"
+    ],
+    "assists": [
+     "Alberto Moleiro",
+     "Sergi Cardona",
+     "R. Vargas"
+    ],
+    "motm": "G. Mikautadze",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -494,9 +524,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-03T14:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "João Pedro",
+     "C. Palmer",
+     "H. Barnes"
+    ],
+    "assists": [
+     "Estêvão",
+     "Pedro Neto",
+     "A. Elanga"
+    ],
+    "motm": "C. Palmer",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -515,9 +559,23 @@
    "away_ar": null,
    "comp": "الدوري الإسباني",
    "kickoff": "2027-01-03T15:15:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "3-0",
+    "scorers": [
+     "Kylian Mbappé",
+     "Kylian Mbappé",
+     "Vinícius Júnior"
+    ],
+    "assists": [
+     "A. Güler",
+     "J. Bellingham",
+     "Vinícius Júnior"
+    ],
+    "motm": "Kylian Mbappé",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -536,9 +594,23 @@
    "away_ar": null,
    "comp": "الدوري الإنجليزي",
    "kickoff": "2027-01-03T16:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "2-1",
+    "scorers": [
+     "E. Haaland",
+     "A. Semenyo",
+     "Omar Marmoush"
+    ],
+    "assists": [
+     "R. Cherki",
+     "J. Doku",
+     "Pedro Porro"
+    ],
+    "motm": "E. Haaland",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -557,9 +629,23 @@
    "away_ar": "نابولي",
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-03T17:00:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "M. Frigan",
+     "R. Højlund",
+     "S. McTominay"
+    ],
+    "assists": [
+     "Adrián Bernabé",
+     "M. Politano",
+     "David Neres"
+    ],
+    "motm": "S. McTominay",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -578,9 +664,23 @@
    "away_ar": "أتلتيك بلباو",
    "comp": "الدوري الإسباني",
    "kickoff": "2027-01-03T17:30:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "Juan Carlos Arana",
+     "Nico Williams",
+     "Maroan Sannadi"
+    ],
+    "assists": [
+     "Sergio Canales",
+     "Robert Navarro",
+     "Nico Williams"
+    ],
+    "motm": "Nico Williams",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
@@ -599,9 +699,23 @@
    "away_ar": "يوفنتوس",
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-03T19:45:00.000Z",
-   "state": "no_pick",
+   "state": "waiting",
    "sent_at": null,
-   "pick": null,
+   "pick": {
+    "score": "1-2",
+    "scorers": [
+     "J. Odgaard",
+     "K. Yıldız",
+     "R. Kolo Muani"
+    ],
+    "assists": [
+     "N. Cambiaghi",
+     "E. Zhegrova",
+     "A. Cambiaso"
+    ],
+    "motm": "K. Yıldız",
+    "xi": false
+   },
    "site": {
     "score": null,
     "scorers": [],
