@@ -1,4 +1,4 @@
-# updated 2027-01-01 05:40 (local time)
+# updated 2027-01-01 06:41 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -43,9 +43,9 @@ Liverpool
   Defender: G. Leoni, J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
   OUT: V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), B. Barcola (Leg Injury), C. Gakpo (Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
 Coventry
-  Attacker: B. Thomas-Asante, E. Simms, L. Tchaouna, S. Cherif, T. Sakamoto, Y. Gboho
-  Midfielder: Caleb Marfo Yirenkyi, E. Mason-Clark, G. Hamer, J. Rudoni, M. Grimes, M. van Ewijk, S. Mfuni, V. Torp
-  Defender: A. Amenda, B. Thomas, E. Pinnock, J. Bidwell, J. Dasilva, J. Latibeaudiere, K. Kesler-Hayden
+  Attacker: B. Thomas-Asante, E. Simms, L. Tchaouna, S. Cherif
+  Midfielder: Caleb Marfo Yirenkyi, E. Mason-Clark, G. Hamer, J. Rudoni, M. Grimes, S. Mfuni, T. Sakamoto, V. Torp, Y. Gboho
+  Defender: A. Amenda, B. Thomas, E. Pinnock, J. Bidwell, J. Dasilva, J. Latibeaudiere, K. Kesler-Hayden, M. van Ewijk
   OUT: F. Onyeka (Red Card), J. Eccles (Ankle Injury), T. Awoniyi (Ankle Injury)
 
 ### Arsenal v Ipswich  [Premier League]  Sat 02/01 19:00
@@ -74,9 +74,9 @@ Frosinone
 
 ### Bournemouth v Aston Villa  [Premier League]  Sat 02/01 21:30
 Bournemouth
-  Attacker: D. Jebbison, E. Kroupi, Evanilson, Á. Rodríguez
-  Midfielder: A. Scott, C. Stevens, D. Brooks, J. Kluivert, L. Cook, M. Tavernier, Malcom Dacosta, Rayan, T. Adams, Z. Christie
-  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, Harold William, J. Aibangbee, J. Araujo, J. Soler, M. Aarons, Álex Jiménez
+  Attacker: D. Jebbison, Evanilson, Á. Rodríguez
+  Midfielder: A. Scott, C. Stevens, D. Brooks, E. Kroupi, J. Kluivert, M. Tavernier, Malcom Dacosta, Rayan, T. Adams, Z. Christie
+  Defender: A. Smith, A. Truffert, António Silva, B. Diakité, Harold William, J. Aibangbee, J. Araujo, J. Soler, L. Cook, M. Aarons, Álex Jiménez
   OUT: J. Hill (Head Injury), Juanlu Sánchez (Ankle Injury), A. Tóth (Hamstring Injury), R. Christie (Yellow Cards), A. Adli (Illness), B. Doak (Concussion)
 Aston Villa
   Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
@@ -149,7 +149,7 @@ Real Madrid
   Attacker: A. Ciria, Brahim Díaz, Carlos Espí, Daniel Yañez, Kylian Mbappé, Vinícius Júnior, Y. Diomande
   Midfielder: A. Güler, A. Tchouaméni, Bernardo Silva, E. Camavinga, F. Valverde, J. Bellingham, J. Cestero Sancho, Sergio Martínez, Thiago Pitarch
   Defender: A. Rüdiger, D. Dumfries, F. Mendy, I. Konaté, J. Martinez, Jesús Fortea, L. Fati, Marc Cucurella, Mario Rivas, Álvaro Fernández, Éder Militão
-  OUT: T. Courtois (Ankle Injury), D. Huijsen (Knee Injury), Raúl Asencio (Broken Leg), T. Alexander-Arnold (Muscle Injury), Endrick (Injury)
+  OUT: T. Courtois (Ankle Injury), D. Huijsen (Knee Injury), Raúl Asencio (Broken Leg), T. Alexander-Arnold (Muscle Injury), Endrick (Foot Injury)
 Getafe
   Attacker: Borja Mayoral, E. Ünal, I. K. Danfakha, Iván Azón, M. Pachon, M. Satriano
   Midfielder: Alberto Risco, Francho Serrano, Mady Macalou, N. Gudelj, Óscar López
@@ -163,9 +163,9 @@ Manchester City
   Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovačić (Inactive)
 Tottenham
-  Attacker: D. Solanke, M. Tel, Omar Marmoush, Richarlison
-  Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, L. Williams-Barnett, M. Kudus, Mateus Fernandes, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
-  Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven, Pedro Porro
+  Attacker: D. Solanke, Omar Marmoush, Richarlison
+  Midfielder: A. Gray, C. Gallagher, C. Olusesi, D. Kulusevski, J. Maddison, L. Bergvall, L. Williams-Barnett, M. Kudus, M. Tel, Mateus Fernandes, Pedro Porro, R. Bentancur, Rio Kyerematen, S. Tonali, T. Hall, T. Hall
+  Defender: A. Robertson, B. Davies, D. Udogie, J. van Hecke, M. Hardy, M. Senesi, M. van de Ven
   OUT: M. Dúbravka (Injury), T. Adarabioyo (Calf Injury), M. Mudryk (Calf Injury), Sávio (Muscle Injury)
 
 ### Parma v Napoli  [Serie A]  Sun 03/01 21:00
@@ -194,12 +194,12 @@ Athletic Club
 
 ### Bologna v Juventus  [Serie A]  Sun 03/01 23:45
 Bologna
-  Attacker: A. Dovbyk, F. Bernardeschi, J. Enem, N. Cambiaghi, R. Orsolini, R. Piccoli, S. Mbangula
-  Midfielder: J. Odgaard, K. Badori, L. Ferguson, M. Amondarain, M. Libra, N. Moro, O. El Azzouzi, T. Pobega
-  Defender: A. Theate, E. Helland, E. Holm, Juan Miranda, L. De Silvestri, M. Darmian, M. Vitík, N. Casale, N. Zortea, R. Alhassane, T. Heggem
-  OUT: -
+  Attacker: F. Bernardeschi, N. Cambiaghi, R. Piccoli, S. Mbangula
+  Midfielder: J. Odgaard, K. Badori, M. Amondarain, M. Libra, N. Moro, O. El Azzouzi, T. Pobega
+  Defender: A. Theate, E. Helland, Juan Miranda, L. De Silvestri, M. Darmian, M. Vitík, N. Casale, N. Zortea, T. Heggem
+  OUT: E. Holm (Thigh Injury), R. Alhassane (Illness), L. Ferguson (Thigh Injury), A. Dovbyk (Muscle Injury), J. Enem (Achilles Tendon Injury), R. Orsolini (Chest Injury)
 Juventus
-  Attacker: A. Durmiši, A. Merola, A. Milik, D. Elimoghale, D. Okolo, E. Zhegrova, Francisco Conceição, J. Boga, J. Ekhator, J. Oboavwoduo, K. Yıldız, Kerim-Sam Alajbegović, N. González, N. Woltemade, R. Kolo Muani
-  Midfielder: A. Owusu, Douglas Luiz, F. Pagnucco, G. Makiobo, K. Thuram, M. Locatelli, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie
-  Defender: A. Cambiaso, Bremer, C. Corradi, D. Rugani, F. Gatti, J. Cabal, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu, Z. Çelik
-  OUT: -
+  Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, Francisco Conceição, J. Boga, J. Ekhator, J. Oboavwoduo, K. Yıldız, Kerim-Sam Alajbegović, N. González, N. Woltemade, R. Kolo Muani
+  Midfielder: A. Owusu, Douglas Luiz, F. Pagnucco, G. Makiobo, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie
+  Defender: A. Cambiaso, Bremer, C. Corradi, D. Rugani, F. Gatti, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu, Z. Çelik
+  OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive)
