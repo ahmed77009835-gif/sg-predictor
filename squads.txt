@@ -1,4 +1,4 @@
-# updated 2027-01-01 14:48 (local time)
+# updated 2027-01-01 15:49 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -39,9 +39,9 @@ Lazio
 ### Liverpool v Coventry  [Premier League]  Sat 02/01 19:00
 Liverpool
   Attacker: A. Isak, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, W. Wright
-  Midfielder: A. Mac Allister, D. Szoboszlai, F. Wirtz, J. McConnell, M. Laffey, T. Nyoni
-  Defender: G. Leoni, J. Frimpong, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
-  OUT: V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), B. Barcola (Leg Injury), C. Gakpo (Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
+  Midfielder: A. Mac Allister, F. Wirtz, J. Frimpong, J. McConnell, M. Laffey, T. Nyoni
+  Defender: D. Szoboszlai, G. Leoni, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
+  OUT: V. van Dijk (Knee Injury), B. Barcola (Leg Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), C. Gakpo (Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
 Coventry
   Attacker: B. Thomas-Asante, E. Simms, L. Tchaouna, S. Cherif
   Midfielder: Caleb Marfo Yirenkyi, E. Mason-Clark, G. Hamer, J. Rudoni, M. Grimes, S. Mfuni, T. Sakamoto, V. Torp, Y. Gboho
@@ -50,13 +50,13 @@ Coventry
 
 ### Arsenal v Ipswich  [Premier League]  Sat 02/01 19:00
 Arsenal
-  Attacker: A. Annous, B. Saka, C. O’Neill, C. Tzolis, K. Havertz, M. Dowman, N. Madueke, V. Gyökeres
-  Midfielder: Bruno Guimarães, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, T. Julienne
+  Attacker: A. Annous, B. Saka, C. O’Neill, K. Havertz, M. Dowman, V. Gyökeres
+  Midfielder: Bruno Guimarães, C. Tzolis, D. Rice, E. Eze, I. Ibrahim, Louie George Copley, M. Hashi, M. Ødegaard, Martín Zubimendi, Mikel Merino, N. Madueke, T. Julienne
   Defender: B. Clarke, B. White, Cristhian Mosquera, E. Konsa, Gabriel Magalhães, J. Timber, M. Lewis-Skelly, M. Salmon, M. Washington, P. Hincapié, R. Calafiori, W. Saliba
   OUT: Kepa (Personal Reasons)
 Ipswich
-  Attacker: C. Akpom, D. Maeda, Emersonn, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
-  Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, C. Compton, Florentino, J. Clarke, M. Núñez
+  Attacker: C. Akpom, Emersonn, J. Enciso, J. Philogene, K. McAteer, S. Egeli, Z. Flemming
+  Midfielder: A. Fatawu, A. Matusiwa, A. Mehmeti, C. Compton, D. Maeda, Florentino, J. Clarke, M. Núñez
   Defender: A. Ouattara, C. Kipré, D. O&apos;Shea, I. Diop, J. Greaves, L. Davis
   OUT: D. Furlong (Knee Injury), E. Palacios (Hamstring Injury), S. Lukić (Hamstring Injury)
 
@@ -79,9 +79,9 @@ Bournemouth
   Defender: A. Smith, A. Truffert, António Silva, B. Diakité, Harold William, J. Aibangbee, J. Araujo, J. Soler, L. Cook, M. Aarons, Álex Jiménez
   OUT: J. Hill (Head Injury), Juanlu Sánchez (Ankle Injury), A. Tóth (Hamstring Injury), R. Christie (Yellow Cards), A. Adli (Illness), B. Doak (Concussion)
 Aston Villa
-  Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, I. Mbaye, N. Jackson, T. Abraham, T. Mulley
-  Midfielder: B. Kamara, E. Buendía, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, R. Barkley, R. Fortes
-  Defender: A. Wan-Bissaka, I. Maatsen, M. Cash, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, V. Lindelöf
+  Attacker: A. Garnacho, Alysson Edward, Brian Madjo, George Hemmings, N. Jackson, T. Abraham, T. Mulley
+  Midfielder: B. Kamara, E. Buendía, I. Mbaye, J.  McGinn, J. Jimoh, J. Manzambi, João Gomes, L. Bogarde, M. Cash, R. Barkley, R. Fortes
+  Defender: A. Wan-Bissaka, I. Maatsen, M. Cissé, M. Ruggeri, Pau Torres, T. Bloomfield, T. Carroll, T. Harwood-Bellis, V. Lindelöf
   OUT: T. Mings (Red Card), L. Goretzka (Muscle Injury)
 
 ### Monza v AC Milan  [Serie A]  Sat 02/01 23:45
@@ -159,8 +159,8 @@ Getafe
 ### Manchester City v Tottenham  [Premier League]  Sun 03/01 20:30
 Manchester City
   Attacker: Allan, E. Haaland, I. Ndiaye
-  Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, Matheus Nunes, P. Foden, R. Cherki, R. McAidoo
-  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
+  Midfielder: A. Bouaddi, A. Semenyo, D. Oliver, E. Anderson, E. Fernández, F. Samba, J. Doku, P. Foden, R. Cherki, R. McAidoo
+  Defender: A. Khusanov, J. Gvardiol, K. Braithwaite, M. Guéhi, Matheus Nunes, N. O&apos;Reilly, R. Aït-Nouri, R. Lewis, Rúben Dias, Vitor Nunes
   OUT: M. Kovačić (Inactive)
 Tottenham
   Attacker: D. Solanke, Omar Marmoush, Richarlison
