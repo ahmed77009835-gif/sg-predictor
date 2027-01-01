@@ -1,4 +1,4 @@
-# prediction review - 2027-01-01 05:55 (last 45 days, 104 of your predictions)
+# prediction review - 2027-01-01 06:56 (last 45 days, 104 of your predictions)
 
 outcome correct: 52/104 = 50%   exact: 5/104 = 5%   man of match: 17/104 = 16%
 draws: predicted 4/104 (4%), real 31/104 (30%)
