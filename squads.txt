@@ -1,4 +1,4 @@
-# updated 2027-01-01 23:56 (local time)
+# updated 2027-01-02 00:56 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -203,3 +203,15 @@ Juventus
   Midfielder: A. Owusu, Douglas Luiz, F. Pagnucco, G. Makiobo, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie
   Defender: A. Cambiaso, Bremer, C. Corradi, D. Rugani, F. Gatti, J. Lucumí, J. Rouhi, L. Kelly, Louis Reynaud, N. Rizzo, P. Kalulu, Z. Çelik
   OUT: K. Grabara (Knee Injury - ACL), J. Cabal (Thigh Injury), K. Thuram (Knee Injury), M. Locatelli (Knee Injury), A. Milik (Inactive)
+
+### Real Betis v Alaves  [La Liga]  Tue 05/01 00:00
+Real Betis
+  Attacker: A. Ezzalzouli, Aitor Ruibal, Antony, B. Alonso, C. Hernández, J. A. Morante, Rodrigo Marina, Rodrigo Riquelme, T. Parrott
+  Midfielder: Dani Ceballos, F. Bernal, G. Lo Celso, Iker Losada, Isco, Ivan Corralejo, Marc Roca, N. Deossa, Pablo Fornals, Ricardo Fúnez, Álvaro Fidalgo
+  Defender: Diego Llorente, Fran García, Héctor Bellerín, Junior Firpo, Marc Bartra, Natan, V. Gómez, Ángel Ortiz
+  OUT: -
+Alaves
+  Attacker: A. Rebbach, Aitor Mañas, Angel Pérez, Izei Hernandez, L. Boyé, M. Díaz, Miguel Rodríguez, Toni Martínez
+  Midfielder: Antonio Blanco, C. Benavídez, Carles Aleñá, Denis Suárez, Guevara, Mikel Rodríguez, Pablo Ibáñez, Selu Diallo
+  Defender: Carlos Ballestero García, Hugo Novoa, I. Aramaiona, Jonny, N. Tenaglia, N. Valentini, V. Koski, X. Olaiz, Yusi
+  OUT: -
