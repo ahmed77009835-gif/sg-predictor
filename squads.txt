@@ -1,4 +1,4 @@
-# updated 2027-01-02 02:58 (local time)
+# updated 2027-01-02 03:59 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -9,20 +9,20 @@ Brighton
 Manchester United
   Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, S. Lacey, T. Thompson, T. Thompson
   Midfielder: B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), M. de Ligt (Injury), Andrey Santos (Yellow Cards), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Šeško (Leg Injury), Matheus Cunha (Illness)
+  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
+  OUT: L. Yoro (Hamstring Injury), Lisandro Martínez (Injury), Andrey Santos (Yellow Cards), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Šeško (Leg Injury), Matheus Cunha (Illness)
 
 ### Rayo Vallecano v Atletico Madrid  [La Liga]  Sat 02/01 17:00
 Rayo Vallecano
   Attacker: Alemão, E. Eto'o, G. Tsitaishvili, Isi Palazón, Jorge de Frutos, Sergio Camello
   Midfielder: G. Bouare, I. Alonso Martin, M. Roman, P. Ciss, Pedro Díaz, R. Nteka, Rayane Belid, Samu Becerra, Unai López, Álvaro García, Óscar Valentín
   Defender: A. Rațiu, Adrià Pedrosa, I. Balliu, J. Vertrouwd, M. Kumbulla, Marco de las Sías, Mujaid Sadick, Pelayo Fernández, Sergio Lozano
-  OUT: A. Batalla (Broken Fibula), F. Lejeune (Injury), Luiz Felipe (Knee Injury), Fran Pérez (Illness)
+  OUT: A. Batalla (Broken Fibula), F. Lejeune (Muscle Injury), Luiz Felipe (Knee Injury), Fran Pérez (Illness)
 Atletico Madrid
-  Attacker: Jonathan David, Julián Álvarez, Lee Kang-In, Marc Domenech, Sergio Esteban
+  Attacker: Alexander Sørloth, Jonathan David, Julián Álvarez, Lee Kang-In, Marc Domenech, Sergio Esteban
   Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
   Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
-  OUT: Morten Hjulmand (Thigh Injury), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury), Alexander Sørloth (Calf Injury)
+  OUT: Morten Hjulmand (Thigh Injury), Ademola Lookman (Knee Injury), Alejandro Baena Rodríguez (Groin Injury)
 
 ### Fiorentina v Lazio  [Serie A]  Sat 02/01 18:00
 Fiorentina
@@ -34,14 +34,14 @@ Lazio
   Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Zaccagni, T. Noslin
   Midfielder: B. Galassi, D. Cataldi, D. Frattesi, F. Dele-Bashiru, K. Taylor, M. Lazzari, R. Belahyane, V. Farcomeni
   Defender: A. Marušić, Diogo Leite, Filipe Bordon, L. Pellegrini, M. Morelli, Nuno Tavares, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
-  OUT: D. Doekhi (Calf Injury), J. Šutalo (Muscle Injury), A. Przyborek (Inactive), N. Rovella (Inactive), M. Cancellieri (Leg Injury)
+  OUT: D. Doekhi (Calf Injury), J. Šutalo (Muscle Injury), A. Przyborek (Inactive), N. Rovella (Muscle Injury), M. Cancellieri (Leg Injury)
 
 ### Liverpool v Coventry  [Premier League]  Sat 02/01 19:00
 Liverpool
   Attacker: A. Isak, F. Chiesa, J. Danns, J. Lambie, Joshua Abe, L. Koumas, R. Ngumoha, W. Wright
-  Midfielder: A. Mac Allister, F. Wirtz, J. Frimpong, J. McConnell, M. Laffey, T. Nyoni
+  Midfielder: A. Mac Allister, B. Barcola, F. Wirtz, J. Frimpong, J. McConnell, M. Laffey, T. Nyoni
   Defender: D. Szoboszlai, G. Leoni, J. Gomez, J. Jacquet, K. Tsimikas, L. Chambers, M. Kerkez, R. Araújo, T. Ndiaye, W. Omoruyi
-  OUT: V. van Dijk (Knee Injury), B. Barcola (Leg Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), C. Gakpo (Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
+  OUT: V. van Dijk (Knee Injury), R. Gravenberch (Heel Injury), W. Endo (Calf Injury), C. Gakpo (Injury), Víctor Muñoz (Illness), A. Nallo (Leg Injury)
 Coventry
   Attacker: B. Thomas-Asante, E. Simms, L. Tchaouna, S. Cherif
   Midfielder: Caleb Marfo Yirenkyi, E. Mason-Clark, G. Hamer, J. Rudoni, M. Grimes, S. Mfuni, T. Sakamoto, V. Torp, Y. Gboho
@@ -69,8 +69,8 @@ AS Roma
 Frosinone
   Attacker: A. Raimondo, A. Zerbin, D. Bîrligea, F. Ghedjemis, G. Kvernadze, S. Fini, T. Bobček
   Midfielder: A. El Azzouzi, B. Kone, F. Gelli, F. Grillitsch, G. Calò, L. Hasa, Matteo Cichella, P. Masini, R. Schmid
-  Defender: A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, I. Monterisi, K. Akpoguma, W. Amey
-  OUT: A. Oyono (Ankle Injury), Omar Fayed (Muscle Injury)
+  Defender: A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, K. Akpoguma, W. Amey
+  OUT: A. Oyono (Ankle Injury), I. Monterisi (Back Injury), Omar Fayed (Muscle Injury)
 
 ### Bournemouth v Aston Villa  [Premier League]  Sat 02/01 21:30
 Bournemouth
@@ -93,27 +93,27 @@ Monza
 AC Milan
   Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson
   Midfielder: A. Cissè, A. Jashari, C. Comotto, Diego Moreira, F. Pandolfi, L. Modrić, L. Ossola, R. Loftus-Cheek, S. Vos, Y. Musah
-  Defender: D. Bartesaghi, E. Cisse, F. Terracciano, F. Tomori, K. De Winter, N. Perera, S. Bocoum, S. Pavlović, V. Vladimirov
-  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), Mario Gila (Knee Injury), P. Estupiñán (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), S. Chukwueze (Hip Injury)
+  Defender: D. Bartesaghi, E. Cisse, F. Terracciano, F. Tomori, K. De Winter, N. Perera, P. Estupiñán, S. Bocoum, S. Pavlović, V. Vladimirov
+  OUT: P. Terracciano (Shoulder Injury), M. Gabbia (Thigh Injury), Mario Gila (Knee Injury), A. Rabiot (Thigh Injury), A. Saelemaekers (Ankle Injury), S. Chukwueze (Hip Injury)
 
 ### Espanyol v Barcelona  [La Liga]  Sun 03/01 00:00
 Espanyol
-  Attacker: Bryan Zaragoza, J. Peries, Javi Puado, Jofre Carreras, Makar Kotovshchikov, Marcos Fernández, Pere Milla, Roberto Fernández, T. Dolan, V. Mullerat
+  Attacker: Bryan Zaragoza, J. Peries, Javi Puado, Jofre Carreras, Kike García, Makar Kotovshchikov, Marcos Fernández, Pere Milla, Roberto Fernández, T. Dolan, V. Mullerat
   Midfielder: A. Santiago, Javier Hernandez, Pol Lozano, Rafel Bauzà, Urko González
   Defender: Adama Timera, C. Riedel, Gorosabel, J. A. Lopez, L. Cabrera, O. El Hilali, Q. Hartman, Roger Hinojo, Unai Núñez, V. Drkušić
-  OUT: Edu Expósito (Shoulder Injury), Gabriel Moscardo (Knee Injury - ACL), Álex Calatrava (Knee Injury - ACL), Kike García (Hamstring Injury)
+  OUT: Edu Expósito (Shoulder Injury), Gabriel Moscardo (Knee Injury - ACL), Álex Calatrava (Knee Injury - ACL)
 Barcelona
   Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Lamine Yamal, Raphinha, Òscar Gistau
   Midfielder: B. Farinas, Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
-  Defender: A. Campos, Alejandro Balde, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
-  OUT: A. Christensen (Calf Injury), Eric García (Illness), Gerard Martín (Red Card), F. de Jong (Calf Injury), R. Bardghji (Knee Injury - ACL)
+  Defender: A. Campos, Alejandro Balde, Eric García, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
+  OUT: A. Christensen (Calf Injury), Gerard Martín (Red Card), F. de Jong (Calf Injury), R. Bardghji (Knee Injury - ACL)
 
 ### Inter v Sassuolo  [Serie A]  Sun 03/01 15:30
 Inter
   Attacker: A. Bonny, F. Esposito, Lautaro Martínez, Luis Henrique, M. Lavelli, M. Mosconi, M. Thuram
   Midfielder: A. Diouf, A. Stanković, C. Jones, D. Spence, H. Mkhitaryan, H. Çalhanoğlu, Leonardo Bovo, N. Barella, P. Sučić, P. Zieliński
-  Defender: A. Bastoni, B. Pavard, F. Stante, J. Stones, L. Bovio, L. Jakirović, Leonardo Bovio, M. Akanji, M. Marello, Y. Bisseck
-  OUT: Carlos Augusto (Calf Injury), F. Dimarco (Thigh Injury)
+  Defender: A. Bastoni, B. Pavard, Carlos Augusto, F. Stante, J. Stones, L. Bovio, L. Jakirović, Leonardo Bovio, M. Akanji, M. Marello, Y. Bisseck
+  OUT: F. Dimarco (Thigh Injury)
 Sassuolo
   Attacker: B. Domínguez, G. Kulla, K. Bowie, L. Skjellerup, N. Pierini, S. Esposito
   Midfielder: A. Ghion, A. Laurienté, C. Frangella, C. Volpato, D. Bakola, I. Sulemana, K. Thorstvedt, L. Lipani, N. Matić, Y. Paz
@@ -194,10 +194,10 @@ Athletic Club
 
 ### Bologna v Juventus  [Serie A]  Sun 03/01 23:45
 Bologna
-  Attacker: F. Bernardeschi, N. Cambiaghi, R. Piccoli, S. Mbangula
+  Attacker: F. Bernardeschi, N. Cambiaghi, R. Orsolini, R. Piccoli, S. Mbangula
   Midfielder: J. Odgaard, K. Badori, M. Amondarain, M. Libra, N. Moro, O. El Azzouzi, T. Pobega
   Defender: A. Theate, E. Helland, Juan Miranda, L. De Silvestri, M. Darmian, M. Vitík, N. Casale, N. Zortea, T. Heggem
-  OUT: E. Holm (Thigh Injury), R. Alhassane (Illness), L. Ferguson (Thigh Injury), A. Dovbyk (Muscle Injury), J. Enem (Achilles Tendon Injury), R. Orsolini (Chest Injury)
+  OUT: E. Holm (Thigh Injury), R. Alhassane (Illness), L. Ferguson (Thigh Injury), A. Dovbyk (Muscle Injury), J. Enem (Achilles Tendon Injury)
 Juventus
   Attacker: A. Durmiši, A. Merola, D. Elimoghale, D. Okolo, E. Zhegrova, Francisco Conceição, J. Boga, J. Ekhator, J. Oboavwoduo, K. Yıldız, Kerim-Sam Alajbegović, N. González, N. Woltemade, R. Kolo Muani
   Midfielder: A. Owusu, Douglas Luiz, F. Pagnucco, G. Makiobo, P. Sarr, S. Turco, T. Koopmeiners, W. McKennie
