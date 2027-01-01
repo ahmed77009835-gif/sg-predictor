@@ -1,4 +1,4 @@
-# updated 2027-01-01 20:53 (local time)
+# updated 2027-01-01 21:54 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -65,12 +65,12 @@ AS Roma
   Attacker: A. Arena, D. Malen, L. Paratici, M. Camara, Rodrigo Mora, S. Castro
   Midfielder: B. Cristante, D. Rensch, E. Lulli, G. Giammattei, L. Pellegrini, M. Bah, M. Koné, M. Soulé, M. de Roon, N. Pisilli, P. Dybala, Wesley
   Defender: D. Ghilardi, E. Ndicka, K. Koulierakis, L. Balerdi, M. Seck
-  OUT: P. Gollini (Personal Reasons), G. Mancini (Ankle Injury), Hermoso (Leg Injury), N. Molina (Muscle Injury)
+  OUT: G. Mancini (Ankle Injury), Hermoso (Leg Injury), N. Molina (Muscle Injury)
 Frosinone
   Attacker: A. Raimondo, A. Zerbin, D. Bîrligea, F. Ghedjemis, G. Kvernadze, S. Fini, T. Bobček
   Midfielder: A. El Azzouzi, B. Kone, F. Gelli, F. Grillitsch, G. Calò, L. Hasa, Matteo Cichella, P. Masini, R. Schmid
-  Defender: A. Oyono, A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, I. Monterisi, K. Akpoguma, W. Amey
-  OUT: Omar Fayed (Muscle Injury)
+  Defender: A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, I. Monterisi, K. Akpoguma, W. Amey
+  OUT: A. Oyono (Ankle Injury), Omar Fayed (Muscle Injury)
 
 ### Bournemouth v Aston Villa  [Premier League]  Sat 02/01 21:30
 Bournemouth
@@ -105,8 +105,8 @@ Espanyol
 Barcelona
   Attacker: A. Gordon, Gabriel Jesus, H. Abdelkarim, J. Bisiwu, K. Adeyemi, Lamine Yamal, Raphinha, Òscar Gistau
   Midfielder: B. Farinas, Dani Olmo, E. Tunkara, Fermín, Gavi, M. Catovic, Marc Bernal, O. Goren, Pedri, Rodri
-  Defender: A. Campos, Alejandro Balde, Eric García, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
-  OUT: A. Christensen (Calf Injury), Gerard Martín (Red Card), F. de Jong (Calf Injury), R. Bardghji (Knee Injury - ACL)
+  Defender: A. Campos, Alejandro Balde, Guillem Víctor, J. Koundé, J. Pesquer, João Cancelo, Pau Cubarsí Paredes, X. Espart
+  OUT: A. Christensen (Calf Injury), Eric García (Illness), Gerard Martín (Red Card), F. de Jong (Calf Injury), R. Bardghji (Knee Injury - ACL)
 
 ### Inter v Sassuolo  [Serie A]  Sun 03/01 15:30
 Inter
