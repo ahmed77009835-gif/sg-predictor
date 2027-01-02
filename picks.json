@@ -3,8 +3,8 @@
   "match": "Brighton v Manchester United",
   "score": "2-1",
   "scorers": [
+   "C. Kostoulas",
    "G. Rutter",
-   "Y. Minteh",
    "B. Mbeumo"
   ],
   "assists": [
@@ -12,7 +12,7 @@
    "P. Groß",
    "Bruno Fernandes"
   ],
-  "motm": "Y. Minteh",
+  "motm": "C. Kostoulas",
   "xi": false
  },
  {
@@ -36,15 +36,15 @@
   "score": "1-2",
   "scorers": [
    "Mateo Pellegrino",
-   "A. Pinamonti",
-   "M. Zaccagni"
+   "T. Noslin",
+   "G. Isaksen"
   ],
   "assists": [
    "N. Fagioli",
-   "G. Isaksen",
-   "Nuno Tavares"
+   "M. Zaccagni",
+   "M. Zaccagni"
   ],
-  "motm": "M. Zaccagni",
+  "motm": "T. Noslin",
   "xi": false
  },
  {
