@@ -1,16 +1,16 @@
-# updated 2027-01-02 16:01 (local time)
+# updated 2027-01-02 16:04 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
-Brighton
-  Attacker: C. Kostoulas, G. Rutter, I. Osman, N. Oriola, P. David, Y. Minteh
-  Midfielder: D. Gómez, J. Hinshelwood, J. Middleton, José María Andrés Baixauli, M. De Cuyper, M. O&apos;Riley, M. Wieffer, O. Azeez, P. Groß, S. Nti, Y. Ayari, Y. Ibrahim
-  Defender: Costinha, F. Kadıoğlu, J. Hadjam, L. Vušković, M. Svoboda, O. Boscagli, P. Struijk
-  OUT: L. Dunk (Hip Injury), M. Yalcouye (Knee Injury), Z. Yohanna (Thigh Injury), E. Ferguson (Ankle Injury)
-Manchester United
-  Attacker: A. Diallo, J. Gabriel, J. Zirkzee, M. Rashford, S. Lacey, T. Thompson, T. Thompson
-  Midfielder: B. Mbeumo, Bruno Fernandes, J. Fletcher, J. Thwaites, K. Mainoo, T. Fletcher, Y. Tielemans
-  Defender: A. Heaven, Daniel Armer, Diogo Dalot, H. Amass, H. Maguire, J. Kamason, L. Shaw, M. de Ligt, N. Mazraoui, P. Dorgu, R. Munro
-  OUT: L. Martinez (Injury), L. Yoro (Hamstring Injury), A. Santos (Yellow Cards), C. Baleba (Hamstring Injury), M. Mount (Injury), B. Sesko (Leg Injury), M. Cunha (Illness)
+Brighton  (OFFICIAL LINEUP OUT)
+  Attacker: C. Kostoulas *XI, G. Rutter, I. Osman, Y. Minteh
+  Midfielder: D. Gómez *XI, J. Hinshelwood *XI, José María Andrés Baixauli *XI, M. De Cuyper *XI, M. Wieffer, P. Groß *XI, Y. Ayari
+  Defender: Costinha, F. Kadıoğlu *XI, J. Hadjam, L. Vušković *XI, M. Svoboda, O. Boscagli *XI, P. Struijk *XI
+  OUT: S. Hall (Not in official match squad), T. McGill (Not in official match squad), L. Dunk (Hip Injury), J. Middleton (Not in official match squad), M. O&apos;Riley (Not in official match squad), M. Yalcouye (Knee Injury), O. Azeez (Not in official match squad), S. Nti (Not in official match squad), Y. Ibrahim (Not in official match squad), N. Oriola (Not in official match squad), P. David (Not in official match squad), Z. Yohanna (Thigh Injury), E. Ferguson (Ankle Injury)
+Manchester United  (OFFICIAL LINEUP OUT)
+  Attacker: A. Diallo, J. Zirkzee, M. Rashford *XI, S. Lacey, Victor Musa
+  Midfielder: B. Mbeumo *XI, Bruno Fernandes *XI, K. Mainoo *XI, P. Dorgu *XI, T. Fletcher, Y. Tielemans *XI
+  Defender: Daniel Armer, Diogo Dalot *XI, H. Amass, H. Maguire *XI, Lisandro Martínez *XI, N. Mazraoui *XI
+  OUT: Dermot William Mee (Not in official match squad), A. Heaven (Not in official match squad), J. Kamason (Not in official match squad), L. Shaw (Not in official match squad), L. Yoro (Hamstring Injury), M. de Ligt (Not in official match squad), R. Munro (Not in official match squad), A. Santos (Yellow Cards), C. Baleba (Hamstring Injury), J. Fletcher (Not in official match squad), J. Thwaites (Not in official match squad), M. Mount (Injury), B. Sesko (Leg Injury), J. Gabriel (Not in official match squad), M. Cunha (Illness), T. Thompson (Not in official match squad), T. Thompson (Not in official match squad), E. Kana-Biyik (Not in official match squad), J. Sancho (Not in official match squad), S. Koné (Not in official match squad)
 
 ### Rayo Vallecano v Atletico Madrid  [La Liga]  Sat 02/01 17:00
 Rayo Vallecano
