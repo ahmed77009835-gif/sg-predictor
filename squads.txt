@@ -1,16 +1,4 @@
-# updated 2027-01-02 16:59 (local time)
-
-### Rayo Vallecano v Atletico Madrid  [La Liga]  Sat 02/01 17:00  (you predicted)
-Rayo Vallecano  (OFFICIAL LINEUP OUT)
-  Attacker: Alemão, G. Tsitaishvili, Jorge de Frutos *XI, Rayane Belid, Sergio Camello *XI, Álvaro García *XI
-  Midfielder: G. Bouare, Isi Palazón *XI, Pedro Díaz, R. Nteka, Unai López *XI, Óscar Valentín *XI
-  Defender: A. Rațiu *XI, Adrià Pedrosa *XI, F. Lejeune, I. Balliu, J. Vertrouwd, M. Kumbulla *XI, Mujaid Sadick, P. Ciss *XI, Pelayo Fernández
-  OUT: A. Batalla (Broken Fibula), Adrián Molina (Not in official match squad), Luiz Felipe (Knee Injury), Marco de las Sías (Not in official match squad), Sergio Lozano (Not in official match squad), I. Alonso Martin (Not in official match squad), M. Roman (Not in official match squad), Samu Becerra (Not in official match squad), E. Eto'o (Not in official match squad), F. Perez (Illness), E. Eto'o (Not in official match squad)
-Atletico Madrid  (OFFICIAL LINEUP OUT)
-  Attacker: Arnau Ortiz, J. David *XI, J. Álvarez *XI
-  Midfielder: G. Simeone *XI, J. Cardoso *XI, J. Castillo, Koke *XI, Lee Kang-In, O. Vargas, Pablo Barrios *XI, Rodrigo Mendoza
-  Defender: C. Romero *XI, D. Hancko, Dani MartÃ­nez, J. Dominguez, Marc Pubill *XI, Marcos Llorente *XI, Robin Le Normand, Álex Grimaldo *XI
-  OUT: A. Yaakobishvili (Not in official match squad), Javier Gil (Not in official match squad), M. Llorente (Not in official match squad), R. Hueso (Not in official match squad), M. Hjulmand (Thigh Injury), A. Baena (Groin Injury), A. Lookman (Knee Injury), Alexander Sørloth (Not in official match squad), Marc Domenech (Not in official match squad), Sergio Esteban (Not in official match squad), Carlos Giménez (Not in official match squad), D. Munoz (Not in official match squad), O. Bazaga (Not in official match squad), Pablo Pérez (Not in official match squad)
+# updated 2027-01-02 17:02 (local time)
 
 ### Fiorentina v Lazio  [Serie A]  Sat 02/01 18:00
 Fiorentina
