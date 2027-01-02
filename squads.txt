@@ -1,4 +1,4 @@
-# updated 2027-01-02 09:03 (local time)
+# updated 2027-01-02 10:04 (local time)
 
 ### Brighton v Manchester United  [Premier League]  Sat 02/01 16:30
 Brighton
@@ -28,13 +28,13 @@ Atletico Madrid
 Fiorentina
   Attacker: A. Njie, B. Mazzeo, Beto, F. Croci, Franco Mastantuono, Mateo Pellegrino, W. Gnonto
   Midfielder: A. Atta, C. Ndour, M. Brescianini, N. Fagioli, Pirro, S. Cianciulli
-  Defender: Arnis Ademi, D. Beldenti, Dodô, L. Ranieri, M. Pongračić, R. Corduneanu, R. Drăgușin, V. Valdepenas, Viery, Álex Jiménez
-  OUT: João Mário (Injury), Valde (Thigh Injury), C. Inao OulaÃ¯ (Red Card), Pote (Ankle Injury)
+  Defender: Arnis Ademi, D. Beldenti, Dodô, João Mário, L. Ranieri, M. Pongračić, R. Corduneanu, R. Drăgușin, V. Valdepenas, Viery, Álex Jiménez
+  OUT: Valde (Thigh Injury), C. Inao OulaÃ¯ (Red Card), Pote (Ankle Injury)
 Lazio
-  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Zaccagni, T. Noslin
-  Midfielder: B. Galassi, D. Cataldi, D. Frattesi, F. Dele-Bashiru, K. Taylor, M. Lazzari, R. Belahyane, V. Farcomeni
+  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Cancellieri, M. Zaccagni, T. Noslin
+  Midfielder: A. Przyborek, B. Galassi, D. Cataldi, D. Frattesi, F. Dele-Bashiru, K. Taylor, M. Lazzari, R. Belahyane, V. Farcomeni
   Defender: A. Marušić, Diogo Leite, Filipe Bordon, L. Pellegrini, M. Morelli, Nuno Tavares, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
-  OUT: D. Doekhi (Calf Injury), J. Šutalo (Muscle Injury), A. Przyborek (Inactive), N. Rovella (Muscle Injury), M. Cancellieri (Leg Injury)
+  OUT: D. Doekhi (Calf Injury), J. Šutalo (Muscle Injury), N. Rovella (Muscle Injury)
 
 ### Liverpool v Coventry  [Premier League]  Sat 02/01 19:00
 Liverpool
@@ -69,8 +69,8 @@ AS Roma
 Frosinone
   Attacker: A. Raimondo, A. Zerbin, D. Bîrligea, F. Ghedjemis, G. Kvernadze, S. Fini, T. Bobček
   Midfielder: A. El Azzouzi, B. Kone, F. Gelli, F. Grillitsch, G. Calò, L. Hasa, Matteo Cichella, P. Masini, R. Schmid
-  Defender: A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, K. Akpoguma, W. Amey
-  OUT: A. Oyono (Ankle Injury), I. Monterisi (Back Injury), Omar Fayed (Muscle Injury)
+  Defender: A. Terzić, E. Tchato, G. Bracaglia, G. Calvani, G. Cittadini, I. Monterisi, K. Akpoguma, W. Amey
+  OUT: A. Oyono (Ankle Injury), Omar Fayed (Muscle Injury)
 
 ### Bournemouth v Aston Villa  [Premier League]  Sat 02/01 21:30
 Bournemouth
@@ -87,9 +87,9 @@ Aston Villa
 ### Monza v AC Milan  [Serie A]  Sat 02/01 23:45
 Monza
   Attacker: Dany Mota, E. Zeballos, Gustavo Varela, Jay Robinson, O. Forson, P. Cutrone
-  Midfielder: A. Colpani, Christian Mariani, I. Touré, L. Colombo, M. Mout, M. Ondoa, M. Pessina, N. Ballabio
-  Defender: A. Bakoune, A. Carboni, E. Kouadio, J. Ziółkowski, L. Lucchesi, Ricardo Mangas, S. Goglichidze, V. Antov, Y. Maye
-  OUT: S. Birindelli (Broken Foot), E. Akinsanmiro (Leg Injury), M. Folorunsho (Injury), C. Ngonge (Injury), P. Ciurria (Injury)
+  Midfielder: A. Colpani, Christian Mariani, E. Akinsanmiro, I. Touré, L. Colombo, M. Mout, M. Ondoa, M. Pessina, N. Ballabio
+  Defender: A. Bakoune, A. Carboni, E. Kouadio, J. Ziółkowski, Ricardo Mangas, S. Goglichidze, V. Antov, Y. Maye
+  OUT: L. Lucchesi (Knee Injury), S. Birindelli (Broken Foot), M. Folorunsho (Injury), C. Ngonge (Injury), P. Ciurria (Injury)
 AC Milan
   Attacker: C. Pulišić, F. Camarda, Gonçalo Ramos, L. Menon, O. Hutchinson
   Midfielder: A. Cissè, A. Jashari, C. Comotto, Diego Moreira, F. Pandolfi, L. Modrić, L. Ossola, R. Loftus-Cheek, S. Vos, Y. Musah
@@ -206,12 +206,12 @@ Juventus
 
 ### Real Betis v Alaves  [La Liga]  Tue 05/01 00:00
 Real Betis
-  Attacker: A. Ezzalzouli, Aitor Ruibal, Antony, B. Alonso, C. Hernández, J. A. Morante, Rodrigo Marina, Rodrigo Riquelme, T. Parrott
-  Midfielder: Dani Ceballos, F. Bernal, G. Lo Celso, Iker Losada, Isco, Ivan Corralejo, Marc Roca, N. Deossa, Pablo Fornals, Ricardo Fúnez, Álvaro Fidalgo
+  Attacker: A. Ezzalzouli, Aitor Ruibal, B. Alonso, C. Hernández, J. A. Morante, Rodrigo Marina, Rodrigo Riquelme, T. Parrott
+  Midfielder: F. Bernal, Iker Losada, Isco, Ivan Corralejo, Marc Roca, N. Deossa, Pablo Fornals, Ricardo Fúnez, Álvaro Fidalgo
   Defender: Diego Llorente, Fran García, Héctor Bellerín, Junior Firpo, Marc Bartra, Natan, V. Gómez, Ángel Ortiz
-  OUT: -
+  OUT: Dani Ceballos (Muscle Injury), G. Lo Celso (Knee Injury), Antony (Muscle Injury)
 Alaves
-  Attacker: A. Rebbach, Aitor Mañas, Angel Pérez, Izei Hernandez, L. Boyé, M. Díaz, Miguel Rodríguez, Toni Martínez
-  Midfielder: Antonio Blanco, C. Benavídez, Carles Aleñá, Denis Suárez, Guevara, Mikel Rodríguez, Pablo Ibáñez, Selu Diallo
-  Defender: Carlos Ballestero García, Hugo Novoa, I. Aramaiona, Jonny, N. Tenaglia, N. Valentini, V. Koski, X. Olaiz, Yusi
-  OUT: -
+  Attacker: Aitor Mañas, Angel Pérez, Izei Hernandez, L. Boyé, M. Díaz, Miguel Rodríguez, Toni Martínez
+  Midfielder: Antonio Blanco, C. Benavídez, Carles Aleñá, Denis Suárez, Pablo Ibáñez, Selu Diallo
+  Defender: Carlos Ballestero García, I. Aramaiona, Jonny, N. Tenaglia, N. Valentini, V. Koski, X. Olaiz, Yusi
+  OUT: Hugo Novoa (Knee Injury), Guevara (Face Injury), Mikel Rodríguez (Knee Injury - ACL), A. Rebbach (Yellow Cards)
