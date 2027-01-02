@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:44:51.863709+00:00",
+ "updated": "2027-01-02T13:48:07.175961+00:00",
  "matches": [
   {
    "id": "186",
@@ -31,7 +31,7 @@
     "scorers": [
      "C. Kostoulas",
      "G. Rutter",
-     "Bryan Mbeumo"
+     "B. Mbeumo"
     ],
     "assists": [
      "Y. Minteh",
@@ -115,8 +115,8 @@
    "away_ar": null,
    "comp": "الدوري الإيطالي",
    "kickoff": "2027-01-02T14:00:00.000Z",
-   "state": "waiting",
-   "sent_at": null,
+   "state": "sent_early",
+   "sent_at": "2027-01-02T13:47:57.929898+00:00",
    "pick": {
     "score": "1-2",
     "scorers": [
@@ -133,10 +133,18 @@
     "xi": false
    },
    "site": {
-    "score": null,
-    "scorers": [],
-    "assists": [],
-    "motm": null
+    "score": "1-2",
+    "scorers": [
+     "Mateo Pellegrino",
+     "T. Noslin",
+     "G. Isaksen"
+    ],
+    "assists": [
+     "N. Fagioli",
+     "M. Zaccagni",
+     "M. Zaccagni"
+    ],
+    "motm": "T. Noslin"
    },
    "result": null,
    "real_motm": null,
