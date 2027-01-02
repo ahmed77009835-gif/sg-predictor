@@ -1,16 +1,16 @@
-# updated 2027-01-02 16:36 (local time)
+# updated 2027-01-02 16:40 (local time)
 
 ### Rayo Vallecano v Atletico Madrid  [La Liga]  Sat 02/01 17:00
-Rayo Vallecano
-  Attacker: Alemão, E. Eto'o, G. Tsitaishvili, Isi Palazón, Jorge de Frutos, Sergio Camello
-  Midfielder: G. Bouare, I. Alonso Martin, M. Roman, P. Ciss, Pedro Díaz, R. Nteka, Rayane Belid, Samu Becerra, Unai López, Álvaro García, Óscar Valentín
-  Defender: A. Rațiu, Adrià Pedrosa, I. Balliu, J. Vertrouwd, M. Kumbulla, Marco de las Sías, Mujaid Sadick, Pelayo Fernández, Sergio Lozano
-  OUT: A. Batalla (Broken Fibula), F. Lejeune (Muscle Injury), Luiz Felipe (Knee Injury), F. Perez (Illness)
-Atletico Madrid
-  Attacker: Alexander Sørloth, Jonathan David, Julián Álvarez, Lee Kang-In, Marc Domenech, Sergio Esteban
-  Midfielder: Arnau Ortiz, Giuliano Simeone Baldini, J. Castillo, Johnny Cardoso, Koke, O. Vargas, Pablo Barrios Rivas, Rodrigo Mendoza
-  Defender: A. Yaakobishvili, Alejandro Grimaldo, Cristian Romero, Daniel Martinez Moreno, Dávid Hancko, Javier Gil, M. Llorente, Marc Pubill, Marcos Llorente, R. Hueso, Robin Le Normand
-  OUT: M. Hjulmand (Thigh Injury), A. Baena (Groin Injury), A. Lookman (Knee Injury)
+Rayo Vallecano  (OFFICIAL LINEUP OUT)
+  Attacker: Alemão, G. Tsitaishvili, Jorge de Frutos *XI, Rayane Belid, Sergio Camello *XI, Álvaro García *XI
+  Midfielder: G. Bouare, Isi Palazón *XI, Pedro Díaz, R. Nteka, Unai López *XI, Óscar Valentín *XI
+  Defender: A. Rațiu *XI, Adrià Pedrosa *XI, F. Lejeune, I. Balliu, J. Vertrouwd, M. Kumbulla *XI, Mujaid Sadick, P. Ciss *XI, Pelayo Fernández
+  OUT: A. Batalla (Broken Fibula), Adrián Molina (Not in official match squad), Luiz Felipe (Knee Injury), Marco de las Sías (Not in official match squad), Sergio Lozano (Not in official match squad), I. Alonso Martin (Not in official match squad), M. Roman (Not in official match squad), Samu Becerra (Not in official match squad), E. Eto'o (Not in official match squad), F. Perez (Illness), E. Eto'o (Not in official match squad)
+Atletico Madrid  (OFFICIAL LINEUP OUT)
+  Attacker: Arnau Ortiz, J. David *XI, J. Álvarez *XI
+  Midfielder: G. Simeone *XI, J. Cardoso *XI, J. Castillo, Koke *XI, Lee Kang-In, O. Vargas, Pablo Barrios *XI, Rodrigo Mendoza
+  Defender: C. Romero *XI, D. Hancko, Dani MartÃ­nez, J. Dominguez, Marc Pubill *XI, Marcos Llorente *XI, Robin Le Normand, Álex Grimaldo *XI
+  OUT: A. Yaakobishvili (Not in official match squad), Javier Gil (Not in official match squad), M. Llorente (Not in official match squad), R. Hueso (Not in official match squad), M. Hjulmand (Thigh Injury), A. Baena (Groin Injury), A. Lookman (Knee Injury), Alexander Sørloth (Not in official match squad), Marc Domenech (Not in official match squad), Sergio Esteban (Not in official match squad), Carlos Giménez (Not in official match squad), D. Munoz (Not in official match squad), O. Bazaga (Not in official match squad), Pablo Pérez (Not in official match squad)
 
 ### Fiorentina v Lazio  [Serie A]  Sat 02/01 18:00
 Fiorentina
