@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:19:16.925050+00:00",
+ "updated": "2027-01-02T13:22:28.603199+00:00",
  "matches": [
   {
    "id": "186",
@@ -73,19 +73,29 @@
     "score": "1-2",
     "scorers": [
      "Jorge de Frutos",
-     "J. Álvarez",
+     "Julián Álvarez",
      "J. David"
     ],
     "assists": [
      "Isi Palazón",
      "Álex Grimaldo",
-     "J. Álvarez"
+     "Julián Álvarez"
     ],
-    "motm": "J. Álvarez"
+    "motm": "Julián Álvarez"
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "1038",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "1088093",
