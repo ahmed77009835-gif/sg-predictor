@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:38:30.076217+00:00",
+ "updated": "2027-01-02T13:41:40.647731+00:00",
  "matches": [
   {
    "id": "186",
@@ -31,7 +31,7 @@
     "scorers": [
      "C. Kostoulas",
      "G. Rutter",
-     "B. Mbeumo"
+     "Bryan Mbeumo"
     ],
     "assists": [
      "Y. Minteh",
@@ -42,7 +42,17 @@
    },
    "result": null,
    "real_motm": null,
-   "points": null
+   "points": {
+    "total": 1,
+    "scorers": [
+     {
+      "player_id": "123",
+      "goals": 1,
+      "points": 1
+     }
+    ],
+    "assists": []
+   }
   },
   {
    "id": "559",
