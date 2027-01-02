@@ -1,16 +1,16 @@
-# updated 2027-01-02 17:31 (local time)
+# updated 2027-01-02 17:35 (local time)
 
 ### Fiorentina v Lazio  [Serie A]  Sat 02/01 18:00
-Fiorentina
-  Attacker: A. Njie, B. Mazzeo, Beto, F. Croci, Franco Mastantuono, Mateo Pellegrino, W. Gnonto
-  Midfielder: A. Atta, C. Ndour, M. Brescianini, N. Fagioli, Pirro, S. Cianciulli
-  Defender: Arnis Ademi, D. Beldenti, Dodô, João Mário, L. Ranieri, M. Pongračić, R. Corduneanu, R. Drăgușin, V. Valdepenas, Viery, Álex Jiménez
-  OUT: V. Valdepenas (Thigh Injury), C. Inao Oulai (Red Card), P. Goncalves (Ankle Injury)
-Lazio
-  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen, M. Cancellieri, M. Zaccagni, T. Noslin
-  Midfielder: A. Przyborek, B. Galassi, D. Cataldi, D. Frattesi, F. Dele-Bashiru, K. Taylor, M. Lazzari, R. Belahyane, V. Farcomeni
-  Defender: A. Marušić, Diogo Leite, Filipe Bordon, L. Pellegrini, M. Morelli, Nuno Tavares, O. Provstgaard, Pedraza, R. Floriani Mussolini, Ricardo Bordon
-  OUT: D. Doekhi (Calf Injury), J. Sutalo (Muscle Injury), N. Rovella (Muscle Injury)
+Fiorentina  (OFFICIAL LINEUP OUT)
+  Attacker: A. Njie *XI, B. Mazzeo, Beto, Franco Mastantuono, Mateo Pellegrino *XI, W. Gnonto *XI
+  Midfielder: A. Atta *XI, C. Ndour, M. Brescianini *XI, N. Fagioli *XI, Pote
+  Defender: Dodô *XI, L. Ranieri, M. Pongračić, R. Drăgușin *XI, Viery *XI, Álex Jiménez *XI
+  OUT: Arnis Ademi (Not in official match squad), D. Beldenti (Not in official match squad), João Mário (Not in official match squad), R. Corduneanu (Not in official match squad), V. Valdepenas (Thigh Injury), V. Valdepenas (Not in official match squad), C. Inao Oulai (Red Card), Pirro (Not in official match squad), S. Cianciulli (Not in official match squad), F. Croci (Not in official match squad)
+Lazio  (OFFICIAL LINEUP OUT)
+  Attacker: A. Guðmundsson, A. Pinamonti, F. Serra, G. Isaksen *XI, M. Cancellieri, M. Zaccagni *XI, T. Noslin *XI
+  Midfielder: A. Przyborek, D. Cataldi, D. Frattesi *XI, F. Dele-Bashiru, K. Taylor *XI, M. Lazzari, R. Belahyane *XI, V. Farcomeni
+  Defender: A. Marušić, Diogo Leite *XI, L. Pellegrini, Nuno Tavares *XI, O. Provstgaard *XI, Pedraza, R. Floriani Mussolini *XI, Ricardo Bordon
+  OUT: D. Doekhi (Calf Injury), Filipe Bordon (Not in official match squad), J. Sutalo (Muscle Injury), M. Morelli (Not in official match squad), B. Galassi (Not in official match squad), N. Rovella (Muscle Injury)
 
 ### Liverpool v Coventry  [Premier League]  Sat 02/01 19:00
 Liverpool
